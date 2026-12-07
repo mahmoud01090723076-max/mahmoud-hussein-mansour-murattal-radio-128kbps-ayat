@@ -1,0 +1,31 @@
+{
+ "file": "011002",
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text False, vad_filter off, the first 5.0 s of the file alone, no lead-in, written to /tmp - no delivered file is cut or changed",
+ "tokens": [
+  {
+   "w": "أن",
+   "s": 0.0,
+   "e": 0.52
+  },
+  {
+   "w": "لا",
+   "s": 0.52,
+   "e": 0.8
+  },
+  {
+   "w": "تعبدو",
+   "s": 0.8,
+   "e": 1.9
+  },
+  {
+   "w": "إلا",
+   "s": 1.9,
+   "e": 2.46
+  },
+  {
+   "w": "الله",
+   "s": 2.46,
+   "e": 3.0
+  }
+ ]
+}

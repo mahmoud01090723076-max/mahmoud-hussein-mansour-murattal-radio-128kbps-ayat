@@ -1,0 +1,36 @@
+{
+ "file": "011016",
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text False, vad_filter off, the first 5.0 s of the file alone, no lead-in, written to /tmp - no delivered file is cut or changed",
+ "tokens": [
+  {
+   "w": "هلائك",
+   "s": 2.48,
+   "e": 3.88
+  },
+  {
+   "w": "الذين",
+   "s": 3.88,
+   "e": 4.82
+  },
+  {
+   "w": "ليس",
+   "s": 4.82,
+   "e": 5.5
+  },
+  {
+   "w": "لهم",
+   "s": 5.5,
+   "e": 6.0
+  },
+  {
+   "w": "في",
+   "s": 6.0,
+   "e": 6.3
+  },
+  {
+   "w": "الآخرة",
+   "s": 6.3,
+   "e": 7.44
+  }
+ ]
+}

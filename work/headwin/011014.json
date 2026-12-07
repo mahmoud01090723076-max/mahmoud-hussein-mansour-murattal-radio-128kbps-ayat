@@ -1,0 +1,36 @@
+{
+ "file": "011014",
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text False, vad_filter off, the first 5.0 s of the file alone, no lead-in, written to /tmp - no delivered file is cut or changed",
+ "tokens": [
+  {
+   "w": "فإن",
+   "s": 0.0,
+   "e": 1.54
+  },
+  {
+   "w": "لم",
+   "s": 1.54,
+   "e": 1.7
+  },
+  {
+   "w": "يستجيب",
+   "s": 1.7,
+   "e": 2.92
+  },
+  {
+   "w": "لكم",
+   "s": 2.92,
+   "e": 3.58
+  },
+  {
+   "w": "فعلموا",
+   "s": 3.58,
+   "e": 4.72
+  },
+  {
+   "w": "أرسل",
+   "s": 4.72,
+   "e": 4.98
+  }
+ ]
+}

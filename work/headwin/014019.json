@@ -1,0 +1,41 @@
+{
+ "file": "014019",
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text False, vad_filter off, the first 5.0 s of the file alone, no lead-in, written to /tmp - no delivered file is cut or changed",
+ "tokens": [
+  {
+   "w": "هل",
+   "s": 0.0,
+   "e": 0.8
+  },
+  {
+   "w": "لم",
+   "s": 0.8,
+   "e": 0.98
+  },
+  {
+   "w": "تر",
+   "s": 0.98,
+   "e": 1.4
+  },
+  {
+   "w": "أن",
+   "s": 1.4,
+   "e": 1.88
+  },
+  {
+   "w": "الله",
+   "s": 1.88,
+   "e": 3.04
+  },
+  {
+   "w": "خلق",
+   "s": 3.04,
+   "e": 4.04
+  },
+  {
+   "w": "السماء؟",
+   "s": 4.04,
+   "e": 4.98
+  }
+ ]
+}

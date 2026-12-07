@@ -1,0 +1,398 @@
+{
+ "013000": {
+  "dur_s": 5.66,
+  "last_speech_end_s": 4.83,
+  "tail_silence_s": 0.83,
+  "voiced_at_end": false,
+  "tail_rms": 0.00798,
+  "tail_peak": 0.0165,
+  "dur_s_table": 5.66
+ },
+ "013001": {
+  "dur_s": 27.341,
+  "last_speech_end_s": 26.03,
+  "tail_silence_s": 1.311,
+  "voiced_at_end": false,
+  "tail_rms": 0.00371,
+  "tail_peak": 0.0083,
+  "dur_s_table": 27.341
+ },
+ "013002": {
+  "dur_s": 38.053,
+  "last_speech_end_s": 36.71,
+  "tail_silence_s": 1.343,
+  "voiced_at_end": false,
+  "tail_rms": 0.00307,
+  "tail_peak": 0.0077,
+  "dur_s_table": 38.053
+ },
+ "013003": {
+  "dur_s": 29.282,
+  "last_speech_end_s": 28.33,
+  "tail_silence_s": 0.952,
+  "voiced_at_end": false,
+  "tail_rms": 0.0051,
+  "tail_peak": 0.0095,
+  "dur_s_table": 29.282
+ },
+ "013004": {
+  "dur_s": 44.633,
+  "last_speech_end_s": 43.39,
+  "tail_silence_s": 1.243,
+  "voiced_at_end": false,
+  "tail_rms": 0.00485,
+  "tail_peak": 0.0107,
+  "dur_s_table": 44.633
+ },
+ "013005": {
+  "dur_s": 38.877,
+  "last_speech_end_s": 37.85,
+  "tail_silence_s": 1.027,
+  "voiced_at_end": false,
+  "tail_rms": 0.00544,
+  "tail_peak": 0.0124,
+  "dur_s_table": 38.877
+ },
+ "013006": {
+  "dur_s": 28.476,
+  "last_speech_end_s": 27.41,
+  "tail_silence_s": 1.066,
+  "voiced_at_end": false,
+  "tail_rms": 0.00393,
+  "tail_peak": 0.0086,
+  "dur_s_table": 28.476
+ },
+ "013007": {
+  "dur_s": 22.218,
+  "last_speech_end_s": 21.33,
+  "tail_silence_s": 0.888,
+  "voiced_at_end": false,
+  "tail_rms": 0.00574,
+  "tail_peak": 0.0138,
+  "dur_s_table": 22.218
+ },
+ "013008": {
+  "dur_s": 19.072,
+  "last_speech_end_s": 17.95,
+  "tail_silence_s": 1.122,
+  "voiced_at_end": false,
+  "tail_rms": 0.00285,
+  "tail_peak": 0.0083,
+  "dur_s_table": 19.072
+ },
+ "013009": {
+  "dur_s": 8.553,
+  "last_speech_end_s": 7.17,
+  "tail_silence_s": 1.383,
+  "voiced_at_end": false,
+  "tail_rms": 0.00361,
+  "tail_peak": 0.0095,
+  "dur_s_table": 8.553
+ },
+ "013010": {
+  "dur_s": 21.434,
+  "last_speech_end_s": 20.15,
+  "tail_silence_s": 1.284,
+  "voiced_at_end": false,
+  "tail_rms": 0.00378,
+  "tail_peak": 0.0098,
+  "dur_s_table": 21.434
+ },
+ "013011": {
+  "dur_s": 40.356,
+  "last_speech_end_s": 39.93,
+  "tail_silence_s": 0.426,
+  "voiced_at_end": false,
+  "tail_rms": 0.00367,
+  "tail_peak": 0.0083,
+  "dur_s_table": 40.356
+ },
+ "013012": {
+  "dur_s": 12.689,
+  "last_speech_end_s": 11.91,
+  "tail_silence_s": 0.779,
+  "voiced_at_end": false,
+  "tail_rms": 0.00483,
+  "tail_peak": 0.0106,
+  "dur_s_table": 12.689
+ },
+ "013013": {
+  "dur_s": 25.601,
+  "last_speech_end_s": 24.77,
+  "tail_silence_s": 0.831,
+  "voiced_at_end": false,
+  "tail_rms": 0.00311,
+  "tail_peak": 0.008,
+  "dur_s_table": 25.601
+ },
+ "013014": {
+  "dur_s": 34.164,
+  "last_speech_end_s": 33.15,
+  "tail_silence_s": 1.014,
+  "voiced_at_end": false,
+  "tail_rms": 0.00253,
+  "tail_peak": 0.007,
+  "dur_s_table": 34.164
+ },
+ "013015": {
+  "dur_s": 17.053,
+  "last_speech_end_s": 15.91,
+  "tail_silence_s": 1.143,
+  "voiced_at_end": false,
+  "tail_rms": 0.00455,
+  "tail_peak": 0.0107,
+  "dur_s_table": 17.053
+ },
+ "013016": {
+  "dur_s": 59.835,
+  "last_speech_end_s": 58.51,
+  "tail_silence_s": 1.325,
+  "voiced_at_end": false,
+  "tail_rms": 0.00308,
+  "tail_peak": 0.0061,
+  "dur_s_table": 59.835
+ },
+ "013017": {
+  "dur_s": 62.79,
+  "last_speech_end_s": 62.05,
+  "tail_silence_s": 0.74,
+  "voiced_at_end": false,
+  "tail_rms": 0.00393,
+  "tail_peak": 0.0107,
+  "dur_s_table": 62.79
+ },
+ "013018": {
+  "dur_s": 34.968,
+  "last_speech_end_s": 34.19,
+  "tail_silence_s": 0.778,
+  "voiced_at_end": false,
+  "tail_rms": 0.0025,
+  "tail_peak": 0.0082,
+  "dur_s_table": 34.968
+ },
+ "013019": {
+  "dur_s": 18.68,
+  "last_speech_end_s": 17.73,
+  "tail_silence_s": 0.95,
+  "voiced_at_end": false,
+  "tail_rms": 0.00293,
+  "tail_peak": 0.0074,
+  "dur_s_table": 18.68
+ },
+ "013020": {
+  "dur_s": 9.899,
+  "last_speech_end_s": 9.09,
+  "tail_silence_s": 0.809,
+  "voiced_at_end": false,
+  "tail_rms": 0.00373,
+  "tail_peak": 0.0081,
+  "dur_s_table": 9.899
+ },
+ "013021": {
+  "dur_s": 17.153,
+  "last_speech_end_s": 16.03,
+  "tail_silence_s": 1.123,
+  "voiced_at_end": false,
+  "tail_rms": 0.00349,
+  "tail_peak": 0.0081,
+  "dur_s_table": 17.153
+ },
+ "013022": {
+  "dur_s": 40.27,
+  "last_speech_end_s": 39.55,
+  "tail_silence_s": 0.72,
+  "voiced_at_end": false,
+  "tail_rms": 0.00198,
+  "tail_peak": 0.0043,
+  "dur_s_table": 40.27
+ },
+ "013023": {
+  "dur_s": 25.745,
+  "last_speech_end_s": 25.15,
+  "tail_silence_s": 0.595,
+  "voiced_at_end": false,
+  "tail_rms": 0.00352,
+  "tail_peak": 0.0071,
+  "dur_s_table": 25.745
+ },
+ "013024": {
+  "dur_s": 10.255,
+  "last_speech_end_s": 9.47,
+  "tail_silence_s": 0.785,
+  "voiced_at_end": false,
+  "tail_rms": 0.00242,
+  "tail_peak": 0.0061,
+  "dur_s_table": 10.255
+ },
+ "013025": {
+  "dur_s": 34.088,
+  "last_speech_end_s": 33.79,
+  "tail_silence_s": 0.298,
+  "voiced_at_end": false,
+  "tail_rms": 0.00469,
+  "tail_peak": 0.0111,
+  "dur_s_table": 34.088
+ },
+ "013026": {
+  "dur_s": 22.947,
+  "last_speech_end_s": 22.03,
+  "tail_silence_s": 0.917,
+  "voiced_at_end": false,
+  "tail_rms": 0.00253,
+  "tail_peak": 0.0068,
+  "dur_s_table": 22.947
+ },
+ "013027": {
+  "dur_s": 22.713,
+  "last_speech_end_s": 21.93,
+  "tail_silence_s": 0.783,
+  "voiced_at_end": false,
+  "tail_rms": 0.0025,
+  "tail_peak": 0.0061,
+  "dur_s_table": 22.713
+ },
+ "013028": {
+  "dur_s": 17.332,
+  "last_speech_end_s": 16.51,
+  "tail_silence_s": 0.822,
+  "voiced_at_end": false,
+  "tail_rms": 0.00193,
+  "tail_peak": 0.0049,
+  "dur_s_table": 17.332
+ },
+ "013029": {
+  "dur_s": 10.462,
+  "last_speech_end_s": 9.19,
+  "tail_silence_s": 1.272,
+  "voiced_at_end": false,
+  "tail_rms": 0.00169,
+  "tail_peak": 0.0054,
+  "dur_s_table": 10.462
+ },
+ "013030": {
+  "dur_s": 32.888,
+  "last_speech_end_s": 32.07,
+  "tail_silence_s": 0.818,
+  "voiced_at_end": false,
+  "tail_rms": 0.00252,
+  "tail_peak": 0.0062,
+  "dur_s_table": 32.888
+ },
+ "013031": {
+  "dur_s": 55.803,
+  "last_speech_end_s": 55.25,
+  "tail_silence_s": 0.553,
+  "voiced_at_end": false,
+  "tail_rms": 0.00163,
+  "tail_peak": 0.0038,
+  "dur_s_table": 55.803
+ },
+ "013032": {
+  "dur_s": 17.642,
+  "last_speech_end_s": 16.87,
+  "tail_silence_s": 0.772,
+  "voiced_at_end": false,
+  "tail_rms": 0.00335,
+  "tail_peak": 0.0104,
+  "dur_s_table": 17.642
+ },
+ "013033": {
+  "dur_s": 48.057,
+  "last_speech_end_s": 47.31,
+  "tail_silence_s": 0.747,
+  "voiced_at_end": false,
+  "tail_rms": 0.00288,
+  "tail_peak": 0.0082,
+  "dur_s_table": 48.057
+ },
+ "013034": {
+  "dur_s": 18.313,
+  "last_speech_end_s": 17.53,
+  "tail_silence_s": 0.783,
+  "voiced_at_end": false,
+  "tail_rms": 0.00344,
+  "tail_peak": 0.0083,
+  "dur_s_table": 18.313
+ },
+ "013035": {
+  "dur_s": 28.02,
+  "last_speech_end_s": 27.65,
+  "tail_silence_s": 0.37,
+  "voiced_at_end": false,
+  "tail_rms": 0.00218,
+  "tail_peak": 0.0057,
+  "dur_s_table": 28.02
+ },
+ "013036": {
+  "dur_s": 30.798,
+  "last_speech_end_s": 29.85,
+  "tail_silence_s": 0.948,
+  "voiced_at_end": false,
+  "tail_rms": 0.00261,
+  "tail_peak": 0.0053,
+  "dur_s_table": 30.798
+ },
+ "013037": {
+  "dur_s": 25.907,
+  "last_speech_end_s": 25.07,
+  "tail_silence_s": 0.837,
+  "voiced_at_end": false,
+  "tail_rms": 0.00183,
+  "tail_peak": 0.0049,
+  "dur_s_table": 25.907
+ },
+ "013038": {
+  "dur_s": 28.182,
+  "last_speech_end_s": 27.31,
+  "tail_silence_s": 0.872,
+  "voiced_at_end": false,
+  "tail_rms": 0.00197,
+  "tail_peak": 0.0044,
+  "dur_s_table": 28.182
+ },
+ "013039": {
+  "dur_s": 13.076,
+  "last_speech_end_s": 12.55,
+  "tail_silence_s": 0.526,
+  "voiced_at_end": false,
+  "tail_rms": 0.00311,
+  "tail_peak": 0.0075,
+  "dur_s_table": 13.076
+ },
+ "013040": {
+  "dur_s": 17.204,
+  "last_speech_end_s": 16.33,
+  "tail_silence_s": 0.874,
+  "voiced_at_end": false,
+  "tail_rms": 0.00149,
+  "tail_peak": 0.003,
+  "dur_s_table": 17.204
+ },
+ "013041": {
+  "dur_s": 20.153,
+  "last_speech_end_s": 19.21,
+  "tail_silence_s": 0.943,
+  "voiced_at_end": false,
+  "tail_rms": 0.00308,
+  "tail_peak": 0.0079,
+  "dur_s_table": 20.153
+ },
+ "013042": {
+  "dur_s": 20.705,
+  "last_speech_end_s": 19.87,
+  "tail_silence_s": 0.835,
+  "voiced_at_end": false,
+  "tail_rms": 0.00262,
+  "tail_peak": 0.0062,
+  "dur_s_table": 20.705
+ },
+ "013043": {
+  "dur_s": 18.553,
+  "last_speech_end_s": 17.91,
+  "tail_silence_s": 0.643,
+  "voiced_at_end": false,
+  "tail_rms": 0.00181,
+  "tail_peak": 0.0044,
+  "dur_s_table": 18.553
+ }
+}

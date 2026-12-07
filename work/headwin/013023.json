@@ -1,0 +1,21 @@
+{
+ "file": "013023",
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text False, vad_filter off, the first 5.0 s of the file alone, no lead-in, written to /tmp - no delivered file is cut or changed",
+ "tokens": [
+  {
+   "w": "جنة",
+   "s": 0.0,
+   "e": 2.02
+  },
+  {
+   "w": "عدني",
+   "s": 2.02,
+   "e": 2.96
+  },
+  {
+   "w": "يدخلونها",
+   "s": 2.96,
+   "e": 4.98
+  }
+ ]
+}
