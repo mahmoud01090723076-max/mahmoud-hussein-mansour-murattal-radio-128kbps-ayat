@@ -758,3 +758,27 @@ The magnitudes differ from the El-Khosht build's figures (1.53e-4 falling to 1.1
 frame size and the window are different; the conclusion is the same and the readings are two facts, not
 one. Agreement between two instruments over two windows is corroboration; quoting one instrument's
 numbers as another tree's measurement is not.
+
+### Does the 50 ms tail fade remove audio the owner says must stay?
+
+The owner's ruling on the El-Khosht catalogue is a principle: keep all the silence, the lead and the
+silence between ayahs, remove nothing, only cut the mushaf into ayahs. This tree fades 50 ms at the tail
+of every delivered file, so the question is whether that fade ever lands on voice.
+
+Measured, both editions, every delivered file (6,348 per edition): decode to 48 kHz mono, RMS of the last
+50 ms (and of the first 50 ms for the head), threshold 0.01 linear - the same line the seam instrument
+calls "voiced".
+
+  * **tail, 128k and 64k: 3 files of 6,348** carry voiced audio inside the last 50 ms - `011109`
+    (0.0319), `044034` (0.0265), `012110` (0.0103). Everything else fades silence.
+  * **head, 128k and 64k: 6 files of 6,348** carry voiced audio inside the first 50 ms - `011110`
+    (0.0347), `044035` (0.0322), `012096` (0.0300), `060000` (0.0279), `040074` (0.0209), `011088`
+    (0.0110). That is the signature of no head fade at all, which is what the source comparison found.
+
+Read with the seam table, the tail three are not a surprise: 011109 is the owner-confirmed madd defect and
+044034 is the re-cut file, and both are seams whose tail audio continues into the next file. 012110
+(0.0103) sits on the threshold and was flagged by the continuity screen (tail run 3.80 s at an 8 s
+window) - it is the one file here where the fade may be trimming real audio.
+
+No change has been made to the build on the strength of this. The number is the point: on 6,345 of 6,348
+files the fade touches silence only, and on 3 it does not.
