@@ -71,7 +71,11 @@ def expected(name, ref):
     if not t:
         return None
     toks = [x for x in t.split() if norm(x)]
-    if name.endswith('001') and [norm_nodag(x) for x in toks[:4]] == [norm_nodag(x) for x in BISM]:
+    # The basmala is an ayah in الفاتحة (001) and التوبة (009) has none, so the strip is right for every
+    # other surah opening and wrong for those two. The four-token content match stays as the real check;
+    # the surah number only says where the strip may apply. Before this guard, 001 was stripped too and
+    # surplus.py raised on every 001 file, so الفاتحة was never screened at all.
+    if name[:3] not in ('001', '009') and name.endswith('001') and [norm_nodag(x) for x in toks[:4]] == [norm_nodag(x) for x in BISM]:
         toks = toks[4:]
     return toks
 

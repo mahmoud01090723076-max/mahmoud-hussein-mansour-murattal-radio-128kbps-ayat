@@ -704,3 +704,39 @@ through sound.
 So it runs before the gates, not after. Its current state: controls fire both ways on fixtures built
 from the reference, and it has been exercised on 7 seams, which is a demonstration and not a corpus
 result. The corpus run is waiting on the fleet reads being in the tree.
+
+## Coverage gap: الفاتحة was never through the surplus screen
+
+`surplus.py`'s `expected()` stripped the basmala from every surah opening. That is right for every surah
+but two: in الفاتحة (001) the basmala IS ayah 1, and التوبة (009) has no basmala at all. For 001 the strip
+emptied the token list and the screen raised, so **`surplus_001.json` does not exist and 001001's row in
+`spans_001.json` carries none of the screening fields**. الفاتحة is the most played surah in the mushaf
+and it has never been screened for surplus.
+
+009 is safe by luck, not by rule: `براءة من الله ورسوله` never matches the four basmala tokens, so the
+content test declined to strip. A rule that holds because the text happens not to match is not a rule.
+
+The guard was duplicated in `certify.py`, `grade_wf.py`, `rule122.py` and `surplus.py`, and is fixed in
+all four: the strip applies only where the surah actually opens with a basmala - every surah except 001
+and 009 - and the four-token content match stays the real check, with the surah number only saying where
+it may apply. `expected('001001')` now returns its four tokens instead of raising.
+
+The screen still has to be RUN over 001, and it cannot be until 001's reads are in the tree. Until then
+the gap is recorded here rather than left as an absence.
+
+## Fade: the README claimed a processing step no tool performs
+
+Measured against the source blocks at zero offset, cross-correlation 0.999 to 0.9999:
+
+  * **Mansour**: no head fade, and a clear 50 ms tail fade - the envelope falls from 1.53e-4 to 1.18e-5
+    while the source holds at 1.12e-4, the same in 001002, 001003 and in the 64k edition.
+  * **Minshawi**: a head fade on 001001 alone - the first sample is 1e-22 rising to 7.4e-5 over about
+    40 ms while the source is flat at 3e-4 - and no tail fade at all; 001002 and 001003 match the source
+    at the first sample.
+
+Both trees documented a 30 ms head and a 50 ms tail fade. Each build does half of what its README claims,
+and they do different halves. This section replaces the claim with the measurements.
+
+The lesson is the same family as the read_record fields: a documented processing step that no tool
+performs is a claim about audio, and whoever re-encodes next will believe it. The tree must be able to
+prove what it says about itself.
