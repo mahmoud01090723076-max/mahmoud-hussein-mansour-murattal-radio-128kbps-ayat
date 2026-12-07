@@ -1,0 +1,499 @@
+{
+ "surah": "042",
+ "edition": "128",
+ "files": 54,
+ "late_cut_candidates": {},
+ "never_reached_last_word": {
+  "042001": 1.78,
+  "042002": 0.38
+ },
+ "per_file": {
+  "042000": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 4,
+   "n_expected": 4,
+   "last_speech_end_s": 3.3,
+   "silence_after_speech_s": 1.05
+  },
+  "042001": {
+   "surplus_count": null,
+   "surplus_tokens": null,
+   "reached_last_word": false,
+   "n_heard": 1,
+   "n_expected": 1,
+   "last_speech_end_s": 2.92,
+   "silence_after_speech_s": 1.78
+  },
+  "042002": {
+   "surplus_count": null,
+   "surplus_tokens": null,
+   "reached_last_word": false,
+   "n_heard": 3,
+   "n_expected": 1,
+   "last_speech_end_s": 9.32,
+   "silence_after_speech_s": 0.38
+  },
+  "042003": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 10,
+   "n_expected": 10,
+   "last_speech_end_s": 9.36,
+   "silence_after_speech_s": 0.63
+  },
+  "042004": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 9,
+   "n_expected": 10,
+   "last_speech_end_s": 8.44,
+   "silence_after_speech_s": 1.05
+  },
+  "042005": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 19,
+   "n_expected": 19,
+   "last_speech_end_s": 24.86,
+   "silence_after_speech_s": 0.91
+  },
+  "042006": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 12,
+   "n_expected": 12,
+   "last_speech_end_s": 14.6,
+   "silence_after_speech_s": 0.75
+  },
+  "042007": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 22,
+   "n_expected": 22,
+   "last_speech_end_s": 24.34,
+   "silence_after_speech_s": 0.84
+  },
+  "042008": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 18,
+   "n_expected": 19,
+   "last_speech_end_s": 23.32,
+   "silence_after_speech_s": 0.69
+  },
+  "042009": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 16,
+   "n_expected": 16,
+   "last_speech_end_s": 18.7,
+   "silence_after_speech_s": 0.84
+  },
+  "042010": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 15,
+   "n_expected": 15,
+   "last_speech_end_s": 16.58,
+   "silence_after_speech_s": 0.71
+  },
+  "042011": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 19,
+   "n_expected": 19,
+   "last_speech_end_s": 22.98,
+   "silence_after_speech_s": 0.72
+  },
+  "042012": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 13,
+   "n_expected": 13,
+   "last_speech_end_s": 16.86,
+   "silence_after_speech_s": 0.61
+  },
+  "042013": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 37,
+   "n_expected": 38,
+   "last_speech_end_s": 37.48,
+   "silence_after_speech_s": 1.05
+  },
+  "042014": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 30,
+   "n_expected": 30,
+   "last_speech_end_s": 33.12,
+   "silence_after_speech_s": 0.59
+  },
+  "042015": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 34,
+   "n_expected": 34,
+   "last_speech_end_s": 45.9,
+   "silence_after_speech_s": 1.02
+  },
+  "042016": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 19,
+   "n_expected": 18,
+   "last_speech_end_s": 25.5,
+   "silence_after_speech_s": 0.65
+  },
+  "042017": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 11,
+   "n_expected": 11,
+   "last_speech_end_s": 12.56,
+   "silence_after_speech_s": 0.7
+  },
+  "042018": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 22,
+   "n_expected": 22,
+   "last_speech_end_s": 23.52,
+   "silence_after_speech_s": 0.79
+  },
+  "042019": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 9,
+   "n_expected": 9,
+   "last_speech_end_s": 13.46,
+   "silence_after_speech_s": 0.56
+  },
+  "042020": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 22,
+   "n_expected": 22,
+   "last_speech_end_s": 19.26,
+   "silence_after_speech_s": 0.88
+  },
+  "042021": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 22,
+   "n_expected": 22,
+   "last_speech_end_s": 22.42,
+   "silence_after_speech_s": 0.88
+  },
+  "042022": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 24,
+   "n_expected": 24,
+   "last_speech_end_s": 30.06,
+   "silence_after_speech_s": 0.6
+  },
+  "042023": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 29,
+   "n_expected": 29,
+   "last_speech_end_s": 31.24,
+   "silence_after_speech_s": 0.95
+  },
+  "042024": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 24,
+   "n_expected": 22,
+   "last_speech_end_s": 24.38,
+   "silence_after_speech_s": 0.93
+  },
+  "042025": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 12,
+   "n_expected": 12,
+   "last_speech_end_s": 11.14,
+   "silence_after_speech_s": 0.71
+  },
+  "042026": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 12,
+   "n_expected": 12,
+   "last_speech_end_s": 16.0,
+   "silence_after_speech_s": 0.97
+  },
+  "042027": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 17,
+   "n_expected": 17,
+   "last_speech_end_s": 20.92,
+   "silence_after_speech_s": 0.64
+  },
+  "042028": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 12,
+   "n_expected": 13,
+   "last_speech_end_s": 13.14,
+   "silence_after_speech_s": 0.73
+  },
+  "042029": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 16,
+   "n_expected": 16,
+   "last_speech_end_s": 19.16,
+   "silence_after_speech_s": 0.88
+  },
+  "042030": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 9,
+   "n_expected": 10,
+   "last_speech_end_s": 13.44,
+   "silence_after_speech_s": 0.52
+  },
+  "042031": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 14,
+   "n_expected": 14,
+   "last_speech_end_s": 16.22,
+   "silence_after_speech_s": 0.68
+  },
+  "042032": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 6,
+   "n_expected": 6,
+   "last_speech_end_s": 5.78,
+   "silence_after_speech_s": 1.09
+  },
+  "042033": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 15,
+   "n_expected": 15,
+   "last_speech_end_s": 16.08,
+   "silence_after_speech_s": 0.86
+  },
+  "042034": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 6,
+   "n_expected": 7,
+   "last_speech_end_s": 7.32,
+   "silence_after_speech_s": 0.53
+  },
+  "042035": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 9,
+   "n_expected": 9,
+   "last_speech_end_s": 9.8,
+   "silence_after_speech_s": 0.49
+  },
+  "042036": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 17,
+   "n_expected": 17,
+   "last_speech_end_s": 20.98,
+   "silence_after_speech_s": 0.97
+  },
+  "042037": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 9,
+   "n_expected": 10,
+   "last_speech_end_s": 11.74,
+   "silence_after_speech_s": 0.88
+  },
+  "042038": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 12,
+   "n_expected": 11,
+   "last_speech_end_s": 18.4,
+   "silence_after_speech_s": 0.76
+  },
+  "042039": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 5,
+   "n_expected": 6,
+   "last_speech_end_s": 6.82,
+   "silence_after_speech_s": 0.63
+  },
+  "042040": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 13,
+   "n_expected": 14,
+   "last_speech_end_s": 18.78,
+   "silence_after_speech_s": 0.67
+  },
+  "042041": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 9,
+   "n_expected": 9,
+   "last_speech_end_s": 11.06,
+   "silence_after_speech_s": 0.6
+  },
+  "042042": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 15,
+   "n_expected": 15,
+   "last_speech_end_s": 16.7,
+   "silence_after_speech_s": 0.58
+  },
+  "042043": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 8,
+   "n_expected": 8,
+   "last_speech_end_s": 7.32,
+   "silence_after_speech_s": 0.8
+  },
+  "042044": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 20,
+   "n_expected": 20,
+   "last_speech_end_s": 21.24,
+   "silence_after_speech_s": 0.7
+  },
+  "042045": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 27,
+   "n_expected": 27,
+   "last_speech_end_s": 32.86,
+   "silence_after_speech_s": 0.95
+  },
+  "042046": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 16,
+   "n_expected": 16,
+   "last_speech_end_s": 18.7,
+   "silence_after_speech_s": 0.6
+  },
+  "042047": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 21,
+   "n_expected": 21,
+   "last_speech_end_s": 23.2,
+   "silence_after_speech_s": 0.69
+  },
+  "042048": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 27,
+   "n_expected": 27,
+   "last_speech_end_s": 34.2,
+   "silence_after_speech_s": 0.86
+  },
+  "042049": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 15,
+   "n_expected": 15,
+   "last_speech_end_s": 22.18,
+   "silence_after_speech_s": 0.88
+  },
+  "042050": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 11,
+   "n_expected": 11,
+   "last_speech_end_s": 17.16,
+   "silence_after_speech_s": 0.76
+  },
+  "042051": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 22,
+   "n_expected": 22,
+   "last_speech_end_s": 24.1,
+   "silence_after_speech_s": 0.86
+  },
+  "042052": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 26,
+   "n_expected": 27,
+   "last_speech_end_s": 31.06,
+   "silence_after_speech_s": 0.87
+  },
+  "042053": {
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "n_heard": 14,
+   "n_expected": 15,
+   "last_speech_end_s": 12.78,
+   "silence_after_speech_s": 0.86
+  }
+ },
+ "rule": "surplus_count > 0 means the read heard words after the ayah's last word: the signature of a file cut late. reached_last_word false means the read stopped before the ayah's last word: an early-cut candidate, settled on the envelope."
+}
