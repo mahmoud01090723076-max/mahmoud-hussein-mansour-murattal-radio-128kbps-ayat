@@ -38,9 +38,7 @@ REPO = os.environ.get('REPO', 'mahmoud01090723076-max/mahmoud-hussein-mansour-mu
 OUT = os.path.join(ROOT, 'work', 'mainread', ED)
 CACHE = os.path.join(ROOT, 'work', 'mainread', '_src', ED)
 RAW = 'https://raw.githubusercontent.com/%s/main/%%s.mp3' % REPO
-INSTRUMENT = ("faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, "
-              "vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their "
-              "defaults, unpadded, one whole-file read per delivered file")
+INSTRUMENT = ("faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file")
 
 
 def sha12(p):
