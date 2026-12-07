@@ -740,3 +740,21 @@ and they do different halves. This section replaces the claim with the measureme
 The lesson is the same family as the read_record fields: a documented processing step that no tool
 performs is a claim about audio, and whoever re-encodes next will believe it. The tree must be able to
 prove what it says about itself.
+
+### Corroborated on this build's own files
+
+The fade paragraph above is now measured here, on this tree's audio, not quoted from the build that
+first found it. Method: 48 kHz mono decode, 5 ms RMS frames, master 11356924 decoded at the offsets in
+`work/spans_001.json`.
+
+  * **head**: the file rises 6.5e-6 to 3.6e-4 over about 25 ms in 001001 - and the MASTER rises the same
+    way, 1.6e-6 to 1.9e-4, at the same offset. The rise is the reciter's attack in the source, not a
+    fade this build applies. **No head fade**, confirmed against the source rather than assumed from the
+    envelope, which is the only way to tell the two apart.
+  * **tail**: the file falls to 1.8e-5 in its last frames while the master holds 1.5e-4 to the end.
+    **A tail fade, and it is ours.** Same shape in 001002 and 001003 and in the 64k edition.
+
+The magnitudes differ from the El-Khosht build's figures (1.53e-4 falling to 1.18e-5 there) because the
+frame size and the window are different; the conclusion is the same and the readings are two facts, not
+one. Agreement between two instruments over two windows is corroboration; quoting one instrument's
+numbers as another tree's measurement is not.
