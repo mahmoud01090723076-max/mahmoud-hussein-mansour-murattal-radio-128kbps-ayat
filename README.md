@@ -616,3 +616,31 @@ Correct the copy where it is read; do not rewrite history to fix a number.
 wA's independent reproduction reads 110. Diff the two mechanically against the row key, and note where
 they differ: the four cells that disagree are deficit 4 (this tree 32, wA 30), 6 (12 / 14), 10 (5 / 6)
 and 13 (1 / 3). Every other cell matches, so the disagreement is confined to those four groups.
+
+## A run that stops on the window is a floor, not a measurement
+
+The seam instrument walks back through consecutive voiced frames until it meets a quiet frame, and the
+window is how far back it is allowed to look. When a run reaches the window width and stops because
+the window ended, the number it returns is a **lower bound**. It is not the length of the sound, and
+the level ratio computed from it is not a measurement of how balanced the seam is.
+
+That matters because of the direction it fails in: a floor understates the longer side, so the ratio
+comes out closer to 1 than the audio is, and a balanced-looking ratio is the shape that hides a defect
+rather than raising a false one. It also reads as agreement with a shorter read, which is exactly how
+it passes as a result. 044034|044035 did this at a 3.0 s window: the head read 3.00 s and stopped on
+the window; at 8 s it read 7.10 s and stopped quiet.
+
+What the sweep does now, and what any later run must do:
+  * a window wide enough that every run that stops, stops on silence, and the width recorded with the
+    reading;
+  * a run that still stops on the window at the widest width affordable is marked as a floor in its
+    row and excluded from every ratio, and from every corpus figure that will be quoted.
+
+Measured over parts 001-059 at a 3.0 s window: 5,091 seams, **6 stopped on the window** (4 on the tail
+side, 2 on the head side) - 0.12% of the sweep, and that is the size of the hole the 3.0 s figures had.
+Re-measured at 8 s: 5 of the 6 stopped on silence; one (012095|012096, head) still stopped on the window
+at 8 s and is marked a floor, and its ratio 10.57 is far outside the allowance either way.
+
+The flagged set is unchanged by the correction: 011109|011110 (tail 3.10 s, head 1.80 s, ratio 1.58),
+040073|040074 (tail 0.60 s, head 2.90 s, ratio 1.22) and 044034|044035 (tail 0.90 s, head 7.10 s, ratio
+2.69). Same three, none new, none cleared.
