@@ -605,3 +605,14 @@ flagged - the same three the 0.5 s instrument flagged, none new and none cleared
 
 044034|044035 was measured on the **pre-re-cut** pair. The replacement (044034 ending at 1079.950,
 044035 opening on the second ليقولون) is unmeasured until the new files are in hand.
+
+## exit 20: the count is the file, not any prose about it
+
+The population file `work/exit20_population.json` is the number. A total quoted in a commit message,
+a report or this README is a copy of it and it goes stale the moment a lane merges: the 009 merge
+added 009117, so the population reads **108** now, not the 107 that one commit message of mine says.
+Correct the copy where it is read; do not rewrite history to fix a number.
+
+wA's independent reproduction reads 110. Diff the two mechanically against the row key, and note where
+they differ: the four cells that disagree are deficit 4 (this tree 32, wA 30), 6 (12 / 14), 10 (5 / 6)
+and 13 (1 / 3). Every other cell matches, so the disagreement is confined to those four groups.
