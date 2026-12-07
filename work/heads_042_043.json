@@ -1,0 +1,282 @@
+{
+ "table": "spans_042_043.json",
+ "instrument": "faster-whisper 1.2.1 small int8 CPU ar beam1 word_ts on, condition_on_previous_text off, vad_filter off, first 8.0 s window only",
+ "rows": [
+  {
+   "file": "042000",
+   "first_heard": " بسم",
+   "first_expected": "بسم",
+   "n_tokens_8s": 4,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042001",
+   "status": "muqatta'at (113)"
+  },
+  {
+   "file": "042002",
+   "first_heard": " أين",
+   "first_expected": "عٓسٓقٓ",
+   "n_tokens_8s": 2,
+   "head_cls": "UNEXPLAINED",
+   "head_ok": false
+  },
+  {
+   "file": "042003",
+   "first_heard": " كذلك",
+   "first_expected": "كَذَٰلِكَ",
+   "n_tokens_8s": 9,
+   "head_cls": "exact [dagger fold]",
+   "head_ok": true
+  },
+  {
+   "file": "042004",
+   "first_heard": " لهما",
+   "first_expected": "لَهُۥ",
+   "n_tokens_8s": 9,
+   "head_cls": "opening-word fusion (112)",
+   "head_ok": true
+  },
+  {
+   "file": "042005",
+   "first_heard": " تقادوا",
+   "first_expected": "تَكَادُ",
+   "n_tokens_8s": 5,
+   "head_cls": "UNEXPLAINED",
+   "head_ok": false
+  },
+  {
+   "file": "042006",
+   "first_heard": " والذين",
+   "first_expected": "وَٱلَّذِينَ",
+   "n_tokens_8s": 6,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042007",
+   "first_heard": " وكذلك",
+   "first_expected": "وَكَذَٰلِكَ",
+   "n_tokens_8s": 6,
+   "head_cls": "exact [dagger fold]",
+   "head_ok": true
+  },
+  {
+   "file": "042008",
+   "first_heard": " ولو",
+   "first_expected": "وَلَوْ",
+   "n_tokens_8s": 6,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042009",
+   "first_heard": " أم",
+   "first_expected": "أَمِ",
+   "n_tokens_8s": 5,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042010",
+   "first_heard": " وما",
+   "first_expected": "وَمَا",
+   "n_tokens_8s": 8,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042011",
+   "first_heard": " فاطر",
+   "first_expected": "فَاطِرُ",
+   "n_tokens_8s": 7,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042012",
+   "first_heard": " له",
+   "first_expected": "لَهُۥ",
+   "n_tokens_8s": 6,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042013",
+   "first_heard": " شرع",
+   "first_expected": "شَرَعَ",
+   "n_tokens_8s": 9,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042014",
+   "first_heard": " وما",
+   "first_expected": "وَمَا",
+   "n_tokens_8s": 7,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042015",
+   "first_heard": " فلذلك",
+   "first_expected": "فَلِذَٰلِكَ",
+   "n_tokens_8s": 7,
+   "head_cls": "exact [dagger fold]",
+   "head_ok": true
+  },
+  {
+   "file": "042016",
+   "first_heard": " والذين",
+   "first_expected": "وَٱلَّذِينَ",
+   "n_tokens_8s": 7,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042017",
+   "first_heard": " الله",
+   "first_expected": "ٱللَّهُ",
+   "n_tokens_8s": 6,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042018",
+   "first_heard": " يستاجل",
+   "first_expected": "يَسْتَعْجِلُ",
+   "n_tokens_8s": 8,
+   "head_cls": "recogniser spelling, one letter",
+   "head_ok": true
+  },
+  {
+   "file": "042019",
+   "first_heard": " الله",
+   "first_expected": "ٱللَّهُ",
+   "n_tokens_8s": 6,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042020",
+   "first_heard": " من",
+   "first_expected": "مَن",
+   "n_tokens_8s": 9,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042021",
+   "first_heard": " أم",
+   "first_expected": "أَمْ",
+   "n_tokens_8s": 10,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042022",
+   "first_heard": " ترى",
+   "first_expected": "تَرَى",
+   "n_tokens_8s": 7,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042023",
+   "first_heard": " ذلك",
+   "first_expected": "ذَٰلِكَ",
+   "n_tokens_8s": 8,
+   "head_cls": "exact [dagger fold]",
+   "head_ok": true
+  },
+  {
+   "file": "042024",
+   "first_heard": " أم",
+   "first_expected": "أَمْ",
+   "n_tokens_8s": 8,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042025",
+   "first_heard": " وهو",
+   "first_expected": "وَهُوَ",
+   "n_tokens_8s": 9,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042026",
+   "first_heard": " ويستجيب",
+   "first_expected": "وَيَسْتَجِيبُ",
+   "n_tokens_8s": 6,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042027",
+   "first_heard": " ولو",
+   "first_expected": "وَلَوْ",
+   "n_tokens_8s": 9,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042028",
+   "first_heard": " وهو",
+   "first_expected": "وَهُوَ",
+   "n_tokens_8s": 9,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042029",
+   "first_heard": " ومن",
+   "first_expected": "وَمِنْ",
+   "n_tokens_8s": 8,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042030",
+   "first_heard": " وما",
+   "first_expected": "وَمَآ",
+   "n_tokens_8s": 6,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042031",
+   "first_heard": " وما",
+   "first_expected": "وَمَآ",
+   "n_tokens_8s": 7,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042032",
+   "first_heard": " ومن",
+   "first_expected": "وَمِنْ",
+   "n_tokens_8s": 6,
+   "head_cls": "exact",
+   "head_ok": true
+  },
+  {
+   "file": "042033",
+   "first_heard": " أي",
+   "first_expected": "إِن",
+   "n_tokens_8s": 8,
+   "head_cls": "recogniser spelling, one letter",
+   "head_ok": true
+  },
+  {
+   "file": "042034",
+   "first_heard": " أو",
+   "first_expected": "أَوْ",
+   "n_tokens_8s": 6,
+   "head_cls": "exact",
+   "head_ok": true
+  }
+ ]
+}

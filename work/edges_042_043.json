@@ -1,0 +1,1354 @@
+{
+ "tables": [
+  "spans_042_043.json"
+ ],
+ "rows": 144,
+ "graded": 53,
+ "not_graded": [
+  "042001",
+  "043000",
+  "043001",
+  "043002",
+  "043003",
+  "043004",
+  "043005",
+  "043006",
+  "043007",
+  "043008",
+  "043009",
+  "043010",
+  "043011",
+  "043012",
+  "043013",
+  "043014",
+  "043015",
+  "043016",
+  "043017",
+  "043018",
+  "043019",
+  "043020",
+  "043021",
+  "043022",
+  "043023",
+  "043024",
+  "043025",
+  "043026",
+  "043027",
+  "043028",
+  "043029",
+  "043030",
+  "043031",
+  "043032",
+  "043033",
+  "043034",
+  "043035",
+  "043036",
+  "043037",
+  "043038",
+  "043039",
+  "043040",
+  "043041",
+  "043042",
+  "043043",
+  "043044",
+  "043045",
+  "043046",
+  "043047",
+  "043048",
+  "043049",
+  "043050",
+  "043051",
+  "043052",
+  "043053",
+  "043054",
+  "043055",
+  "043056",
+  "043057",
+  "043058",
+  "043059",
+  "043060",
+  "043061",
+  "043062",
+  "043063",
+  "043064",
+  "043065",
+  "043066",
+  "043067",
+  "043068",
+  "043069",
+  "043070",
+  "043071",
+  "043072",
+  "043073",
+  "043074",
+  "043075",
+  "043076",
+  "043077",
+  "043078",
+  "043079",
+  "043080",
+  "043081",
+  "043082",
+  "043083",
+  "043084",
+  "043085",
+  "043086",
+  "043087",
+  "043088",
+  "043089"
+ ],
+ "first_ok": 52,
+ "last_ok": 52,
+ "both_ok": 52,
+ "first_classes": {
+  "exact": 42,
+  "UNEXPLAINED": 1,
+  "exact [dagger fold]": 5,
+  "opening-word fusion (112)": 1,
+  "recogniser spelling, one letter": 3,
+  "recogniser spelling, two letters": 1
+ },
+ "last_classes": {
+  "exact": 49,
+  "UNEXPLAINED": 1,
+  "recogniser spelling, one letter": 3
+ },
+ "fails": [
+  {
+   "file": "042002",
+   "first_heard": "أين",
+   "last_heard": "قاب",
+   "first_expected": "عٓسٓقٓ",
+   "last_expected": "عٓسٓقٓ",
+   "n": 3,
+   "expected": 1,
+   "first_cls": "UNEXPLAINED",
+   "last_cls": "UNEXPLAINED",
+   "dur_s": 9.705,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 9.32,
+   "tail_gap_s": 0.38,
+   "verdict": "FAIL:first+last",
+   "fault_candidate": "cut fault candidate (transcript reaches file end)",
+   "head_note": "opening edge: transcript starts at 0.00 s"
+  }
+ ],
+ "instrument_ref": "readfile.py work/tools, ED=128, local bytes from main HEAD clone",
+ "ref_file": "/home/sandbox/work/repo/work/tools/quran-uthmani.txt",
+ "files": [
+  {
+   "file": "042000",
+   "first_heard": "بسم",
+   "last_heard": "الرحيم",
+   "first_expected": "بسم",
+   "last_expected": "الرحيم",
+   "n": 4,
+   "expected": 4,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 4.35,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 3.3,
+   "tail_gap_s": 1.05,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042001",
+   "status": "muqatta'at, excluded (113)"
+  },
+  {
+   "file": "042002",
+   "first_heard": "أين",
+   "last_heard": "قاب",
+   "first_expected": "عٓسٓقٓ",
+   "last_expected": "عٓسٓقٓ",
+   "n": 3,
+   "expected": 1,
+   "first_cls": "UNEXPLAINED",
+   "last_cls": "UNEXPLAINED",
+   "dur_s": 9.705,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 9.32,
+   "tail_gap_s": 0.38,
+   "verdict": "FAIL:first+last",
+   "fault_candidate": "cut fault candidate (transcript reaches file end)",
+   "head_note": "opening edge: transcript starts at 0.00 s"
+  },
+  {
+   "file": "042003",
+   "first_heard": "كذلك",
+   "last_heard": "الحكيم",
+   "first_expected": "كَذَٰلِكَ",
+   "last_expected": "ٱلْحَكِيمُ",
+   "n": 10,
+   "expected": 10,
+   "first_cls": "exact [dagger fold]",
+   "last_cls": "exact",
+   "dur_s": 9.992,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 9.36,
+   "tail_gap_s": 0.63,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042004",
+   "first_heard": "لهما",
+   "last_heard": "العظيم",
+   "first_expected": "لَهُۥ",
+   "last_expected": "ٱلْعَظِيمُ",
+   "n": 9,
+   "expected": 10,
+   "first_cls": "opening-word fusion (112)",
+   "last_cls": "exact",
+   "dur_s": 9.491,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 8.44,
+   "tail_gap_s": 1.05,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042005",
+   "first_heard": "تكاد",
+   "last_heard": "الرحيم",
+   "first_expected": "تَكَادُ",
+   "last_expected": "ٱلرَّحِيمُ",
+   "n": 19,
+   "expected": 19,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 25.772,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 24.86,
+   "tail_gap_s": 0.91,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042006",
+   "first_heard": "والذين",
+   "last_heard": "بوكيل",
+   "first_expected": "وَٱلَّذِينَ",
+   "last_expected": "بِوَكِيلٍ",
+   "n": 12,
+   "expected": 12,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 15.348,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 14.6,
+   "tail_gap_s": 0.75,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042007",
+   "first_heard": "وكذلك",
+   "last_heard": "السعير",
+   "first_expected": "وَكَذَٰلِكَ",
+   "last_expected": "ٱلسَّعِيرِ",
+   "n": 22,
+   "expected": 22,
+   "first_cls": "exact [dagger fold]",
+   "last_cls": "exact",
+   "dur_s": 25.185,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 24.34,
+   "tail_gap_s": 0.84,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042008",
+   "first_heard": "ولو",
+   "last_heard": "نصير",
+   "first_expected": "وَلَوْ",
+   "last_expected": "نَصِيرٍ",
+   "n": 18,
+   "expected": 19,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 24.014,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 23.32,
+   "tail_gap_s": 0.69,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042009",
+   "first_heard": "أم",
+   "last_heard": "قدير",
+   "first_expected": "أَمِ",
+   "last_expected": "قَدِيرٌ",
+   "n": 16,
+   "expected": 16,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 19.541,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 18.7,
+   "tail_gap_s": 0.84,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042010",
+   "first_heard": "وما",
+   "last_heard": "انيب",
+   "first_expected": "وَمَا",
+   "last_expected": "أُنِيبُ",
+   "n": 15,
+   "expected": 15,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 17.294,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 16.58,
+   "tail_gap_s": 0.71,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042011",
+   "first_heard": "فاطر",
+   "last_heard": "البصير",
+   "first_expected": "فَاطِرُ",
+   "last_expected": "ٱلْبَصِيرُ",
+   "n": 19,
+   "expected": 19,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 23.698,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 22.98,
+   "tail_gap_s": 0.72,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042012",
+   "first_heard": "له",
+   "last_heard": "عليم",
+   "first_expected": "لَهُۥ",
+   "last_expected": "عَلِيمٌ",
+   "n": 13,
+   "expected": 13,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 17.467,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 16.86,
+   "tail_gap_s": 0.61,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042013",
+   "first_heard": "شرع",
+   "last_heard": "ينيب",
+   "first_expected": "شَرَعَ",
+   "last_expected": "يُنِيبُ",
+   "n": 37,
+   "expected": 38,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 38.53,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 37.48,
+   "tail_gap_s": 1.05,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042014",
+   "first_heard": "وما",
+   "last_heard": "ريب",
+   "first_expected": "وَمَا",
+   "last_expected": "مُرِيبٍ",
+   "n": 30,
+   "expected": 30,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, one letter",
+   "dur_s": 33.708,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 33.12,
+   "tail_gap_s": 0.59,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042015",
+   "first_heard": "فلذلك",
+   "last_heard": "المصير",
+   "first_expected": "فَلِذَٰلِكَ",
+   "last_expected": "ٱلْمَصِيرُ",
+   "n": 34,
+   "expected": 34,
+   "first_cls": "exact [dagger fold]",
+   "last_cls": "exact",
+   "dur_s": 46.923,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 45.9,
+   "tail_gap_s": 1.02,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042016",
+   "first_heard": "والذين",
+   "last_heard": "شديد",
+   "first_expected": "وَٱلَّذِينَ",
+   "last_expected": "شَدِيدٌ",
+   "n": 19,
+   "expected": 18,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 26.152,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 25.5,
+   "tail_gap_s": 0.65,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042017",
+   "first_heard": "الله",
+   "last_heard": "قريب",
+   "first_expected": "ٱللَّهُ",
+   "last_expected": "قَرِيبٌ",
+   "n": 11,
+   "expected": 11,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 13.257,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 12.56,
+   "tail_gap_s": 0.7,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042018",
+   "first_heard": "يستاجل",
+   "last_heard": "بعيد",
+   "first_expected": "يَسْتَعْجِلُ",
+   "last_expected": "بَعِيدٍ",
+   "n": 22,
+   "expected": 22,
+   "first_cls": "recogniser spelling, one letter",
+   "last_cls": "exact",
+   "dur_s": 24.311,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 23.52,
+   "tail_gap_s": 0.79,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042019",
+   "first_heard": "الله",
+   "last_heard": "العزيز",
+   "first_expected": "ٱللَّهُ",
+   "last_expected": "ٱلْعَزِيزُ",
+   "n": 9,
+   "expected": 9,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 14.017,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 13.46,
+   "tail_gap_s": 0.56,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042020",
+   "first_heard": "من",
+   "last_heard": "نصيب",
+   "first_expected": "مَن",
+   "last_expected": "نَّصِيبٍ",
+   "n": 22,
+   "expected": 22,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 20.135,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 19.26,
+   "tail_gap_s": 0.88,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042021",
+   "first_heard": "أم",
+   "last_heard": "أليم",
+   "first_expected": "أَمْ",
+   "last_expected": "أَلِيمٌ",
+   "n": 22,
+   "expected": 22,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 23.302,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 22.42,
+   "tail_gap_s": 0.88,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042022",
+   "first_heard": "ترى",
+   "last_heard": "الكبير",
+   "first_expected": "تَرَى",
+   "last_expected": "ٱلْكَبِيرُ",
+   "n": 24,
+   "expected": 24,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 30.658,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 30.06,
+   "tail_gap_s": 0.6,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042023",
+   "first_heard": "ذلك",
+   "last_heard": "شكور",
+   "first_expected": "ذَٰلِكَ",
+   "last_expected": "شَكُورٌ",
+   "n": 29,
+   "expected": 29,
+   "first_cls": "exact [dagger fold]",
+   "last_cls": "exact",
+   "dur_s": 32.188,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 31.24,
+   "tail_gap_s": 0.95,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042024",
+   "first_heard": "أم",
+   "last_heard": "الصدور",
+   "first_expected": "أَمْ",
+   "last_expected": "ٱلصُّدُورِ",
+   "n": 24,
+   "expected": 22,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 25.307,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 24.38,
+   "tail_gap_s": 0.93,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042025",
+   "first_heard": "وهو",
+   "last_heard": "تفعلون",
+   "first_expected": "وَهُوَ",
+   "last_expected": "تَفْعَلُونَ",
+   "n": 12,
+   "expected": 12,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 11.845,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 11.14,
+   "tail_gap_s": 0.71,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042026",
+   "first_heard": "ويستجيب",
+   "last_heard": "شديد",
+   "first_expected": "وَيَسْتَجِيبُ",
+   "last_expected": "شَدِيدٌ",
+   "n": 12,
+   "expected": 12,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 16.97,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 16.0,
+   "tail_gap_s": 0.97,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042027",
+   "first_heard": "ولو",
+   "last_heard": "بصير",
+   "first_expected": "وَلَوْ",
+   "last_expected": "بَصِيرٌ",
+   "n": 17,
+   "expected": 17,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 21.56,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 20.92,
+   "tail_gap_s": 0.64,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042028",
+   "first_heard": "وهو",
+   "last_heard": "الحميد",
+   "first_expected": "وَهُوَ",
+   "last_expected": "ٱلْحَمِيدُ",
+   "n": 12,
+   "expected": 13,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 13.87,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 13.14,
+   "tail_gap_s": 0.73,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042029",
+   "first_heard": "ومن",
+   "last_heard": "قدير",
+   "first_expected": "وَمِنْ",
+   "last_expected": "قَدِيرٌ",
+   "n": 16,
+   "expected": 16,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 20.04,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 19.16,
+   "tail_gap_s": 0.88,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042030",
+   "first_heard": "وما",
+   "last_heard": "كثير",
+   "first_expected": "وَمَآ",
+   "last_expected": "كَثِيرٍ",
+   "n": 9,
+   "expected": 10,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 13.962,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 13.44,
+   "tail_gap_s": 0.52,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042031",
+   "first_heard": "وما",
+   "last_heard": "نصير",
+   "first_expected": "وَمَآ",
+   "last_expected": "نَصِيرٍ",
+   "n": 14,
+   "expected": 14,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 16.903,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 16.22,
+   "tail_gap_s": 0.68,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042032",
+   "first_heard": "ومن",
+   "last_heard": "الأعلام",
+   "first_expected": "وَمِنْ",
+   "last_expected": "كَٱلْأَعْلَٰمِ",
+   "n": 6,
+   "expected": 6,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, one letter",
+   "dur_s": 6.867,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 5.78,
+   "tail_gap_s": 1.09,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042033",
+   "first_heard": "إن",
+   "last_heard": "شكور",
+   "first_expected": "إِن",
+   "last_expected": "شَكُورٍ",
+   "n": 15,
+   "expected": 15,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 16.943,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 16.08,
+   "tail_gap_s": 0.86,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042034",
+   "first_heard": "أو",
+   "last_heard": "كثير",
+   "first_expected": "أَوْ",
+   "last_expected": "كَثِيرٍ",
+   "n": 6,
+   "expected": 7,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 7.852,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 7.32,
+   "tail_gap_s": 0.53,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042035",
+   "first_heard": "ويعلم",
+   "last_heard": "محيص",
+   "first_expected": "وَيَعْلَمَ",
+   "last_expected": "مَّحِيصٍ",
+   "n": 9,
+   "expected": 9,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 10.293,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 9.8,
+   "tail_gap_s": 0.49,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042036",
+   "first_heard": "فما",
+   "last_heard": "يتوكلون",
+   "first_expected": "فَمَآ",
+   "last_expected": "يَتَوَكَّلُونَ",
+   "n": 17,
+   "expected": 17,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 21.955,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 20.98,
+   "tail_gap_s": 0.97,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042037",
+   "first_heard": "والذين",
+   "last_heard": "يغفرون",
+   "first_expected": "وَٱلَّذِينَ",
+   "last_expected": "يَغْفِرُونَ",
+   "n": 9,
+   "expected": 10,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 12.618,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 11.74,
+   "tail_gap_s": 0.88,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042038",
+   "first_heard": "والذين",
+   "last_heard": "ينفقون",
+   "first_expected": "وَٱلَّذِينَ",
+   "last_expected": "يُنفِقُونَ",
+   "n": 12,
+   "expected": 11,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 19.157,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 18.4,
+   "tail_gap_s": 0.76,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042039",
+   "first_heard": "والذين",
+   "last_heard": "ياتصرون",
+   "first_expected": "وَٱلَّذِينَ",
+   "last_expected": "يَنتَصِرُونَ",
+   "n": 5,
+   "expected": 6,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, one letter",
+   "dur_s": 7.448,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 6.82,
+   "tail_gap_s": 0.63,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042040",
+   "first_heard": "وجزاء",
+   "last_heard": "الظالمين",
+   "first_expected": "وَجَزَٰٓؤُا۟",
+   "last_expected": "ٱلظَّٰلِمِينَ",
+   "n": 13,
+   "expected": 14,
+   "first_cls": "recogniser spelling, two letters",
+   "last_cls": "exact",
+   "dur_s": 19.455,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 18.78,
+   "tail_gap_s": 0.67,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042041",
+   "first_heard": "ولمن",
+   "last_heard": "سبيل",
+   "first_expected": "وَلَمَنِ",
+   "last_expected": "سَبِيلٍ",
+   "n": 9,
+   "expected": 9,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 11.659,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 11.06,
+   "tail_gap_s": 0.6,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042042",
+   "first_heard": "إنما",
+   "last_heard": "أليم",
+   "first_expected": "إِنَّمَا",
+   "last_expected": "أَلِيمٌ",
+   "n": 15,
+   "expected": 15,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 17.281,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 16.7,
+   "tail_gap_s": 0.58,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042043",
+   "first_heard": "ولما",
+   "last_heard": "الأمور",
+   "first_expected": "وَلَمَن",
+   "last_expected": "ٱلْأُمُورِ",
+   "n": 8,
+   "expected": 8,
+   "first_cls": "recogniser spelling, one letter",
+   "last_cls": "exact",
+   "dur_s": 8.125,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 7.32,
+   "tail_gap_s": 0.8,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042044",
+   "first_heard": "ومن",
+   "last_heard": "سبيل",
+   "first_expected": "وَمَن",
+   "last_expected": "سَبِيلٍ",
+   "n": 20,
+   "expected": 20,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 21.944,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 21.24,
+   "tail_gap_s": 0.7,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042045",
+   "first_heard": "وتراهم",
+   "last_heard": "مقيم",
+   "first_expected": "وَتَرَىٰهُمْ",
+   "last_expected": "مُّقِيمٍ",
+   "n": 27,
+   "expected": 27,
+   "first_cls": "recogniser spelling, one letter",
+   "last_cls": "exact",
+   "dur_s": 33.813,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 32.86,
+   "tail_gap_s": 0.95,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042046",
+   "first_heard": "وما",
+   "last_heard": "سبيل",
+   "first_expected": "وَمَا",
+   "last_expected": "سَبِيلٍ",
+   "n": 16,
+   "expected": 16,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 19.303,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 18.7,
+   "tail_gap_s": 0.6,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042047",
+   "first_heard": "استجيبوا",
+   "last_heard": "نكير",
+   "first_expected": "ٱسْتَجِيبُوا۟",
+   "last_expected": "نَّكِيرٍ",
+   "n": 21,
+   "expected": 21,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 23.887,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 23.2,
+   "tail_gap_s": 0.69,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042048",
+   "first_heard": "فإن",
+   "last_heard": "كفور",
+   "first_expected": "فَإِنْ",
+   "last_expected": "كَفُورٌ",
+   "n": 27,
+   "expected": 27,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 35.06,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 34.2,
+   "tail_gap_s": 0.86,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042049",
+   "first_heard": "لله",
+   "last_heard": "الذكور",
+   "first_expected": "لِّلَّهِ",
+   "last_expected": "ٱلذُّكُورَ",
+   "n": 15,
+   "expected": 15,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 23.058,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 22.18,
+   "tail_gap_s": 0.88,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042050",
+   "first_heard": "أو",
+   "last_heard": "قدير",
+   "first_expected": "أَوْ",
+   "last_expected": "قَدِيرٌ",
+   "n": 11,
+   "expected": 11,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 17.919,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 17.16,
+   "tail_gap_s": 0.76,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042051",
+   "first_heard": "وما",
+   "last_heard": "حكيم",
+   "first_expected": "وَمَا",
+   "last_expected": "حَكِيمٌ",
+   "n": 22,
+   "expected": 22,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 24.965,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 24.1,
+   "tail_gap_s": 0.86,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042052",
+   "first_heard": "وكذلك",
+   "last_heard": "مستقيم",
+   "first_expected": "وَكَذَٰلِكَ",
+   "last_expected": "مُّسْتَقِيمٍ",
+   "n": 26,
+   "expected": 27,
+   "first_cls": "exact [dagger fold]",
+   "last_cls": "exact",
+   "dur_s": 31.931,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 31.06,
+   "tail_gap_s": 0.87,
+   "verdict": "PASS"
+  },
+  {
+   "file": "042053",
+   "first_heard": "صراط",
+   "last_heard": "الأمور",
+   "first_expected": "صِرَٰطِ",
+   "last_expected": "ٱلْأُمُورُ",
+   "n": 14,
+   "expected": 15,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "dur_s": 13.64,
+   "first_word_start_s": 0.0,
+   "last_word_end_s": 12.78,
+   "tail_gap_s": 0.86,
+   "verdict": "PASS"
+  },
+  {
+   "file": "043000",
+   "status": "no read"
+  },
+  {
+   "file": "043001",
+   "status": "no read"
+  },
+  {
+   "file": "043002",
+   "status": "no read"
+  },
+  {
+   "file": "043003",
+   "status": "no read"
+  },
+  {
+   "file": "043004",
+   "status": "no read"
+  },
+  {
+   "file": "043005",
+   "status": "no read"
+  },
+  {
+   "file": "043006",
+   "status": "no read"
+  },
+  {
+   "file": "043007",
+   "status": "no read"
+  },
+  {
+   "file": "043008",
+   "status": "no read"
+  },
+  {
+   "file": "043009",
+   "status": "no read"
+  },
+  {
+   "file": "043010",
+   "status": "no read"
+  },
+  {
+   "file": "043011",
+   "status": "no read"
+  },
+  {
+   "file": "043012",
+   "status": "no read"
+  },
+  {
+   "file": "043013",
+   "status": "no read"
+  },
+  {
+   "file": "043014",
+   "status": "no read"
+  },
+  {
+   "file": "043015",
+   "status": "no read"
+  },
+  {
+   "file": "043016",
+   "status": "no read"
+  },
+  {
+   "file": "043017",
+   "status": "no read"
+  },
+  {
+   "file": "043018",
+   "status": "no read"
+  },
+  {
+   "file": "043019",
+   "status": "no read"
+  },
+  {
+   "file": "043020",
+   "status": "no read"
+  },
+  {
+   "file": "043021",
+   "status": "no read"
+  },
+  {
+   "file": "043022",
+   "status": "no read"
+  },
+  {
+   "file": "043023",
+   "status": "no read"
+  },
+  {
+   "file": "043024",
+   "status": "no read"
+  },
+  {
+   "file": "043025",
+   "status": "no read"
+  },
+  {
+   "file": "043026",
+   "status": "no read"
+  },
+  {
+   "file": "043027",
+   "status": "no read"
+  },
+  {
+   "file": "043028",
+   "status": "no read"
+  },
+  {
+   "file": "043029",
+   "status": "no read"
+  },
+  {
+   "file": "043030",
+   "status": "no read"
+  },
+  {
+   "file": "043031",
+   "status": "no read"
+  },
+  {
+   "file": "043032",
+   "status": "no read"
+  },
+  {
+   "file": "043033",
+   "status": "no read"
+  },
+  {
+   "file": "043034",
+   "status": "no read"
+  },
+  {
+   "file": "043035",
+   "status": "no read"
+  },
+  {
+   "file": "043036",
+   "status": "no read"
+  },
+  {
+   "file": "043037",
+   "status": "no read"
+  },
+  {
+   "file": "043038",
+   "status": "no read"
+  },
+  {
+   "file": "043039",
+   "status": "no read"
+  },
+  {
+   "file": "043040",
+   "status": "no read"
+  },
+  {
+   "file": "043041",
+   "status": "no read"
+  },
+  {
+   "file": "043042",
+   "status": "no read"
+  },
+  {
+   "file": "043043",
+   "status": "no read"
+  },
+  {
+   "file": "043044",
+   "status": "no read"
+  },
+  {
+   "file": "043045",
+   "status": "no read"
+  },
+  {
+   "file": "043046",
+   "status": "no read"
+  },
+  {
+   "file": "043047",
+   "status": "no read"
+  },
+  {
+   "file": "043048",
+   "status": "no read"
+  },
+  {
+   "file": "043049",
+   "status": "no read"
+  },
+  {
+   "file": "043050",
+   "status": "no read"
+  },
+  {
+   "file": "043051",
+   "status": "no read"
+  },
+  {
+   "file": "043052",
+   "status": "no read"
+  },
+  {
+   "file": "043053",
+   "status": "no read"
+  },
+  {
+   "file": "043054",
+   "status": "no read"
+  },
+  {
+   "file": "043055",
+   "status": "no read"
+  },
+  {
+   "file": "043056",
+   "status": "no read"
+  },
+  {
+   "file": "043057",
+   "status": "no read"
+  },
+  {
+   "file": "043058",
+   "status": "no read"
+  },
+  {
+   "file": "043059",
+   "status": "no read"
+  },
+  {
+   "file": "043060",
+   "status": "no read"
+  },
+  {
+   "file": "043061",
+   "status": "no read"
+  },
+  {
+   "file": "043062",
+   "status": "no read"
+  },
+  {
+   "file": "043063",
+   "status": "no read"
+  },
+  {
+   "file": "043064",
+   "status": "no read"
+  },
+  {
+   "file": "043065",
+   "status": "no read"
+  },
+  {
+   "file": "043066",
+   "status": "no read"
+  },
+  {
+   "file": "043067",
+   "status": "no read"
+  },
+  {
+   "file": "043068",
+   "status": "no read"
+  },
+  {
+   "file": "043069",
+   "status": "no read"
+  },
+  {
+   "file": "043070",
+   "status": "no read"
+  },
+  {
+   "file": "043071",
+   "status": "no read"
+  },
+  {
+   "file": "043072",
+   "status": "no read"
+  },
+  {
+   "file": "043073",
+   "status": "no read"
+  },
+  {
+   "file": "043074",
+   "status": "no read"
+  },
+  {
+   "file": "043075",
+   "status": "no read"
+  },
+  {
+   "file": "043076",
+   "status": "no read"
+  },
+  {
+   "file": "043077",
+   "status": "no read"
+  },
+  {
+   "file": "043078",
+   "status": "no read"
+  },
+  {
+   "file": "043079",
+   "status": "no read"
+  },
+  {
+   "file": "043080",
+   "status": "no read"
+  },
+  {
+   "file": "043081",
+   "status": "no read"
+  },
+  {
+   "file": "043082",
+   "status": "no read"
+  },
+  {
+   "file": "043083",
+   "status": "no read"
+  },
+  {
+   "file": "043084",
+   "status": "no read"
+  },
+  {
+   "file": "043085",
+   "status": "no read"
+  },
+  {
+   "file": "043086",
+   "status": "no read"
+  },
+  {
+   "file": "043087",
+   "status": "no read"
+  },
+  {
+   "file": "043088",
+   "status": "no read"
+  },
+  {
+   "file": "043089",
+   "status": "no read"
+  }
+ ]
+}
