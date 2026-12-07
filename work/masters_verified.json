@@ -1,0 +1,72 @@
+{
+ "11356951": {
+  "bytes": 27753645,
+  "catalogue_s": 1735,
+  "decoded_s": 1734.565,
+  "delta_s": 0.435,
+  "part": 35,
+  "sha1_12": "da68ad86e203",
+  "stream": "mp3 48000 Hz 2 ch 128 kbps",
+  "verified": true
+ },
+ "11356954": {
+  "bytes": 27888045,
+  "catalogue_s": 1743,
+  "decoded_s": 1742.965,
+  "delta_s": 0.035,
+  "part": 33,
+  "sha1_12": "21b1a7e295fe",
+  "stream": "mp3 48000 Hz 2 ch 128 kbps",
+  "verified": true
+ },
+ "11356956": {
+  "bytes": 28846509,
+  "catalogue_s": 1803,
+  "decoded_s": 1802.869,
+  "delta_s": 0.131,
+  "part": 34,
+  "sha1_12": "fef2c464eacc",
+  "stream": "mp3 48000 Hz 2 ch 128 kbps",
+  "verified": true
+ },
+ "11356957": {
+  "bytes": 29206317,
+  "catalogue_s": 1825,
+  "decoded_s": 1825.357,
+  "delta_s": 0.357,
+  "part": 36,
+  "sha1_12": "d2c3aa25fde3",
+  "stream": "mp3 48000 Hz 2 ch 128 kbps",
+  "verified": true
+ },
+ "11356965": {
+  "bytes": 28571565,
+  "catalogue_s": 1786,
+  "decoded_s": 1785.685,
+  "delta_s": 0.315,
+  "part": 32,
+  "sha1_12": "48a525a4a3ef",
+  "stream": "mp3 48000 Hz 2 ch 128 kbps",
+  "verified": true
+ },
+ "11356967": {
+  "bytes": 27966765,
+  "catalogue_s": 1748,
+  "decoded_s": 1747.885,
+  "delta_s": 0.115,
+  "part": 29,
+  "sha1_12": "0f658925c54f",
+  "stream": "mp3 48000 Hz 2 ch 128 kbps",
+  "verified": true
+ },
+ "11356973": {
+  "bytes": 28853805,
+  "catalogue_s": 1803,
+  "decoded_s": 1803.325,
+  "delta_s": 0.325,
+  "part": 28,
+  "sha1_12": "496c65368e9b",
+  "stream": "mp3 48000 Hz 2 ch 128 kbps",
+  "verified": true
+ }
+}
