@@ -670,3 +670,25 @@ missing its own opening and nothing is lost from the corpus. A repetition is fil
 ayah N's tail, the class the owner cleared. The two look identical to a continuity screen; only the
 ownership question separates them, and the screen was shown to fire both ways on fixtures built from the
 reference before it was trusted on any audio.
+
+## A score is a filter, never an identifier
+
+Two tools in one hour picked a token by how well it scored instead of by what it is, and both produced a
+wrong answer on a row that was fine:
+
+  * `surplus.py` took the best-scoring token among the read's last six. On 012053 - read exactly right,
+    fifteen tokens for fifteen, ending الرحيم - رحم from إلا ما رحم ربي scores 0.857 against رحيم while
+    الرحيم scores 0.800 because of the article. The tool anchored at position 9 and called the ayah's own
+    tail a late cut.
+  * `wordowner.py` took the first token scoring above 0.75 as the ayah's first word. The first heard
+    token ٱلْقَوْمَ scores above 0.75 against قَوْمَ, so the leading run came back empty and the
+    repetition control did not fire - a screen that could only see one of the two cases it exists to
+    separate.
+
+The rule, and it is worth more than either fix: **a score is a filter, never an identifier.** Position
+and identity decide which token a token is; similarity only decides whether it counts. surplus.py now
+takes the last token that clears the threshold; wordowner anchors on the reference word itself after
+folding, with a 0.9 fallback and nothing looser.
+
+This is the shape behind 012053, behind 026010|026011, and behind the 177 false fails this morning. When
+a screen picks by score, the rows it gets wrong are the clean ones - which is why it reads as a finding.
