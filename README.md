@@ -644,3 +644,29 @@ at 8 s and is marked a floor, and its ratio 10.57 is far outside the allowance e
 The flagged set is unchanged by the correction: 011109|011110 (tail 3.10 s, head 1.80 s, ratio 1.58),
 040073|040074 (tail 0.60 s, head 2.90 s, ratio 1.22) and 044034|044035 (tail 0.90 s, head 7.10 s, ratio
 2.69). Same three, none new, none cleared.
+
+## The owner's rulings on the three flagged seams, as they stand
+
+  * `011109|011110` - the owner heard it and ruled the ayah is not complete (message 71471316): the cut
+    falls inside the madd of منقوص. Defect; the row records the ruling and the seam instrument's reading
+    (tail 3.10 s, head 1.80 s, ratio 1.58) beside it.
+  * `040073|040074` - the owner cleared it as a repetition (message 71485794): what sounds after the ayah
+    is the reciter repeating, not a lost word. Not a defect. It would be an error only if the word ended
+    at the file end, which it does not.
+  * `044034|044035` - the owner confirmed the defect and it has been re-cut: 044034 now ends on the first
+    ليقولون and 044035 opens on the second, which the owner ruled at message 71498794 belongs to the ayah
+    that follows. The re-cut pair still reads voiced on both sides (tail 0.90 s, head 7.10 s, ratio 2.69),
+    and that is the instrument working as designed: it reports, the ear has already ruled, and the row
+    records both.
+
+The three are recorded here as facts with their message ids. A clearance or a defect that names no
+evidence is an assertion, which is what exit 37 exists to refuse.
+
+## Who owns the words at a seam
+
+`work/tools/wordowner.py` asks the question no sound screen asks: which ayah do the words at the seam
+belong to. A late cut is file N's read hearing ayah N+1's opening - 026010|026011, where 026011 is
+missing its own opening and nothing is lost from the corpus. A repetition is file N+1's read opening on
+ayah N's tail, the class the owner cleared. The two look identical to a continuity screen; only the
+ownership question separates them, and the screen was shown to fire both ways on fixtures built from the
+reference before it was trusted on any audio.
