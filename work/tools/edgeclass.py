@@ -103,25 +103,31 @@ def _rank(c):
 #   2. it must carry no fatha, damma, kasra, shadda or tanwin, because a muqatta'at is written with
 #      madda, sukun or a dagger alef and never a vowel.
 # The near-miss that must stay open: أَلَّا (011002) fails both conditions. الٓمٓرٓ (013001) passes both.
-VOWEL = set('\u064e\u064f\u0650\u0651\u064b\u064c\u064d')
-_MUQ = None
+# Copied from wI's work/edgefill-state/scripts/rederive.py (branch wI-edgefill-039-047) rather than
+# re-derived: one rule, one implementation. Its comment states the requirement this function exists for -
+# THE TEST MUST READ THE RAW WORD. The normaliser strips every mark, so a normalised word looks perfectly
+# valid while the evidence that it carried the marks is gone, and any class that needs to know which marks
+# a word carried hits that silently. Same family as the score-is-a-filter lesson: run the test on the
+# object that carries the evidence, not on a derived view.
+#
+# The failing version this replaces tested only that the head word's letters fall inside the muqatta'at
+# letter set, and cleared 011002: أَلَّا strips to الا, every letter of which is a muqatta'at letter. The
+# pass count moved 119 to 120 with no audio change, which is the tell.
+MUQATTA_FORMS = {'الم', 'المص', 'المر', 'الر', 'كهيعص', 'طه', 'طسم', 'طس', 'يس', 'ص', 'حم', 'عسق', 'ق', 'ن'}
+VOWEL_MARKS = set('\u064b\u064c\u064d\u064e\u064f\u0650\u0651')
 
 
-def muq_forms():
-    global _MUQ
-    if _MUQ is None:
-        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'muqattaat.json')
-        _MUQ = set(json.load(open(p, encoding='utf-8')).get('forms') or [])
-    return _MUQ
-
-
-def muqattaat_form(w):
-    """Rule 152, both conditions. See the comment above for the version this replaces."""
-    if not w:
-        return False
-    if any(ch in VOWEL for ch in w):
-        return False
-    return norm(w) in muq_forms()
+def muqattaat_form(raw):
+    """The muqatta'at form the RAW reference word matches, or None. Both conditions or nothing:
+    its stripped letters are one of the 14 forms, and it carries no vowel mark - a muqatta'at is written
+    with madda, sukun or a dagger alef and never with fatha, damma, kasra, shadda or tanwin.
+    Near-miss that must stay open: أَلَّا (011002) fails both conditions. الٓمٓرٓ (013001) passes both."""
+    if not raw:
+        return None
+    if any(c in VOWEL_MARKS for c in raw):
+        return None
+    stripped = ''.join(c for c in raw if not ('\u064b' <= c <= '\u065f' or c in '\u0670\u0640'))
+    return stripped if stripped in MUQATTA_FORMS else None
 
 
 def edge_class(heard, exp, first=False):
