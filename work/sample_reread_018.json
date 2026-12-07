@@ -1,0 +1,65 @@
+{
+ "rows": "/tmp/w13/edit/myrows.json",
+ "surah": "018",
+ "edition": "128",
+ "sample_size": 4,
+ "moved": 0,
+ "rows_detail": [
+  {
+   "file": "018058",
+   "old_verdict": "FAIL",
+   "old_first": null,
+   "old_last": null,
+   "new_first_ok": true,
+   "new_last_ok": false,
+   "new_first_heard": "وربك",
+   "new_last_heard": "إلى",
+   "basmala_stripped": false,
+   "ref_first": "وَرَبُّكَ",
+   "ref_last": "مَوْئِلًا",
+   "moved": false
+  },
+  {
+   "file": "018110",
+   "old_verdict": "FAIL",
+   "old_first": null,
+   "old_last": null,
+   "new_first_ok": true,
+   "new_last_ok": false,
+   "new_first_heard": "قل",
+   "new_last_heard": "عليكم",
+   "basmala_stripped": false,
+   "ref_first": "قُلْ",
+   "ref_last": "أَحَدًۢا",
+   "moved": false
+  },
+  {
+   "file": "018001",
+   "old_verdict": "PASS",
+   "old_first": null,
+   "old_last": null,
+   "new_first_ok": true,
+   "new_last_ok": true,
+   "new_first_heard": "الحمد",
+   "new_last_heard": "وجى",
+   "basmala_stripped": false,
+   "ref_first": "ٱلْحَمْدُ",
+   "ref_last": "عِوَجَا",
+   "moved": false
+  },
+  {
+   "file": "018050",
+   "old_verdict": "PASS",
+   "old_first": null,
+   "old_last": null,
+   "new_first_ok": true,
+   "new_last_ok": true,
+   "new_first_heard": "وإذ",
+   "new_last_heard": "بدل",
+   "basmala_stripped": false,
+   "ref_first": "وَإِذْ",
+   "ref_last": "بَدَلًا",
+   "moved": false
+  }
+ ]
+}

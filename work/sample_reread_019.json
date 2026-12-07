@@ -1,0 +1,79 @@
+{
+ "rows": "/tmp/w13/edit/rows019.json",
+ "surah": "019",
+ "edition": "128",
+ "sample_size": 5,
+ "moved": 1,
+ "rows_detail": [
+  {
+   "file": "019028",
+   "old_verdict": "FAIL",
+   "old_first": null,
+   "old_last": null,
+   "new_first_ok": true,
+   "new_last_ok": false,
+   "new_first_heard": "يا",
+   "new_last_heard": "كبرية",
+   "basmala_stripped": false,
+   "ref_first": "يَٰٓأُخْتَ",
+   "ref_last": "بَغِيًّا",
+   "moved": false
+  },
+  {
+   "file": "019067",
+   "old_verdict": "FAIL",
+   "old_first": null,
+   "old_last": null,
+   "new_first_ok": true,
+   "new_last_ok": false,
+   "new_first_heard": "أولى",
+   "new_last_heard": "يكشيئا",
+   "basmala_stripped": false,
+   "ref_first": "أَوَلَا",
+   "ref_last": "شَيْـًٔا",
+   "moved": false
+  },
+  {
+   "file": "019097",
+   "old_verdict": "FAIL",
+   "old_first": null,
+   "old_last": null,
+   "new_first_ok": true,
+   "new_last_ok": false,
+   "new_first_heard": "فإنما",
+   "new_last_heard": "اللدة",
+   "basmala_stripped": false,
+   "ref_first": "فَإِنَّمَا",
+   "ref_last": "لُّدًّا",
+   "moved": false
+  },
+  {
+   "file": "019001",
+   "old_verdict": "PASS",
+   "old_first": null,
+   "old_last": null,
+   "new_first_ok": false,
+   "new_last_ok": false,
+   "new_first_heard": "كافايا",
+   "new_last_heard": "عيصاد",
+   "basmala_stripped": false,
+   "ref_first": "كٓهيعٓصٓ",
+   "ref_last": "كٓهيعٓصٓ",
+   "moved": true
+  },
+  {
+   "file": "019040",
+   "old_verdict": "PASS",
+   "old_first": null,
+   "old_last": null,
+   "new_first_ok": true,
+   "new_last_ok": true,
+   "new_first_heard": "إننا",
+   "new_last_heard": "يرجعون",
+   "basmala_stripped": false,
+   "ref_first": "إِنَّا",
+   "ref_last": "يُرْجَعُونَ",
+   "moved": false
+  }
+ ]
+}
