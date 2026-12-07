@@ -171,3 +171,26 @@ def _one(h, e, first=False):
     if h and e and (h in e or e in h):
         return 'fragment of the word'
     return 'UNEXPLAINED'
+
+
+BIS_FOLD = ['بسم', 'الله', 'الرحمن', 'الرحيم']
+
+
+def muqattaat_ayah(words):
+    """Rule 113 as a CONTENT test: is this ayah a muqatta'at ayah, whatever position it sits in?
+
+    The old gate asked whether the ayah was the FIRST of its surah. That is right for the 29 openings
+    and wrong for 042002, whose ayah is عسق and which sits second. This asks the text instead: strip the
+    basmala where the ayah opens with one (every surah but 001 and 009), then test the ayah's FIRST word
+    with the two-condition rule. It is the first word and not the whole ayah: 010001 is الر تلك ءايت
+    الكتب الحكيم - the letters open the ayah, they are not all of it - and a whole-ayah test finds only
+    19 of the 29 openings plus 042002.
+
+    Verified against the reference: 30 ayahs match, which is the 29 openings plus 042002, and 042002 is
+    the only ayah that is a muqatta'at by content and not by position."""
+    if not words:
+        return False
+    toks = list(words)
+    if len(toks) >= 4 and [norm_nodag(x) for x in toks[:4]] == BIS_FOLD:
+        toks = toks[4:]
+    return bool(toks) and muqattaat_form(toks[0]) is not None
