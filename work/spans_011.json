@@ -1592,13 +1592,13 @@
    "overlap_samples": 0,
    "overlap_ms": 0.0,
    "clearance": {
-    "cleared_by": "owner",
-    "message_reference": "main's relay of the owner's reply on the two open rows (this morning's session)",
-    "clip": "6 s: the last 3 s of 011109 joined to the first 3 s of 011110",
-    "verdict": "the owner heard it and replied that the files are all sound",
-    "corroboration": "the lane envelope measurement stays beside this as the technical record of what the clip contains: 51 of 57 frames voiced across the boundary at 652.217 s in master 11356936, minimum frame 0.0182, no quiet frame within 0.6 s of the cut",
-    "action": "nothing re-cut, nothing re-read",
-    "category": "owner-cleared (distinct from cleared-on-window, cleared-on-ladder and cleared-on-count)"
+    "status": "re-cut required - boundary defect, not a sound row",
+    "reason": "the owner listened to the seam and overruled the clearance: the ayah is not complete, and the cut must fall after the end of منقوص rather than inside its madd",
+    "message_reference": "owner message 71471316",
+    "clip_heard": "6 s: the last 3 s of 011109 joined to the first 3 s of 011110",
+    "superseded_record": "this row was recorded as owner-cleared on an earlier relay; that reading is withdrawn by the same authority that gave it, and the earlier clip is kept as the record of what was heard",
+    "measurement_kept": "the lane envelope measurement stays beside this as the technical record: 51 of 57 frames voiced across 652.217 s in master 11356936, minimum frame 0.0182, no quiet frame within 0.6 s of the cut - continuous sound across the boundary, which is the shape of the defect",
+    "pending": "S2 is producing the re-cut for both editions and will hand over the files and the new span row"
    }
   },
   {
