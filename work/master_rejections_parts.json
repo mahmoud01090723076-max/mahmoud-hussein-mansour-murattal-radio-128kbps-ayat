@@ -1,0 +1,14 @@
+[
+ {
+  "part": 37,
+  "refno": "11356934",
+  "file": "11356934.mp3",
+  "bytes": 23584557,
+  "sha1_12": "adc86c05bb0f",
+  "decoded_s": 1473.997,
+  "catalogue_s": 1692,
+  "why": "short: decoded 1473.997 s against catalogue 1692 s (already on disk)",
+  "mode": "on-disk",
+  "at": "2026-12-07T07:01:28"
+ }
+]
