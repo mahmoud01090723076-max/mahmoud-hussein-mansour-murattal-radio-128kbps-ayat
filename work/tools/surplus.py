@@ -106,16 +106,18 @@ def surplus(heard, exp):
     Returns None when the read never reached the last word (an early-cut candidate). The match is
     allowed to be a garbled or truncated rendition, because a correctly cut file's last word is
     heard with no following context and the recogniser writes it imperfectly.
+    The match is the LAST token that clears the threshold, not the best-scoring token among the
+    final six. A short word inside the ayah outscores the real last word whenever the last word
+    carries the article: 012053 is read exactly right, fifteen tokens for fifteen, ending الرحيم,
+    and رحم from إلا ما رحم ربي scores 0.857 against the reference رحيم while الرحيم scores 0.800.
+    Taking the best score matched at position 9 and reported the ayah's own tail
+    "ربي إن ربي غفور الرحيم" as an unclassified late-cut candidate; the row was clean all along.
     """
     e = norm(exp[-1])
-    best_i, best = -1, 0.0
-    for i in range(max(0, len(heard) - 6), len(heard)):
-        sc = sim(heard[i][0], e)
-        if sc > best:
-            best, best_i = sc, i
-    if best < 0.75:
-        return None
-    return [heard[i][0] for i in range(best_i + 1, len(heard))]
+    for i in range(len(heard) - 1, -1, -1):
+        if sim(heard[i][0], e) >= 0.75:
+            return [heard[i][0] for i in range(i + 1, len(heard))]
+    return None
 
 
 def main():

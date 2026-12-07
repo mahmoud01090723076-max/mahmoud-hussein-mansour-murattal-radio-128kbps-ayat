@@ -13,6 +13,8 @@ A distorted last word followed by voiced audio is a candidate, not a class. A "s
 is itself a distortion of the ayah's last word is not surplus: the screen failed to match it.
 """
 import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import edgeclass
 from collections import Counter
 
 ROOT = os.environ.get('SPANROOT', '/tmp/w13')
@@ -89,18 +91,8 @@ def imlai(a, b):
 
 
 def base_class(heard, exp, first=False):
-    h, e = norm(heard), norm(exp)
-    if h == e:
-        return 'exact'
-    if imlai(h, e):
-        return "imla'i (111)"
-    if first and e and e in h:
-        return 'fusion (112)'
-    if lev(h, e) == 1:
-        return 'one letter'
-    if h and (h in e or e in h):
-        return 'fragment'
-    return None
+    """one definition, in edgeclass.py, so both graders agree by construction."""
+    return edgeclass.edge_class(heard, exp, first)
 
 
 def load_ref():

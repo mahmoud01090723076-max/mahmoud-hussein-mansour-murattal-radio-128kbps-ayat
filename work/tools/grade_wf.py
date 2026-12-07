@@ -19,6 +19,7 @@ Usage: python3 work/tools/grade_wf.py 018,019,020
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import readfmt
+import edgeclass
 from collections import Counter
 
 ROOT = os.environ.get('SPANROOT', '/tmp/w13')
@@ -94,42 +95,12 @@ def _rank(c):
 
 
 def cls_edge(heard, exp, first=False):
-    """The edge comparison is tried under both folds and the better result wins, exactly as rule 151
-    takes the best rung on a joined run. norm() turns the dagger alef U+0670 into a plain alef, which
-    is right when the dagger stands for a long a (العالمين) and wrong when it is silent (ذَٰلِكُم read
-    ذلك): after the fold the reference is ذالكم at five letters against a heard ذلك at three, and a
-    word nobody disputes fails. norm_nodag() drops the dagger instead. A word that passes under either
-    fold passes, so the tool never has to decide per word whether the alef is long or silent, which is
-    a judgement it cannot make."""
-    if not heard:
-        return 'no token'
-    best, best_fold = None, None
-    for fold in (norm, norm_nodag):
-        c = _cls_edge_one(fold(heard), fold(exp), first)
-        if best is None or _rank(c) < _rank(best):
-            best, best_fold = c, fold.__name__
-    if best_fold == 'norm_nodag' and _rank(best) < len(ORDER) - 1:
-        return best + ' [dagger fold]'
-    return best
+
+    """one definition, in edgeclass.py, so both graders agree by construction."""
+    return edgeclass.edge_class(heard, exp, first)
 
 
-def _cls_edge_one(h, e, first=False):
-    if h == e:
-        return 'exact'
-    if imlai(h, e):
-        return 'imla\'i ending (111)'
-    if first and e and e in h:                     # rule 112: opening-word fusion
-        return 'opening-word fusion (112)'
-    if lev(h, e) == 1:
-        return 'recogniser spelling, one letter'
-    if lev(h, e) == 2 and min(len(h), len(e)) >= 4:
-        return 'recogniser spelling, two letters'
-    if h and e and (h in e or e in h):
-        return 'fragment of the word'
-    return 'UNEXPLAINED'
-
-
-PASS_PREFIX = ('exact', "imla'i", 'opening-word', 'recogniser', 'fragment')
+PASS_PREFIX = edgeclass.PASS_PREFIX
 
 
 def load_ref(path=None):
@@ -163,7 +134,13 @@ def read_tokens(name, ed='128', reads='mainread'):
     p = os.path.join(ROOT, 'work', reads, ed, name + '.json')
     if not os.path.exists(p):
         return None
-    return readfmt.load_words(p, norm)
+    out = []
+    d = json.load(open(p, encoding='utf-8'))
+    for x in (d['words'] if isinstance(d, dict) else d):
+        w = (x.get('w') or '').strip() if isinstance(x, dict) else str(x).strip()
+        if norm(w):
+            out.append(w)
+    return out
 
 
 def main():
