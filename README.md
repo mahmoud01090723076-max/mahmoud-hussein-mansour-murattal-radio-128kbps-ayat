@@ -692,3 +692,15 @@ folding, with a 0.9 fallback and nothing looser.
 
 This is the shape behind 012053, behind 026010|026011, and behind the 177 false fails this morning. When
 a screen picks by score, the rows it gets wrong are the clean ones - which is why it reads as a finding.
+
+## What a build may claim before the ownership screen has run
+
+The gates read boundaries: spans, counts, durations, seams. None of them can see a per-ayah file that is
+missing its own opening, because nothing in a boundary check asks which ayah the words belong to.
+`work/tools/wordowner.py` is the only screen in either tree that asks, and until it has run over the
+corpus, **no build can claim its per-ayah files are complete** - only that their boundaries do not run
+through sound.
+
+So it runs before the gates, not after. Its current state: controls fire both ways on fixtures built
+from the reference, and it has been exercised on 7 seams, which is a demonstration and not a corpus
+result. The corpus run is waiting on the fleet reads being in the tree.
