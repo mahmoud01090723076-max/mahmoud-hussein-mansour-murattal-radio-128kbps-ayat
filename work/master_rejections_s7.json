@@ -1,0 +1,38 @@
+[
+ {
+  "part": 54,
+  "refno": "11356947",
+  "file": "11356947.mp3",
+  "bytes": 22224429,
+  "sha1_12": "d20a60132821",
+  "decoded_s": 1388.989,
+  "catalogue_s": 1703,
+  "why": "byte count ends in 429, the truncation signature (refused before decoding) (already on disk)",
+  "mode": "on-disk",
+  "at": "2026-12-07T07:17:55"
+ },
+ {
+  "part": 55,
+  "refno": "11356955",
+  "file": "11356955.mp3",
+  "bytes": 16064685,
+  "sha1_12": "95e1a524c3b2",
+  "decoded_s": 1004.005,
+  "catalogue_s": 1797,
+  "why": "short: decoded 1004.005 s against catalogue 1797 s (already on disk)",
+  "mode": "on-disk",
+  "at": "2026-12-07T07:19:57"
+ },
+ {
+  "part": 56,
+  "refno": "11356946",
+  "file": "11356946.mp3",
+  "bytes": 10944429,
+  "sha1_12": "f75948d5fba1",
+  "decoded_s": 683.989,
+  "catalogue_s": 1794,
+  "why": "byte count ends in 429, the truncation signature (refused before decoding) (already on disk)",
+  "mode": "on-disk",
+  "at": "2026-12-07T07:22:02"
+ }
+]

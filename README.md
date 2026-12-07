@@ -552,3 +552,20 @@ spans_003 لا يحمل حقل صنف ولا حقل وصل أصلًا: الأص�
 **الحصيلة على المصحف كله:** 6,122 وصلة داخلية، و**3 معلَّمة**: `011109|011110` (ذيل مصوّت 0.50 ثانية بجذر 0.0435، ورأس مصوّت 0.50 بجذر 0.0276)، و`040073|040074` (0.0298 / 0.0364)، و`044034|044035` (0.0568 / 0.0435). والعدد صغير، فالقائمة تُعرض على المالك ليقرّر كل واحدة بأذنه.
 
 **والنصف الأهم من الدليل هو الهدوء:** 340 وصلة في 018-020 نظيفة بالأداة نفسها التي علّمت الوصل الذي نعرفه، و6,119 من 6,122 على المصحف كله كذلك. شاشة تُطلق على كل شيء لا تُثبت شيئًا؛ وهذه تُطلق حيث الجواب معروف وتصمت حيث لا شيء معروف ضدها، وهذا الفرق بين بوابة وزينة.
+
+## The unwritten block, as one line
+
+**056-076 is the largest unwritten block in this tree.** 056 has a span table of 97 rows and 74 of its
+97 reads; the other 23 reads and all of its surplus, tailcheck and rule122 work are parked. 057-076 have
+no span table and no reads at all. It is written here as one line so it is not discovered later.
+
+## Masters: the worked example, not more counts
+
+Part 54 came down at 22,224,429 bytes and was refused on the byte-count signature before decoding - and
+an earlier copy of the same part had already been shipped, decoding 1388.989 s against a catalogue 1703.
+Part 55 the same shape, 1004.005 s against 1797. Both refetched clean at 1702.885 and 1797.469. Part 56
+was refused and not refetched; part 57 was never attempted.
+
+A truncated master does not fail loudly. It decodes to a plausible shorter duration and every cheap check
+passes it, so the duration gate against the catalogue is the only check that sees it, and it has to run
+before any cut rather than after. Parts 56 and 57 are unstaged and are the first thing the resume does.
