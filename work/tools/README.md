@@ -133,7 +133,13 @@ S3 graded 017 with tools copied from f7b23e1, which is before the dagger-alef fi
 
 `work/master_rejections.json` is one array for the build, not one per part and not one per slice: the key is part plus refno plus attempt time, since a part is the same part whoever downloads it, and the catalogue is build-wide, so a part with no entry is visibly absent. Each entry carries part, refno, file, bytes, sha1_12, decoded_s, catalogue_s, why, mode, at, and then `resolved`: either the clearing attempt's decoded_s and at, or false while it stands. A record of a part's state, not a list of bad luck. Slices deliver entries to append, never a file to overwrite.
 
-## Appending to a document: read it into a variable first
+## Changes that are shown not to have altered what they did not intend to alter
+
+Two claims of this species belong together here, because both are the same shape: a change is safe when it is shown not to have changed what it did not set out to change, not when it looks safe.
+
+**A cutter change.** `work/inertness_p68.json` on branch `p61-meta` (pushed, verified with `ls-remote`, not yet on main) carries the proof for part 68: master 11483208, catalogue 1688.0 s, decoded 1688.413 s, gated before either run, 286 blocks read once into a cache, then the part cut twice in `--dry` from that same cache with the old cutter at `8cf1ef0:tools/cut_part.py` and the committed one. Both produced 269 span rows; the diff over file name, start_s, end_s and plan_span is zero; the tables differ only in the three keys the new code adds at the top, `clearance_source`, `clearances_applied` and `coverage_cleared`, all empty with no flags. The method - same cache, two cutters, `--dry`, row-field diff - is what any future change to the cutter has to reproduce before it lands.
+
+### Appending to a document: read it into a variable first
 
 A one-line append written as `open(p,'w').write(open(p).read() + text)` truncates the file when the write handle is opened, before the read in the same expression runs. The read returns nothing, the write succeeds, and the file is left holding only the new section. This cost the README here 40 kB of content twice in one night, silently, because nothing about the call fails.
 
