@@ -1,0 +1,1530 @@
+{
+ "by_surah": {
+  "044": {
+   "rows": 60,
+   "graded": 60,
+   "first_ok": 58,
+   "last_ok": 57,
+   "both_ok": 56,
+   "first_classes": {
+    "exact": 42,
+    "UNEXPLAINED": 2,
+    "imla'i ending (111)": 7,
+    "opening-word fusion (112)": 1,
+    "fragment of the word": 1,
+    "recogniser spelling, one letter": 5,
+    "recogniser spelling, two letters": 2
+   },
+   "last_classes": {
+    "exact": 48,
+    "UNEXPLAINED": 3,
+    "recogniser spelling, two letters": 4,
+    "fragment of the word": 1,
+    "recogniser spelling, one letter": 4
+   },
+   "unexplained_last": [
+    "044001",
+    "044015",
+    "044054"
+   ],
+   "unexplained_first": [
+    "044001",
+    "044035"
+   ],
+   "files": [
+    {
+     "file": "044000",
+     "tokens": [
+      "بسم",
+      "الله",
+      "الرحمن",
+      "الرحيم"
+     ],
+     "expected": [
+      "بسم",
+      "الله",
+      "الرحمن",
+      "الرحيم"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "بسم",
+     "last_heard": "الرحيم",
+     "first_expected": "بسم",
+     "last_expected": "الرحيم"
+    },
+    {
+     "file": "044001",
+     "tokens": [
+      "حاميم"
+     ],
+     "expected": [
+      "حمٓ"
+     ],
+     "first_cls": "UNEXPLAINED",
+     "last_cls": "UNEXPLAINED",
+     "first_heard": "حاميم",
+     "last_heard": "حاميم",
+     "first_expected": "حمٓ",
+     "last_expected": "حمٓ"
+    },
+    {
+     "file": "044002",
+     "tokens": [
+      "والكتاب",
+      "المبين"
+     ],
+     "expected": [
+      "وَٱلْكِتَٰبِ",
+      "ٱلْمُبِينِ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "والكتاب",
+     "last_heard": "المبين",
+     "first_expected": "وَٱلْكِتَٰبِ",
+     "last_expected": "ٱلْمُبِينِ"
+    },
+    {
+     "file": "044003",
+     "tokens": [
+      "إن",
+      "أنزلناه",
+      "في",
+      "ليلة",
+      "مباركة",
+      "إن",
+      "كنا",
+      "منذرين"
+     ],
+     "expected": [
+      "إِنَّآ",
+      "أَنزَلْنَٰهُ",
+      "فِى",
+      "لَيْلَةٍ",
+      "مُّبَٰرَكَةٍ",
+      "إِنَّا",
+      "كُنَّا",
+      "مُنذِرِينَ"
+     ],
+     "first_cls": "imla'i ending (111)",
+     "last_cls": "exact",
+     "first_heard": "إن",
+     "last_heard": "منذرين",
+     "first_expected": "إِنَّآ",
+     "last_expected": "مُنذِرِينَ"
+    },
+    {
+     "file": "044004",
+     "tokens": [
+      "فيها",
+      "يفرق",
+      "كل",
+      "أمر",
+      "حكيم"
+     ],
+     "expected": [
+      "فِيهَا",
+      "يُفْرَقُ",
+      "كُلُّ",
+      "أَمْرٍ",
+      "حَكِيمٍ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "فيها",
+     "last_heard": "حكيم",
+     "first_expected": "فِيهَا",
+     "last_expected": "حَكِيمٍ"
+    },
+    {
+     "file": "044005",
+     "tokens": [
+      "أمر",
+      "من",
+      "عندنا",
+      "إن",
+      "كنا",
+      "مرسلين"
+     ],
+     "expected": [
+      "أَمْرًا",
+      "مِّنْ",
+      "عِندِنَآ",
+      "إِنَّا",
+      "كُنَّا",
+      "مُرْسِلِينَ"
+     ],
+     "first_cls": "imla'i ending (111)",
+     "last_cls": "exact",
+     "first_heard": "أمر",
+     "last_heard": "مرسلين",
+     "first_expected": "أَمْرًا",
+     "last_expected": "مُرْسِلِينَ"
+    },
+    {
+     "file": "044006",
+     "tokens": [
+      "رحمةً",
+      "من",
+      "ربك",
+      "إنه",
+      "هو",
+      "السميع",
+      "العليم"
+     ],
+     "expected": [
+      "رَحْمَةً",
+      "مِّن",
+      "رَّبِّكَ",
+      "إِنَّهُۥ",
+      "هُوَ",
+      "ٱلسَّمِيعُ",
+      "ٱلْعَلِيمُ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "رحمةً",
+     "last_heard": "العليم",
+     "first_expected": "رَحْمَةً",
+     "last_expected": "ٱلْعَلِيمُ"
+    },
+    {
+     "file": "044007",
+     "tokens": [
+      "رب",
+      "السماوات",
+      "والأرض",
+      "وما",
+      "بينهما",
+      "إن",
+      "كنتم",
+      "قنين"
+     ],
+     "expected": [
+      "رَبِّ",
+      "ٱلسَّمَٰوَٰتِ",
+      "وَٱلْأَرْضِ",
+      "وَمَا",
+      "بَيْنَهُمَآ",
+      "إِن",
+      "كُنتُم",
+      "مُّوقِنِينَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "recogniser spelling, two letters",
+     "first_heard": "رب",
+     "last_heard": "قنين",
+     "first_expected": "رَبِّ",
+     "last_expected": "مُّوقِنِينَ"
+    },
+    {
+     "file": "044008",
+     "tokens": [
+      "لا",
+      "إله",
+      "إلا",
+      "هو",
+      "يحي",
+      "ويميت",
+      "ربكم",
+      "ورب",
+      "أبائكم",
+      "الأولين"
+     ],
+     "expected": [
+      "لَآ",
+      "إِلَٰهَ",
+      "إِلَّا",
+      "هُوَ",
+      "يُحْىِۦ",
+      "وَيُمِيتُ",
+      "رَبُّكُمْ",
+      "وَرَبُّ",
+      "ءَابَآئِكُمُ",
+      "ٱلْأَوَّلِينَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "لا",
+     "last_heard": "الأولين",
+     "first_expected": "لَآ",
+     "last_expected": "ٱلْأَوَّلِينَ"
+    },
+    {
+     "file": "044009",
+     "tokens": [
+      "بلهم",
+      "في",
+      "شك",
+      "يلعبون"
+     ],
+     "expected": [
+      "بَلْ",
+      "هُمْ",
+      "فِى",
+      "شَكٍّ",
+      "يَلْعَبُونَ"
+     ],
+     "first_cls": "opening-word fusion (112)",
+     "last_cls": "exact",
+     "first_heard": "بلهم",
+     "last_heard": "يلعبون",
+     "first_expected": "بَلْ",
+     "last_expected": "يَلْعَبُونَ"
+    },
+    {
+     "file": "044010",
+     "tokens": [
+      "فارتقب",
+      "يوم",
+      "تأتي",
+      "السماء",
+      "بدخان",
+      "مبين"
+     ],
+     "expected": [
+      "فَٱرْتَقِبْ",
+      "يَوْمَ",
+      "تَأْتِى",
+      "ٱلسَّمَآءُ",
+      "بِدُخَانٍ",
+      "مُّبِينٍ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "فارتقب",
+     "last_heard": "مبين",
+     "first_expected": "فَٱرْتَقِبْ",
+     "last_expected": "مُّبِينٍ"
+    },
+    {
+     "file": "044011",
+     "tokens": [
+      "يغش",
+      "الناس",
+      "هذا",
+      "عذاب",
+      "أليم"
+     ],
+     "expected": [
+      "يَغْشَى",
+      "ٱلنَّاسَ",
+      "هَٰذَا",
+      "عَذَابٌ",
+      "أَلِيمٌ"
+     ],
+     "first_cls": "imla'i ending (111)",
+     "last_cls": "exact",
+     "first_heard": "يغش",
+     "last_heard": "أليم",
+     "first_expected": "يَغْشَى",
+     "last_expected": "أَلِيمٌ"
+    },
+    {
+     "file": "044012",
+     "tokens": [
+      "رب",
+      "نكشف",
+      "عن",
+      "العذاب",
+      "إننا",
+      "مؤمنون"
+     ],
+     "expected": [
+      "رَّبَّنَا",
+      "ٱكْشِفْ",
+      "عَنَّا",
+      "ٱلْعَذَابَ",
+      "إِنَّا",
+      "مُؤْمِنُونَ"
+     ],
+     "first_cls": "fragment of the word",
+     "last_cls": "exact",
+     "first_heard": "رب",
+     "last_heard": "مؤمنون",
+     "first_expected": "رَّبَّنَا",
+     "last_expected": "مُؤْمِنُونَ"
+    },
+    {
+     "file": "044013",
+     "tokens": [
+      "أن",
+      "لهم",
+      "الذكر",
+      "وقد",
+      "جاءهم",
+      "رسول",
+      "مبين"
+     ],
+     "expected": [
+      "أَنَّىٰ",
+      "لَهُمُ",
+      "ٱلذِّكْرَىٰ",
+      "وَقَدْ",
+      "جَآءَهُمْ",
+      "رَسُولٌ",
+      "مُّبِينٌ"
+     ],
+     "first_cls": "imla'i ending (111)",
+     "last_cls": "exact",
+     "first_heard": "أن",
+     "last_heard": "مبين",
+     "first_expected": "أَنَّىٰ",
+     "last_expected": "مُّبِينٌ"
+    },
+    {
+     "file": "044014",
+     "tokens": [
+      "ثم",
+      "تولوا",
+      "عنه",
+      "وقالوا",
+      "معلّم",
+      "مجنون"
+     ],
+     "expected": [
+      "ثُمَّ",
+      "تَوَلَّوْا۟",
+      "عَنْهُ",
+      "وَقَالُوا۟",
+      "مُعَلَّمٌ",
+      "مَّجْنُونٌ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "ثم",
+     "last_heard": "مجنون",
+     "first_expected": "ثُمَّ",
+     "last_expected": "مَّجْنُونٌ"
+    },
+    {
+     "file": "044015",
+     "tokens": [
+      "إنك",
+      "شف",
+      "العذاب",
+      "خليلا",
+      "إنك",
+      "معيدون"
+     ],
+     "expected": [
+      "إِنَّا",
+      "كَاشِفُوا۟",
+      "ٱلْعَذَابِ",
+      "قَلِيلًا",
+      "إِنَّكُمْ",
+      "عَآئِدُونَ"
+     ],
+     "first_cls": "recogniser spelling, one letter",
+     "last_cls": "UNEXPLAINED",
+     "first_heard": "إنك",
+     "last_heard": "معيدون",
+     "first_expected": "إِنَّا",
+     "last_expected": "عَآئِدُونَ"
+    },
+    {
+     "file": "044016",
+     "tokens": [
+      "يوم",
+      "نبطش",
+      "البطشة",
+      "الكبرى",
+      "إننا",
+      "منتقمون"
+     ],
+     "expected": [
+      "يَوْمَ",
+      "نَبْطِشُ",
+      "ٱلْبَطْشَةَ",
+      "ٱلْكُبْرَىٰٓ",
+      "إِنَّا",
+      "مُنتَقِمُونَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "يوم",
+     "last_heard": "منتقمون",
+     "first_expected": "يَوْمَ",
+     "last_expected": "مُنتَقِمُونَ"
+    },
+    {
+     "file": "044017",
+     "tokens": [
+      "ولقد",
+      "فتنا",
+      "قبلهم",
+      "قوم",
+      "فرعون",
+      "وجاءهم",
+      "رسول",
+      "كريم"
+     ],
+     "expected": [
+      "وَلَقَدْ",
+      "فَتَنَّا",
+      "قَبْلَهُمْ",
+      "قَوْمَ",
+      "فِرْعَوْنَ",
+      "وَجَآءَهُمْ",
+      "رَسُولٌ",
+      "كَرِيمٌ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "ولقد",
+     "last_heard": "كريم",
+     "first_expected": "وَلَقَدْ",
+     "last_expected": "كَرِيمٌ"
+    },
+    {
+     "file": "044018",
+     "tokens": [
+      "أن",
+      "أدو",
+      "إلى",
+      "إي",
+      "عباد",
+      "الله",
+      "إني",
+      "لكم",
+      "رسول",
+      "أمين"
+     ],
+     "expected": [
+      "أَنْ",
+      "أَدُّوٓا۟",
+      "إِلَىَّ",
+      "عِبَادَ",
+      "ٱللَّهِ",
+      "إِنِّى",
+      "لَكُمْ",
+      "رَسُولٌ",
+      "أَمِينٌ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "أن",
+     "last_heard": "أمين",
+     "first_expected": "أَنْ",
+     "last_expected": "أَمِينٌ"
+    },
+    {
+     "file": "044019",
+     "tokens": [
+      "وأن",
+      "لا",
+      "تعلو",
+      "على",
+      "الله",
+      "إني",
+      "آتيكم",
+      "بسلطان",
+      "مبين"
+     ],
+     "expected": [
+      "وَأَن",
+      "لَّا",
+      "تَعْلُوا۟",
+      "عَلَى",
+      "ٱللَّهِ",
+      "إِنِّىٓ",
+      "ءَاتِيكُم",
+      "بِسُلْطَٰنٍ",
+      "مُّبِينٍ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "وأن",
+     "last_heard": "مبين",
+     "first_expected": "وَأَن",
+     "last_expected": "مُّبِينٍ"
+    },
+    {
+     "file": "044020",
+     "tokens": [
+      "وإني",
+      "عزت",
+      "برب",
+      "وربكم",
+      "أن",
+      "ترجمون"
+     ],
+     "expected": [
+      "وَإِنِّى",
+      "عُذْتُ",
+      "بِرَبِّى",
+      "وَرَبِّكُمْ",
+      "أَن",
+      "تَرْجُمُونِ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "وإني",
+     "last_heard": "ترجمون",
+     "first_expected": "وَإِنِّى",
+     "last_expected": "تَرْجُمُونِ"
+    },
+    {
+     "file": "044021",
+     "tokens": [
+      "وإن",
+      "لم",
+      "تؤمنوا",
+      "لي",
+      "فا",
+      "تزلون"
+     ],
+     "expected": [
+      "وَإِن",
+      "لَّمْ",
+      "تُؤْمِنُوا۟",
+      "لِى",
+      "فَٱعْتَزِلُونِ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "fragment of the word",
+     "first_heard": "وإن",
+     "last_heard": "تزلون",
+     "first_expected": "وَإِن",
+     "last_expected": "فَٱعْتَزِلُونِ"
+    },
+    {
+     "file": "044022",
+     "tokens": [
+      "فدعى",
+      "ربه",
+      "أن",
+      "هؤلاء",
+      "قوم",
+      "مجرمون"
+     ],
+     "expected": [
+      "فَدَعَا",
+      "رَبَّهُۥٓ",
+      "أَنَّ",
+      "هَٰٓؤُلَآءِ",
+      "قَوْمٌ",
+      "مُّجْرِمُونَ"
+     ],
+     "first_cls": "imla'i ending (111)",
+     "last_cls": "exact",
+     "first_heard": "فدعى",
+     "last_heard": "مجرمون",
+     "first_expected": "فَدَعَا",
+     "last_expected": "مُّجْرِمُونَ"
+    },
+    {
+     "file": "044023",
+     "tokens": [
+      "فأسرِ",
+      "بعبادِ",
+      "ليلا",
+      "إنكم",
+      "متبعون"
+     ],
+     "expected": [
+      "فَأَسْرِ",
+      "بِعِبَادِى",
+      "لَيْلًا",
+      "إِنَّكُم",
+      "مُّتَّبَعُونَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "فأسرِ",
+     "last_heard": "متبعون",
+     "first_expected": "فَأَسْرِ",
+     "last_expected": "مُّتَّبَعُونَ"
+    },
+    {
+     "file": "044024",
+     "tokens": [
+      "واترك",
+      "البحر",
+      "رهوى",
+      "إنهم",
+      "جند",
+      "مغرقون"
+     ],
+     "expected": [
+      "وَٱتْرُكِ",
+      "ٱلْبَحْرَ",
+      "رَهْوًا",
+      "إِنَّهُمْ",
+      "جُندٌ",
+      "مُّغْرَقُونَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "واترك",
+     "last_heard": "مغرقون",
+     "first_expected": "وَٱتْرُكِ",
+     "last_expected": "مُّغْرَقُونَ"
+    },
+    {
+     "file": "044025",
+     "tokens": [
+      "كم",
+      "تركوا",
+      "من",
+      "جنات",
+      "وعيون"
+     ],
+     "expected": [
+      "كَمْ",
+      "تَرَكُوا۟",
+      "مِن",
+      "جَنَّٰتٍ",
+      "وَعُيُونٍ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "كم",
+     "last_heard": "وعيون",
+     "first_expected": "كَمْ",
+     "last_expected": "وَعُيُونٍ"
+    },
+    {
+     "file": "044026",
+     "tokens": [
+      "وزروعه",
+      "ومقام",
+      "كريم"
+     ],
+     "expected": [
+      "وَزُرُوعٍ",
+      "وَمَقَامٍ",
+      "كَرِيمٍ"
+     ],
+     "first_cls": "imla'i ending (111)",
+     "last_cls": "exact",
+     "first_heard": "وزروعه",
+     "last_heard": "كريم",
+     "first_expected": "وَزُرُوعٍ",
+     "last_expected": "كَرِيمٍ"
+    },
+    {
+     "file": "044027",
+     "tokens": [
+      "ونعمة",
+      "كانوا",
+      "فيها",
+      "فاكين"
+     ],
+     "expected": [
+      "وَنَعْمَةٍ",
+      "كَانُوا۟",
+      "فِيهَا",
+      "فَٰكِهِينَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "recogniser spelling, one letter",
+     "first_heard": "ونعمة",
+     "last_heard": "فاكين",
+     "first_expected": "وَنَعْمَةٍ",
+     "last_expected": "فَٰكِهِينَ"
+    },
+    {
+     "file": "044028",
+     "tokens": [
+      "كذلك",
+      "وأورسناها",
+      "قوما",
+      "آخرين"
+     ],
+     "expected": [
+      "كَذَٰلِكَ",
+      "وَأَوْرَثْنَٰهَا",
+      "قَوْمًا",
+      "ءَاخَرِينَ"
+     ],
+     "first_cls": "recogniser spelling, one letter",
+     "last_cls": "recogniser spelling, one letter",
+     "first_heard": "كذلك",
+     "last_heard": "آخرين",
+     "first_expected": "كَذَٰلِكَ",
+     "last_expected": "ءَاخَرِينَ"
+    },
+    {
+     "file": "044029",
+     "tokens": [
+      "فما",
+      "بكت",
+      "عليهم",
+      "السماء",
+      "والأرض",
+      "وما",
+      "كانوا",
+      "موظنين"
+     ],
+     "expected": [
+      "فَمَا",
+      "بَكَتْ",
+      "عَلَيْهِمُ",
+      "ٱلسَّمَآءُ",
+      "وَٱلْأَرْضُ",
+      "وَمَا",
+      "كَانُوا۟",
+      "مُنظَرِينَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "recogniser spelling, two letters",
+     "first_heard": "فما",
+     "last_heard": "موظنين",
+     "first_expected": "فَمَا",
+     "last_expected": "مُنظَرِينَ"
+    },
+    {
+     "file": "044030",
+     "tokens": [
+      "ولقد",
+      "نجينا",
+      "بني",
+      "إسرائيل",
+      "من",
+      "العذاب",
+      "المهين"
+     ],
+     "expected": [
+      "وَلَقَدْ",
+      "نَجَّيْنَا",
+      "بَنِىٓ",
+      "إِسْرَٰٓءِيلَ",
+      "مِنَ",
+      "ٱلْعَذَابِ",
+      "ٱلْمُهِينِ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "ولقد",
+     "last_heard": "المهين",
+     "first_expected": "وَلَقَدْ",
+     "last_expected": "ٱلْمُهِينِ"
+    },
+    {
+     "file": "044031",
+     "tokens": [
+      "من",
+      "فرعون",
+      "إنه",
+      "كان",
+      "عاليا",
+      "من",
+      "المسرفين"
+     ],
+     "expected": [
+      "مِن",
+      "فِرْعَوْنَ",
+      "إِنَّهُۥ",
+      "كَانَ",
+      "عَالِيًا",
+      "مِّنَ",
+      "ٱلْمُسْرِفِينَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "من",
+     "last_heard": "المسرفين",
+     "first_expected": "مِن",
+     "last_expected": "ٱلْمُسْرِفِينَ"
+    },
+    {
+     "file": "044032",
+     "tokens": [
+      "ولقد",
+      "اخترناهم",
+      "على",
+      "علم",
+      "على",
+      "العالمين"
+     ],
+     "expected": [
+      "وَلَقَدِ",
+      "ٱخْتَرْنَٰهُمْ",
+      "عَلَىٰ",
+      "عِلْمٍ",
+      "عَلَى",
+      "ٱلْعَٰلَمِينَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "ولقد",
+     "last_heard": "العالمين",
+     "first_expected": "وَلَقَدِ",
+     "last_expected": "ٱلْعَٰلَمِينَ"
+    },
+    {
+     "file": "044033",
+     "tokens": [
+      "وآتناهم",
+      "من",
+      "الآيات",
+      "ما",
+      "فيه",
+      "بلا",
+      "أم",
+      "مبين"
+     ],
+     "expected": [
+      "وَءَاتَيْنَٰهُم",
+      "مِّنَ",
+      "ٱلْـَٔايَٰتِ",
+      "مَا",
+      "فِيهِ",
+      "بَلَٰٓؤٌا۟",
+      "مُّبِينٌ"
+     ],
+     "first_cls": "recogniser spelling, two letters",
+     "last_cls": "exact",
+     "first_heard": "وآتناهم",
+     "last_heard": "مبين",
+     "first_expected": "وَءَاتَيْنَٰهُم",
+     "last_expected": "مُّبِينٌ"
+    },
+    {
+     "file": "044034",
+     "tokens": [
+      "إن",
+      "أولى",
+      "إلي",
+      "قولون"
+     ],
+     "expected": [
+      "إِنَّ",
+      "هَٰٓؤُلَآءِ",
+      "لَيَقُولُونَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "recogniser spelling, two letters",
+     "first_heard": "إن",
+     "last_heard": "قولون",
+     "first_expected": "إِنَّ",
+     "last_expected": "لَيَقُولُونَ"
+    },
+    {
+     "file": "044035",
+     "tokens": [
+      "ليقولون",
+      "إن",
+      "هي",
+      "إلا",
+      "موتتنا",
+      "الأولى",
+      "وما",
+      "نحن",
+      "بمنشرين"
+     ],
+     "expected": [
+      "إِنْ",
+      "هِىَ",
+      "إِلَّا",
+      "مَوْتَتُنَا",
+      "ٱلْأُولَىٰ",
+      "وَمَا",
+      "نَحْنُ",
+      "بِمُنشَرِينَ"
+     ],
+     "first_cls": "UNEXPLAINED",
+     "last_cls": "exact",
+     "first_heard": "ليقولون",
+     "last_heard": "بمنشرين",
+     "first_expected": "إِنْ",
+     "last_expected": "بِمُنشَرِينَ"
+    },
+    {
+     "file": "044036",
+     "tokens": [
+      "فأتُ",
+      "بأباءنا",
+      "إن",
+      "كنتم",
+      "صادقين"
+     ],
+     "expected": [
+      "فَأْتُوا۟",
+      "بِـَٔابَآئِنَآ",
+      "إِن",
+      "كُنتُمْ",
+      "صَٰدِقِينَ"
+     ],
+     "first_cls": "imla'i ending (111)",
+     "last_cls": "exact",
+     "first_heard": "فأتُ",
+     "last_heard": "صادقين",
+     "first_expected": "فَأْتُوا۟",
+     "last_expected": "صَٰدِقِينَ"
+    },
+    {
+     "file": "044037",
+     "tokens": [
+      "هم",
+      "خير",
+      "أم",
+      "قوم",
+      "تبع",
+      "والذين",
+      "من",
+      "قبلهم",
+      "أهلكناهم",
+      "إنهم",
+      "كانوا",
+      "مجرمين"
+     ],
+     "expected": [
+      "أَهُمْ",
+      "خَيْرٌ",
+      "أَمْ",
+      "قَوْمُ",
+      "تُبَّعٍ",
+      "وَٱلَّذِينَ",
+      "مِن",
+      "قَبْلِهِمْ",
+      "أَهْلَكْنَٰهُمْ",
+      "إِنَّهُمْ",
+      "كَانُوا۟",
+      "مُجْرِمِينَ"
+     ],
+     "first_cls": "recogniser spelling, one letter",
+     "last_cls": "exact",
+     "first_heard": "هم",
+     "last_heard": "مجرمين",
+     "first_expected": "أَهُمْ",
+     "last_expected": "مُجْرِمِينَ"
+    },
+    {
+     "file": "044038",
+     "tokens": [
+      "وما",
+      "خلقنا",
+      "السماوات",
+      "والأرض",
+      "وما",
+      "بينهما",
+      "لاعبين"
+     ],
+     "expected": [
+      "وَمَا",
+      "خَلَقْنَا",
+      "ٱلسَّمَٰوَٰتِ",
+      "وَٱلْأَرْضَ",
+      "وَمَا",
+      "بَيْنَهُمَا",
+      "لَٰعِبِينَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "وما",
+     "last_heard": "لاعبين",
+     "first_expected": "وَمَا",
+     "last_expected": "لَٰعِبِينَ"
+    },
+    {
+     "file": "044039",
+     "tokens": [
+      "ما",
+      "خلقناهما",
+      "إلا",
+      "بالحق",
+      "ولكن",
+      "أكثرهم",
+      "لا",
+      "يعلمون"
+     ],
+     "expected": [
+      "مَا",
+      "خَلَقْنَٰهُمَآ",
+      "إِلَّا",
+      "بِٱلْحَقِّ",
+      "وَلَٰكِنَّ",
+      "أَكْثَرَهُمْ",
+      "لَا",
+      "يَعْلَمُونَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "ما",
+     "last_heard": "يعلمون",
+     "first_expected": "مَا",
+     "last_expected": "يَعْلَمُونَ"
+    },
+    {
+     "file": "044040",
+     "tokens": [
+      "إن",
+      "يوم",
+      "الفصل",
+      "ميقاتهم",
+      "أرمعين"
+     ],
+     "expected": [
+      "إِنَّ",
+      "يَوْمَ",
+      "ٱلْفَصْلِ",
+      "مِيقَٰتُهُمْ",
+      "أَجْمَعِينَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "recogniser spelling, one letter",
+     "first_heard": "إن",
+     "last_heard": "أرمعين",
+     "first_expected": "إِنَّ",
+     "last_expected": "أَجْمَعِينَ"
+    },
+    {
+     "file": "044041",
+     "tokens": [
+      "يوم",
+      "لا",
+      "يغني",
+      "مولاً",
+      "عن",
+      "مولا",
+      "شيئاً",
+      "ولا",
+      "هم",
+      "ينصرون"
+     ],
+     "expected": [
+      "يَوْمَ",
+      "لَا",
+      "يُغْنِى",
+      "مَوْلًى",
+      "عَن",
+      "مَّوْلًى",
+      "شَيْـًٔا",
+      "وَلَا",
+      "هُمْ",
+      "يُنصَرُونَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "يوم",
+     "last_heard": "ينصرون",
+     "first_expected": "يَوْمَ",
+     "last_expected": "يُنصَرُونَ"
+    },
+    {
+     "file": "044042",
+     "tokens": [
+      "إلا",
+      "من",
+      "رحم",
+      "الله",
+      "إنه",
+      "هو",
+      "العزيز",
+      "الرحيم"
+     ],
+     "expected": [
+      "إِلَّا",
+      "مَن",
+      "رَّحِمَ",
+      "ٱللَّهُ",
+      "إِنَّهُۥ",
+      "هُوَ",
+      "ٱلْعَزِيزُ",
+      "ٱلرَّحِيمُ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "إلا",
+     "last_heard": "الرحيم",
+     "first_expected": "إِلَّا",
+     "last_expected": "ٱلرَّحِيمُ"
+    },
+    {
+     "file": "044043",
+     "tokens": [
+      "إن",
+      "شجرة",
+      "تزقوم"
+     ],
+     "expected": [
+      "إِنَّ",
+      "شَجَرَتَ",
+      "ٱلزَّقُّومِ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "recogniser spelling, two letters",
+     "first_heard": "إن",
+     "last_heard": "تزقوم",
+     "first_expected": "إِنَّ",
+     "last_expected": "ٱلزَّقُّومِ"
+    },
+    {
+     "file": "044044",
+     "tokens": [
+      "طعم",
+      "الأثيم"
+     ],
+     "expected": [
+      "طَعَامُ",
+      "ٱلْأَثِيمِ"
+     ],
+     "first_cls": "recogniser spelling, one letter",
+     "last_cls": "exact",
+     "first_heard": "طعم",
+     "last_heard": "الأثيم",
+     "first_expected": "طَعَامُ",
+     "last_expected": "ٱلْأَثِيمِ"
+    },
+    {
+     "file": "044045",
+     "tokens": [
+      "كلمه",
+      "ليغلي",
+      "في",
+      "البطون"
+     ],
+     "expected": [
+      "كَٱلْمُهْلِ",
+      "يَغْلِى",
+      "فِى",
+      "ٱلْبُطُونِ"
+     ],
+     "first_cls": "recogniser spelling, two letters",
+     "last_cls": "exact",
+     "first_heard": "كلمه",
+     "last_heard": "البطون",
+     "first_expected": "كَٱلْمُهْلِ",
+     "last_expected": "ٱلْبُطُونِ"
+    },
+    {
+     "file": "044046",
+     "tokens": [
+      "كغلي",
+      "الحميم"
+     ],
+     "expected": [
+      "كَغَلْىِ",
+      "ٱلْحَمِيمِ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "كغلي",
+     "last_heard": "الحميم",
+     "first_expected": "كَغَلْىِ",
+     "last_expected": "ٱلْحَمِيمِ"
+    },
+    {
+     "file": "044047",
+     "tokens": [
+      "خذوه",
+      "فاتلوه",
+      "إلى",
+      "سواء",
+      "الجحيم"
+     ],
+     "expected": [
+      "خُذُوهُ",
+      "فَٱعْتِلُوهُ",
+      "إِلَىٰ",
+      "سَوَآءِ",
+      "ٱلْجَحِيمِ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "خذوه",
+     "last_heard": "الجحيم",
+     "first_expected": "خُذُوهُ",
+     "last_expected": "ٱلْجَحِيمِ"
+    },
+    {
+     "file": "044048",
+     "tokens": [
+      "ثم",
+      "صبوا",
+      "فوق",
+      "رأسه",
+      "من",
+      "عذاب",
+      "الحميم"
+     ],
+     "expected": [
+      "ثُمَّ",
+      "صُبُّوا۟",
+      "فَوْقَ",
+      "رَأْسِهِۦ",
+      "مِنْ",
+      "عَذَابِ",
+      "ٱلْحَمِيمِ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "ثم",
+     "last_heard": "الحميم",
+     "first_expected": "ثُمَّ",
+     "last_expected": "ٱلْحَمِيمِ"
+    },
+    {
+     "file": "044049",
+     "tokens": [
+      "ذق",
+      "إنك",
+      "أنت",
+      "العزيز",
+      "الكريم"
+     ],
+     "expected": [
+      "ذُقْ",
+      "إِنَّكَ",
+      "أَنتَ",
+      "ٱلْعَزِيزُ",
+      "ٱلْكَرِيمُ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "ذق",
+     "last_heard": "الكريم",
+     "first_expected": "ذُقْ",
+     "last_expected": "ٱلْكَرِيمُ"
+    },
+    {
+     "file": "044050",
+     "tokens": [
+      "إن",
+      "هذا",
+      "ما",
+      "كنتم",
+      "به",
+      "تمترون"
+     ],
+     "expected": [
+      "إِنَّ",
+      "هَٰذَا",
+      "مَا",
+      "كُنتُم",
+      "بِهِۦ",
+      "تَمْتَرُونَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "إن",
+     "last_heard": "تمترون",
+     "first_expected": "إِنَّ",
+     "last_expected": "تَمْتَرُونَ"
+    },
+    {
+     "file": "044051",
+     "tokens": [
+      "إن",
+      "المتقين",
+      "في",
+      "مقام",
+      "أمين"
+     ],
+     "expected": [
+      "إِنَّ",
+      "ٱلْمُتَّقِينَ",
+      "فِى",
+      "مَقَامٍ",
+      "أَمِينٍ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "إن",
+     "last_heard": "أمين",
+     "first_expected": "إِنَّ",
+     "last_expected": "أَمِينٍ"
+    },
+    {
+     "file": "044052",
+     "tokens": [
+      "في",
+      "جنة",
+      "وعيون"
+     ],
+     "expected": [
+      "فِى",
+      "جَنَّٰتٍ",
+      "وَعُيُونٍ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "في",
+     "last_heard": "وعيون",
+     "first_expected": "فِى",
+     "last_expected": "وَعُيُونٍ"
+    },
+    {
+     "file": "044053",
+     "tokens": [
+      "يلبسون",
+      "من",
+      "سندس",
+      "و",
+      "استبرق",
+      "متقابلين"
+     ],
+     "expected": [
+      "يَلْبَسُونَ",
+      "مِن",
+      "سُندُسٍ",
+      "وَإِسْتَبْرَقٍ",
+      "مُّتَقَٰبِلِينَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "يلبسون",
+     "last_heard": "متقابلين",
+     "first_expected": "يَلْبَسُونَ",
+     "last_expected": "مُّتَقَٰبِلِينَ"
+    },
+    {
+     "file": "044054",
+     "tokens": [
+      "كذلك",
+      "وزوجناهم",
+      "بحور",
+      "النين"
+     ],
+     "expected": [
+      "كَذَٰلِكَ",
+      "وَزَوَّجْنَٰهُم",
+      "بِحُورٍ",
+      "عِينٍ"
+     ],
+     "first_cls": "recogniser spelling, one letter",
+     "last_cls": "UNEXPLAINED",
+     "first_heard": "كذلك",
+     "last_heard": "النين",
+     "first_expected": "كَذَٰلِكَ",
+     "last_expected": "عِينٍ"
+    },
+    {
+     "file": "044055",
+     "tokens": [
+      "يدعون",
+      "فيها",
+      "بكل",
+      "فاكية",
+      "آمنين"
+     ],
+     "expected": [
+      "يَدْعُونَ",
+      "فِيهَا",
+      "بِكُلِّ",
+      "فَٰكِهَةٍ",
+      "ءَامِنِينَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "recogniser spelling, one letter",
+     "first_heard": "يدعون",
+     "last_heard": "آمنين",
+     "first_expected": "يَدْعُونَ",
+     "last_expected": "ءَامِنِينَ"
+    },
+    {
+     "file": "044056",
+     "tokens": [
+      "لا",
+      "يذوقون",
+      "فيها",
+      "الموت",
+      "إلا",
+      "الموتة",
+      "الأولى",
+      "ووقاهم",
+      "ذاب",
+      "الجحيم"
+     ],
+     "expected": [
+      "لَا",
+      "يَذُوقُونَ",
+      "فِيهَا",
+      "ٱلْمَوْتَ",
+      "إِلَّا",
+      "ٱلْمَوْتَةَ",
+      "ٱلْأُولَىٰ",
+      "وَوَقَىٰهُمْ",
+      "عَذَابَ",
+      "ٱلْجَحِيمِ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "لا",
+     "last_heard": "الجحيم",
+     "first_expected": "لَا",
+     "last_expected": "ٱلْجَحِيمِ"
+    },
+    {
+     "file": "044057",
+     "tokens": [
+      "فضلا",
+      "من",
+      "ربك",
+      "ذلك",
+      "هو",
+      "الفوز",
+      "العظيم"
+     ],
+     "expected": [
+      "فَضْلًا",
+      "مِّن",
+      "رَّبِّكَ",
+      "ذَٰلِكَ",
+      "هُوَ",
+      "ٱلْفَوْزُ",
+      "ٱلْعَظِيمُ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "فضلا",
+     "last_heard": "العظيم",
+     "first_expected": "فَضْلًا",
+     "last_expected": "ٱلْعَظِيمُ"
+    },
+    {
+     "file": "044058",
+     "tokens": [
+      "فإنما",
+      "يسرناه",
+      "بالسانك",
+      "لعن",
+      "لهم",
+      "يتذكرون"
+     ],
+     "expected": [
+      "فَإِنَّمَا",
+      "يَسَّرْنَٰهُ",
+      "بِلِسَانِكَ",
+      "لَعَلَّهُمْ",
+      "يَتَذَكَّرُونَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "فإنما",
+     "last_heard": "يتذكرون",
+     "first_expected": "فَإِنَّمَا",
+     "last_expected": "يَتَذَكَّرُونَ"
+    },
+    {
+     "file": "044059",
+     "tokens": [
+      "فارتقب",
+      "إنهم",
+      "مرتقبون"
+     ],
+     "expected": [
+      "فَٱرْتَقِبْ",
+      "إِنَّهُم",
+      "مُّرْتَقِبُونَ"
+     ],
+     "first_cls": "exact",
+     "last_cls": "exact",
+     "first_heard": "فارتقب",
+     "last_heard": "مرتقبون",
+     "first_expected": "فَٱرْتَقِبْ",
+     "last_expected": "مُّرْتَقِبُونَ"
+    }
+   ]
+  }
+ },
+ "total": {
+  "graded": 60,
+  "first_ok": 58,
+  "last_ok": 57,
+  "both": 56
+ }
+}

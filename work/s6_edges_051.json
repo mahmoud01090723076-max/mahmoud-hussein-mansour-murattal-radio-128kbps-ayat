@@ -1,0 +1,3575 @@
+{
+ "surah": "051",
+ "rows": [
+  {
+   "file": "051000",
+   "n": 4,
+   "expected": 4,
+   "transcript": [
+    [
+     " بسم",
+     0.0,
+     0.9
+    ],
+    [
+     " الله",
+     0.9,
+     1.56
+    ],
+    [
+     " الرحمن",
+     1.56,
+     2.84
+    ],
+    [
+     " الرحيم",
+     2.84,
+     3.9
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 4.756,
+   "cc_128k": 0.9993,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.86,
+   "first_heard": "بسم",
+   "last_heard": "الرحيم",
+   "first_expected": "بسم",
+   "last_expected": "الرحيم",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 4.756,
+    "last_voiced_s": 4.24,
+    "tail_silence_s": 0.516,
+    "peak": 0.4826,
+    "rms_tail": 0.003176
+   }
+  },
+  {
+   "file": "051001",
+   "n": 2,
+   "expected": 2,
+   "transcript": [
+    [
+     " والذاريات",
+     0.0,
+     1.88
+    ],
+    [
+     " ذروى",
+     1.88,
+     2.82
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 3.497,
+   "cc_128k": 0.9992,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.68,
+   "first_heard": "والذاريات",
+   "last_heard": "ذروى",
+   "first_expected": "وَٱلذَّٰرِيَٰتِ",
+   "last_expected": "ذَرْوًا",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "imla'i ending (111)",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 3.497,
+    "last_voiced_s": 2.98,
+    "tail_silence_s": 0.517,
+    "peak": 0.4318,
+    "rms_tail": 0.003265
+   }
+  },
+  {
+   "file": "051002",
+   "n": 2,
+   "expected": 2,
+   "transcript": [
+    [
+     " فالحاملات",
+     0.0,
+     1.96
+    ],
+    [
+     " وقرى",
+     1.96,
+     3.08
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 3.882,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.8,
+   "first_heard": "فالحاملات",
+   "last_heard": "وقرى",
+   "first_expected": "فَٱلْحَٰمِلَٰتِ",
+   "last_expected": "وِقْرًا",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "imla'i ending (111)",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 3.882,
+    "last_voiced_s": 3.02,
+    "tail_silence_s": 0.862,
+    "peak": 0.5305,
+    "rms_tail": 0.003203
+   }
+  },
+  {
+   "file": "051003",
+   "n": 2,
+   "expected": 2,
+   "transcript": [
+    [
+     " فالجاريات",
+     0.0,
+     2.32
+    ],
+    [
+     " يسرى",
+     2.32,
+     3.26
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 3.963,
+   "cc_128k": 0.9996,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.7,
+   "first_heard": "فالجاريات",
+   "last_heard": "يسرى",
+   "first_expected": "فَٱلْجَٰرِيَٰتِ",
+   "last_expected": "يُسْرًا",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "imla'i ending (111)",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 3.963,
+    "last_voiced_s": 3.44,
+    "tail_silence_s": 0.523,
+    "peak": 0.5174,
+    "rms_tail": 0.004338
+   }
+  },
+  {
+   "file": "051004",
+   "n": 2,
+   "expected": 2,
+   "transcript": [
+    [
+     " فالمقسمات",
+     0.0,
+     2.24
+    ],
+    [
+     " أمر",
+     2.24,
+     2.9
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 4.152,
+   "cc_128k": 0.9985,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 1.25,
+   "first_heard": "فالمقسمات",
+   "last_heard": "أمر",
+   "first_expected": "فَٱلْمُقَسِّمَٰتِ",
+   "last_expected": "أَمْرًا",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "imla'i ending (111)",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 4.152,
+    "last_voiced_s": 3.28,
+    "tail_silence_s": 0.872,
+    "peak": 0.5183,
+    "rms_tail": 0.004656
+   }
+  },
+  {
+   "file": "051005",
+   "n": 3,
+   "expected": 3,
+   "transcript": [
+    [
+     " إنما",
+     0.0,
+     2.02
+    ],
+    [
+     " تُعدون",
+     2.02,
+     3.26
+    ],
+    [
+     " لصادقة",
+     3.26,
+     4.44
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 4.986,
+   "cc_128k": 0.9993,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.55,
+   "first_heard": "إنما",
+   "last_heard": "لصادقة",
+   "first_expected": "إِنَّمَا",
+   "last_expected": "لَصَادِقٌ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "imla'i ending (111)",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 4.986,
+    "last_voiced_s": 4.52,
+    "tail_silence_s": 0.466,
+    "peak": 0.5004,
+    "rms_tail": 0.003707
+   }
+  },
+  {
+   "file": "051006",
+   "n": 3,
+   "expected": 3,
+   "transcript": [
+    [
+     " وإن",
+     0.0,
+     1.62
+    ],
+    [
+     " الدين",
+     1.62,
+     2.42
+    ],
+    [
+     " لوقع",
+     2.42,
+     3.52
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 4.007,
+   "cc_128k": 0.9994,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.49,
+   "first_heard": "وإن",
+   "last_heard": "لوقع",
+   "first_expected": "وَإِنَّ",
+   "last_expected": "لَوَٰقِعٌ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, one letter",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 4.007,
+    "last_voiced_s": 3.5,
+    "tail_silence_s": 0.507,
+    "peak": 0.4812,
+    "rms_tail": 0.003973
+   }
+  },
+  {
+   "file": "051007",
+   "n": 3,
+   "expected": 3,
+   "transcript": [
+    [
+     " والسماء",
+     0.0,
+     2.58
+    ],
+    [
+     " ذات",
+     2.58,
+     3.26
+    ],
+    [
+     " الحبك",
+     3.26,
+     4.08
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 4.642,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.56,
+   "first_heard": "والسماء",
+   "last_heard": "الحبك",
+   "first_expected": "وَٱلسَّمَآءِ",
+   "last_expected": "ٱلْحُبُكِ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 4.642,
+    "last_voiced_s": 4.04,
+    "tail_silence_s": 0.602,
+    "peak": 0.5205,
+    "rms_tail": 0.003133
+   }
+  },
+  {
+   "file": "051008",
+   "n": 4,
+   "expected": 4,
+   "transcript": [
+    [
+     " إنكم",
+     0.0,
+     1.78
+    ],
+    [
+     " لفي",
+     1.78,
+     2.44
+    ],
+    [
+     " قول",
+     2.44,
+     3.14
+    ],
+    [
+     " مختلف",
+     3.14,
+     4.74
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 5.371,
+   "cc_128k": 0.9998,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.63,
+   "first_heard": "إنكم",
+   "last_heard": "مختلف",
+   "first_expected": "إِنَّكُمْ",
+   "last_expected": "مُّخْتَلِفٍ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 5.371,
+    "last_voiced_s": 4.64,
+    "tail_silence_s": 0.731,
+    "peak": 0.4422,
+    "rms_tail": 0.00293
+   }
+  },
+  {
+   "file": "051009",
+   "n": 3,
+   "expected": 4,
+   "transcript": [
+    [
+     " يُفَكُوا",
+     0.0,
+     1.56
+    ],
+    [
+     " عَنْهُمَنْ",
+     1.56,
+     2.42
+    ],
+    [
+     " أُفِكْ",
+     2.42,
+     3.54
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 3.607,
+   "cc_128k": 0.9994,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.07,
+   "first_heard": "يُفَكُوا",
+   "last_heard": "أُفِكْ",
+   "first_expected": "يُؤْفَكُ",
+   "last_expected": "أُفِكَ",
+   "diff": -1,
+   "first_cls": "UNEXPLAINED",
+   "last_cls": "exact",
+   "verdict": "UNEXPLAINED",
+   "envelope": {
+    "file_s": 3.607,
+    "last_voiced_s": 2.94,
+    "tail_silence_s": 0.667,
+    "peak": 0.5325,
+    "rms_tail": 0.004153
+   }
+  },
+  {
+   "file": "051010",
+   "n": 2,
+   "expected": 2,
+   "transcript": [
+    [
+     " قتل",
+     0.0,
+     1.14
+    ],
+    [
+     " الخراصون",
+     1.14,
+     3.0
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 3.675,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.67,
+   "first_heard": "قتل",
+   "last_heard": "الخراصون",
+   "first_expected": "قُتِلَ",
+   "last_expected": "ٱلْخَرَّٰصُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 3.675,
+    "last_voiced_s": 3.08,
+    "tail_silence_s": 0.595,
+    "peak": 0.4593,
+    "rms_tail": 0.005674
+   }
+  },
+  {
+   "file": "051011",
+   "n": 5,
+   "expected": 5,
+   "transcript": [
+    [
+     " الذين",
+     0.0,
+     1.56
+    ],
+    [
+     " هم",
+     1.56,
+     2.06
+    ],
+    [
+     " في",
+     2.06,
+     2.34
+    ],
+    [
+     " غمرة",
+     2.34,
+     3.22
+    ],
+    [
+     " ساهون",
+     3.22,
+     5.22
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 5.97,
+   "cc_128k": 0.9989,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.75,
+   "first_heard": "الذين",
+   "last_heard": "ساهون",
+   "first_expected": "ٱلَّذِينَ",
+   "last_expected": "سَاهُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 5.97,
+    "last_voiced_s": 5.3,
+    "tail_silence_s": 0.67,
+    "peak": 0.5273,
+    "rms_tail": 0.003126
+   }
+  },
+  {
+   "file": "051012",
+   "n": 4,
+   "expected": 4,
+   "transcript": [
+    [
+     " يسألون",
+     0.0,
+     1.7
+    ],
+    [
+     " أيان",
+     1.7,
+     2.74
+    ],
+    [
+     " يوم",
+     2.74,
+     3.36
+    ],
+    [
+     " الدين",
+     3.36,
+     4.44
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 5.15,
+   "cc_128k": 0.9982,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.71,
+   "first_heard": "يسألون",
+   "last_heard": "الدين",
+   "first_expected": "يَسْـَٔلُونَ",
+   "last_expected": "ٱلدِّينِ",
+   "diff": 0,
+   "first_cls": "recogniser spelling, one letter",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 5.15,
+    "last_voiced_s": 4.54,
+    "tail_silence_s": 0.61,
+    "peak": 0.5076,
+    "rms_tail": 0.003193
+   }
+  },
+  {
+   "file": "051013",
+   "n": 5,
+   "expected": 5,
+   "transcript": [
+    [
+     " يوم",
+     0.0,
+     1.04
+    ],
+    [
+     " هم",
+     1.04,
+     1.58
+    ],
+    [
+     " على",
+     1.58,
+     1.9
+    ],
+    [
+     " النار",
+     1.9,
+     3.08
+    ],
+    [
+     " يفتنون",
+     3.08,
+     4.32
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 5.297,
+   "cc_128k": 0.9984,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.98,
+   "first_heard": "يوم",
+   "last_heard": "يفتنون",
+   "first_expected": "يَوْمَ",
+   "last_expected": "يُفْتَنُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 5.297,
+    "last_voiced_s": 4.52,
+    "tail_silence_s": 0.777,
+    "peak": 0.4715,
+    "rms_tail": 0.002977
+   }
+  },
+  {
+   "file": "051014",
+   "n": 7,
+   "expected": 7,
+   "transcript": [
+    [
+     " ذوق",
+     0.0,
+     1.4
+    ],
+    [
+     " فتنتكم",
+     1.4,
+     2.92
+    ],
+    [
+     " هذا",
+     2.92,
+     4.6
+    ],
+    [
+     " الذي",
+     4.6,
+     5.24
+    ],
+    [
+     " كنتم",
+     5.24,
+     7.78
+    ],
+    [
+     " به",
+     7.78,
+     8.3
+    ],
+    [
+     " تستعجلون",
+     8.3,
+     10.36
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 11.038,
+   "cc_128k": 0.9997,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.68,
+   "first_heard": "ذوق",
+   "last_heard": "تستعجلون",
+   "first_expected": "ذُوقُوا۟",
+   "last_expected": "تَسْتَعْجِلُونَ",
+   "diff": 0,
+   "first_cls": "imla'i ending (111)",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 11.038,
+    "last_voiced_s": 10.42,
+    "tail_silence_s": 0.618,
+    "peak": 0.5501,
+    "rms_tail": 0.003431
+   }
+  },
+  {
+   "file": "051015",
+   "n": 5,
+   "expected": 5,
+   "transcript": [
+    [
+     " إن",
+     0.0,
+     1.08
+    ],
+    [
+     " المتقين",
+     1.08,
+     2.72
+    ],
+    [
+     " في",
+     2.72,
+     3.06
+    ],
+    [
+     " جنات",
+     3.06,
+     4.6
+    ],
+    [
+     " وعيون",
+     4.6,
+     6.46
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.095,
+   "cc_128k": 1.0,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.63,
+   "first_heard": "إن",
+   "last_heard": "وعيون",
+   "first_expected": "إِنَّ",
+   "last_expected": "وَعُيُونٍ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.095,
+    "last_voiced_s": 6.52,
+    "tail_silence_s": 0.575,
+    "peak": 0.5025,
+    "rms_tail": 0.003907
+   }
+  },
+  {
+   "file": "051016",
+   "n": 9,
+   "expected": 9,
+   "transcript": [
+    [
+     " أخذين",
+     0.0,
+     1.64
+    ],
+    [
+     " ما",
+     1.64,
+     2.14
+    ],
+    [
+     " آتاهم",
+     2.14,
+     3.34
+    ],
+    [
+     " ربهم",
+     3.34,
+     4.5
+    ],
+    [
+     " إنهم",
+     4.5,
+     6.82
+    ],
+    [
+     " كانوا",
+     6.82,
+     7.78
+    ],
+    [
+     " قبل",
+     7.78,
+     8.38
+    ],
+    [
+     " ذلك",
+     8.38,
+     9.3
+    ],
+    [
+     " محسنين",
+     9.3,
+     10.64
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 11.422,
+   "cc_128k": 0.9983,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.78,
+   "first_heard": "أخذين",
+   "last_heard": "محسنين",
+   "first_expected": "ءَاخِذِينَ",
+   "last_expected": "مُحْسِنِينَ",
+   "diff": 0,
+   "first_cls": "recogniser spelling, one letter",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 11.422,
+    "last_voiced_s": 10.8,
+    "tail_silence_s": 0.622,
+    "peak": 0.5447,
+    "rms_tail": 0.002784
+   }
+  },
+  {
+   "file": "051017",
+   "n": 6,
+   "expected": 6,
+   "transcript": [
+    [
+     " كانوا",
+     0.0,
+     1.28
+    ],
+    [
+     " قليلا",
+     1.28,
+     2.24
+    ],
+    [
+     " من",
+     2.24,
+     2.94
+    ],
+    [
+     " الليل",
+     2.94,
+     3.72
+    ],
+    [
+     " ما",
+     3.72,
+     4.2
+    ],
+    [
+     " يهجعون",
+     4.2,
+     5.78
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 6.443,
+   "cc_128k": 0.9993,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.66,
+   "first_heard": "كانوا",
+   "last_heard": "يهجعون",
+   "first_expected": "كَانُوا۟",
+   "last_expected": "يَهْجَعُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 6.443,
+    "last_voiced_s": 5.84,
+    "tail_silence_s": 0.603,
+    "peak": 0.5155,
+    "rms_tail": 0.003593
+   }
+  },
+  {
+   "file": "051018",
+   "n": 2,
+   "expected": 3,
+   "transcript": [
+    [
+     " وبالأسحارهم",
+     0.0,
+     2.44
+    ],
+    [
+     " يستغفرون",
+     2.44,
+     4.26
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 5.087,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.83,
+   "first_heard": "وبالأسحارهم",
+   "last_heard": "يستغفرون",
+   "first_expected": "وَبِٱلْأَسْحَارِ",
+   "last_expected": "يَسْتَغْفِرُونَ",
+   "diff": -1,
+   "first_cls": "opening-word fusion (112)",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 5.087,
+    "last_voiced_s": 4.48,
+    "tail_silence_s": 0.607,
+    "peak": 0.5392,
+    "rms_tail": 0.003481
+   }
+  },
+  {
+   "file": "051019",
+   "n": 5,
+   "expected": 5,
+   "transcript": [
+    [
+     " وفي",
+     0.0,
+     1.12
+    ],
+    [
+     " أموالهم",
+     1.12,
+     2.44
+    ],
+    [
+     " حق",
+     2.44,
+     3.08
+    ],
+    [
+     " للسائل",
+     3.08,
+     5.7
+    ],
+    [
+     " والمحروم",
+     5.7,
+     7.34
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 8.043,
+   "cc_128k": 0.9994,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.7,
+   "first_heard": "وفي",
+   "last_heard": "والمحروم",
+   "first_expected": "وَفِىٓ",
+   "last_expected": "وَٱلْمَحْرُومِ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 8.043,
+    "last_voiced_s": 7.38,
+    "tail_silence_s": 0.663,
+    "peak": 0.5226,
+    "rms_tail": 0.002675
+   }
+  },
+  {
+   "file": "051020",
+   "n": 4,
+   "expected": 4,
+   "transcript": [
+    [
+     " وفي",
+     0.0,
+     1.0
+    ],
+    [
+     " الأرض",
+     1.0,
+     1.7
+    ],
+    [
+     " آيات",
+     1.7,
+     2.8
+    ],
+    [
+     " للمقنين",
+     2.8,
+     4.7
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 5.696,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 1.0,
+   "first_heard": "وفي",
+   "last_heard": "للمقنين",
+   "first_expected": "وَفِى",
+   "last_expected": "لِّلْمُوقِنِينَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, one letter",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 5.696,
+    "last_voiced_s": 5.06,
+    "tail_silence_s": 0.636,
+    "peak": 0.5292,
+    "rms_tail": 0.003523
+   }
+  },
+  {
+   "file": "051021",
+   "n": 4,
+   "expected": 4,
+   "transcript": [
+    [
+     " وفي",
+     0.0,
+     1.24
+    ],
+    [
+     " أنفسكم",
+     1.24,
+     3.0
+    ],
+    [
+     " أفلا",
+     3.0,
+     5.26
+    ],
+    [
+     " تبصرون",
+     5.26,
+     6.84
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.557,
+   "cc_128k": 0.9984,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.72,
+   "first_heard": "وفي",
+   "last_heard": "تبصرون",
+   "first_expected": "وَفِىٓ",
+   "last_expected": "تُبْصِرُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.557,
+    "last_voiced_s": 6.92,
+    "tail_silence_s": 0.637,
+    "peak": 0.5472,
+    "rms_tail": 0.003614
+   }
+  },
+  {
+   "file": "051022",
+   "n": 5,
+   "expected": 5,
+   "transcript": [
+    [
+     " وفي",
+     0.0,
+     1.0
+    ],
+    [
+     " السماء",
+     1.0,
+     3.08
+    ],
+    [
+     " رزقكم",
+     3.08,
+     4.28
+    ],
+    [
+     " وما",
+     4.28,
+     4.88
+    ],
+    [
+     " تعدون",
+     4.88,
+     6.32
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.426,
+   "cc_128k": 0.9997,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 1.11,
+   "first_heard": "وفي",
+   "last_heard": "تعدون",
+   "first_expected": "وَفِى",
+   "last_expected": "تُوعَدُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, one letter",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.426,
+    "last_voiced_s": 6.66,
+    "tail_silence_s": 0.766,
+    "peak": 0.4709,
+    "rms_tail": 0.003284
+   }
+  },
+  {
+   "file": "051023",
+   "n": 9,
+   "expected": 9,
+   "transcript": [
+    [
+     " فورب",
+     0.0,
+     1.42
+    ],
+    [
+     " السماء",
+     1.42,
+     3.72
+    ],
+    [
+     " والأرض",
+     3.72,
+     4.7
+    ],
+    [
+     " إنه",
+     4.7,
+     6.28
+    ],
+    [
+     " لحق",
+     6.28,
+     7.22
+    ],
+    [
+     " مثل",
+     7.22,
+     8.54
+    ],
+    [
+     " ما",
+     8.54,
+     8.98
+    ],
+    [
+     " أنكم",
+     8.98,
+     10.34
+    ],
+    [
+     " تاطقون",
+     10.34,
+     12.96
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 13.789,
+   "cc_128k": 0.9997,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.83,
+   "first_heard": "فورب",
+   "last_heard": "تاطقون",
+   "first_expected": "فَوَرَبِّ",
+   "last_expected": "تَنطِقُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, one letter",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 13.789,
+    "last_voiced_s": 13.02,
+    "tail_silence_s": 0.769,
+    "peak": 0.4738,
+    "rms_tail": 0.002997
+   }
+  },
+  {
+   "file": "051024",
+   "n": 6,
+   "expected": 6,
+   "transcript": [
+    [
+     " هل",
+     0.0,
+     1.02
+    ],
+    [
+     " أتاك",
+     1.02,
+     1.8
+    ],
+    [
+     " حديث",
+     1.8,
+     2.7
+    ],
+    [
+     " ضيف",
+     2.7,
+     3.32
+    ],
+    [
+     " إبراهيم",
+     3.32,
+     4.9
+    ],
+    [
+     " المكرمين",
+     4.9,
+     6.48
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.133,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.65,
+   "first_heard": "هل",
+   "last_heard": "المكرمين",
+   "first_expected": "هَلْ",
+   "last_expected": "ٱلْمُكْرَمِينَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.133,
+    "last_voiced_s": 6.6,
+    "tail_silence_s": 0.533,
+    "peak": 0.4737,
+    "rms_tail": 0.004531
+   }
+  },
+  {
+   "file": "051025",
+   "n": 9,
+   "expected": 9,
+   "transcript": [
+    [
+     " إذ",
+     0.0,
+     0.86
+    ],
+    [
+     " دخلوا",
+     0.86,
+     1.68
+    ],
+    [
+     " عليه",
+     1.68,
+     2.22
+    ],
+    [
+     " فقالوا",
+     2.22,
+     3.72
+    ],
+    [
+     " سلام",
+     3.72,
+     4.74
+    ],
+    [
+     " قال",
+     4.74,
+     6.48
+    ],
+    [
+     " سلام",
+     6.48,
+     7.68
+    ],
+    [
+     " قوموا",
+     7.68,
+     9.56
+    ],
+    [
+     " كرون",
+     9.56,
+     12.32
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 13.01,
+   "cc_128k": 0.9993,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.69,
+   "first_heard": "إذ",
+   "last_heard": "كرون",
+   "first_expected": "إِذْ",
+   "last_expected": "مُّنكَرُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, two letters",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 13.01,
+    "last_voiced_s": 12.4,
+    "tail_silence_s": 0.61,
+    "peak": 0.535,
+    "rms_tail": 0.002536
+   }
+  },
+  {
+   "file": "051026",
+   "n": 6,
+   "expected": 6,
+   "transcript": [
+    [
+     " فراغى",
+     0.0,
+     1.44
+    ],
+    [
+     " إلى",
+     1.44,
+     1.76
+    ],
+    [
+     " أهله",
+     1.76,
+     2.7
+    ],
+    [
+     " فجاء",
+     2.7,
+     4.76
+    ],
+    [
+     " بعجل",
+     4.76,
+     5.72
+    ],
+    [
+     " سمين",
+     5.72,
+     7.62
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 8.241,
+   "cc_128k": 0.9996,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.62,
+   "first_heard": "فراغى",
+   "last_heard": "سمين",
+   "first_expected": "فَرَاغَ",
+   "last_expected": "سَمِينٍ",
+   "diff": 0,
+   "first_cls": "imla'i ending (111)",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 8.241,
+    "last_voiced_s": 7.66,
+    "tail_silence_s": 0.581,
+    "peak": 0.5083,
+    "rms_tail": 0.004962
+   }
+  },
+  {
+   "file": "051027",
+   "n": 5,
+   "expected": 5,
+   "transcript": [
+    [
+     " فقربه",
+     0.0,
+     1.84
+    ],
+    [
+     " إليهم",
+     1.84,
+     2.98
+    ],
+    [
+     " قال",
+     2.98,
+     3.48
+    ],
+    [
+     " ألا",
+     3.48,
+     4.22
+    ],
+    [
+     " تأكلون",
+     4.22,
+     5.96
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 6.67,
+   "cc_128k": 0.9994,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.71,
+   "first_heard": "فقربه",
+   "last_heard": "تأكلون",
+   "first_expected": "فَقَرَّبَهُۥٓ",
+   "last_expected": "تَأْكُلُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 6.67,
+    "last_voiced_s": 6.14,
+    "tail_silence_s": 0.53,
+    "peak": 0.5202,
+    "rms_tail": 0.003421
+   }
+  },
+  {
+   "file": "051028",
+   "n": 9,
+   "expected": 9,
+   "transcript": [
+    [
+     " فأودس",
+     0.0,
+     1.4
+    ],
+    [
+     " منهم",
+     1.4,
+     2.22
+    ],
+    [
+     " خيفة",
+     2.22,
+     3.46
+    ],
+    [
+     " قالوا",
+     3.46,
+     5.1
+    ],
+    [
+     " لا",
+     5.1,
+     5.46
+    ],
+    [
+     " تخف",
+     5.46,
+     6.24
+    ],
+    [
+     " وبشروا",
+     6.24,
+     8.54
+    ],
+    [
+     " بأولام",
+     8.54,
+     9.74
+    ],
+    [
+     " عليم",
+     9.74,
+     11.1
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 11.9,
+   "cc_128k": 0.9994,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.8,
+   "first_heard": "فأودس",
+   "last_heard": "عليم",
+   "first_expected": "فَأَوْجَسَ",
+   "last_expected": "عَلِيمٍ",
+   "diff": 0,
+   "first_cls": "recogniser spelling, one letter",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 11.9,
+    "last_voiced_s": 11.08,
+    "tail_silence_s": 0.82,
+    "peak": 0.5265,
+    "rms_tail": 0.004165
+   }
+  },
+  {
+   "file": "051029",
+   "n": 9,
+   "expected": 9,
+   "transcript": [
+    [
+     " فأقبلت",
+     0.0,
+     1.94
+    ],
+    [
+     " امرأته",
+     1.94,
+     3.0
+    ],
+    [
+     " في",
+     3.0,
+     3.54
+    ],
+    [
+     " صرت",
+     3.54,
+     4.48
+    ],
+    [
+     " فصكت",
+     4.48,
+     6.48
+    ],
+    [
+     " وجهها",
+     6.48,
+     7.72
+    ],
+    [
+     " وقالت",
+     7.72,
+     8.78
+    ],
+    [
+     " عجوز",
+     8.78,
+     9.7
+    ],
+    [
+     " عقيم",
+     9.7,
+     10.98
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 11.602,
+   "cc_128k": 0.9994,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.62,
+   "first_heard": "فأقبلت",
+   "last_heard": "عقيم",
+   "first_expected": "فَأَقْبَلَتِ",
+   "last_expected": "عَقِيمٌ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 11.602,
+    "last_voiced_s": 11.08,
+    "tail_silence_s": 0.522,
+    "peak": 0.5286,
+    "rms_tail": 0.003913
+   }
+  },
+  {
+   "file": "051030",
+   "n": 8,
+   "expected": 8,
+   "transcript": [
+    [
+     " قالوا",
+     0.0,
+     1.26
+    ],
+    [
+     " كذلك",
+     1.26,
+     2.4
+    ],
+    [
+     " قال",
+     2.4,
+     2.98
+    ],
+    [
+     " ربك",
+     2.98,
+     4.34
+    ],
+    [
+     " إنه",
+     4.34,
+     6.26
+    ],
+    [
+     " هو",
+     6.26,
+     6.88
+    ],
+    [
+     " الحكيم",
+     6.88,
+     8.0
+    ],
+    [
+     " العليم",
+     8.0,
+     9.22
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 9.832,
+   "cc_128k": 0.9986,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.61,
+   "first_heard": "قالوا",
+   "last_heard": "العليم",
+   "first_expected": "قَالُوا۟",
+   "last_expected": "ٱلْعَلِيمُ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 9.832,
+    "last_voiced_s": 9.22,
+    "tail_silence_s": 0.612,
+    "peak": 0.5512,
+    "rms_tail": 0.004351
+   }
+  },
+  {
+   "file": "051031",
+   "n": 5,
+   "expected": 5,
+   "transcript": [
+    [
+     " قال",
+     0.0,
+     0.88
+    ],
+    [
+     " فما",
+     0.88,
+     1.68
+    ],
+    [
+     " خطبكم",
+     1.68,
+     2.86
+    ],
+    [
+     " أيها",
+     2.86,
+     3.88
+    ],
+    [
+     " المرسلون",
+     3.88,
+     5.52
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 6.173,
+   "cc_128k": 0.9995,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.65,
+   "first_heard": "قال",
+   "last_heard": "المرسلون",
+   "first_expected": "قَالَ",
+   "last_expected": "ٱلْمُرْسَلُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 6.173,
+    "last_voiced_s": 5.6,
+    "tail_silence_s": 0.573,
+    "peak": 0.5476,
+    "rms_tail": 0.005017
+   }
+  },
+  {
+   "file": "051032",
+   "n": 6,
+   "expected": 6,
+   "transcript": [
+    [
+     " قالوا",
+     0.0,
+     1.34
+    ],
+    [
+     " إننا",
+     1.34,
+     2.78
+    ],
+    [
+     " أرسلنا",
+     2.78,
+     4.0
+    ],
+    [
+     " إلى",
+     4.0,
+     4.5
+    ],
+    [
+     " قوم",
+     4.5,
+     5.34
+    ],
+    [
+     " مجرمين",
+     5.34,
+     7.58
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 8.175,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.6,
+   "first_heard": "قالوا",
+   "last_heard": "مجرمين",
+   "first_expected": "قَالُوٓا۟",
+   "last_expected": "مُّجْرِمِينَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 8.175,
+    "last_voiced_s": 7.7,
+    "tail_silence_s": 0.475,
+    "peak": 0.528,
+    "rms_tail": 0.003857
+   }
+  },
+  {
+   "file": "051033",
+   "n": 4,
+   "expected": 5,
+   "transcript": [
+    [
+     " لنرسل",
+     0.0,
+     1.44
+    ],
+    [
+     " عليهم",
+     1.44,
+     2.5
+    ],
+    [
+     " إجارة",
+     2.5,
+     3.68
+    ],
+    [
+     " ميطين",
+     3.68,
+     6.76
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.663,
+   "cc_128k": 0.9984,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.9,
+   "first_heard": "لنرسل",
+   "last_heard": "ميطين",
+   "first_expected": "لِنُرْسِلَ",
+   "last_expected": "طِينٍ",
+   "diff": -1,
+   "first_cls": "exact",
+   "last_cls": "fragment of the word",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.663,
+    "last_voiced_s": 6.82,
+    "tail_silence_s": 0.843,
+    "peak": 0.4406,
+    "rms_tail": 0.003677
+   }
+  },
+  {
+   "file": "051034",
+   "n": 4,
+   "expected": 4,
+   "transcript": [
+    [
+     " مساومة",
+     0.0,
+     2.06
+    ],
+    [
+     " عند",
+     2.06,
+     2.78
+    ],
+    [
+     " ربك",
+     2.78,
+     4.1
+    ],
+    [
+     " للمسرفين",
+     4.1,
+     6.0
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 6.585,
+   "cc_128k": 0.9997,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.58,
+   "first_heard": "مساومة",
+   "last_heard": "للمسرفين",
+   "first_expected": "مُّسَوَّمَةً",
+   "last_expected": "لِلْمُسْرِفِينَ",
+   "diff": 0,
+   "first_cls": "recogniser spelling, one letter",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 6.585,
+    "last_voiced_s": 6.1,
+    "tail_silence_s": 0.485,
+    "peak": 0.5013,
+    "rms_tail": 0.004711
+   }
+  },
+  {
+   "file": "051035",
+   "n": 6,
+   "expected": 6,
+   "transcript": [
+    [
+     " فأخرجنا",
+     0.0,
+     1.68
+    ],
+    [
+     " من",
+     1.68,
+     2.1
+    ],
+    [
+     " كان",
+     2.1,
+     3.02
+    ],
+    [
+     " فيها",
+     3.02,
+     4.24
+    ],
+    [
+     " من",
+     4.24,
+     4.62
+    ],
+    [
+     " المؤمنين",
+     4.62,
+     6.24
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 6.802,
+   "cc_128k": 0.9994,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.56,
+   "first_heard": "فأخرجنا",
+   "last_heard": "المؤمنين",
+   "first_expected": "فَأَخْرَجْنَا",
+   "last_expected": "ٱلْمُؤْمِنِينَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 6.802,
+    "last_voiced_s": 6.34,
+    "tail_silence_s": 0.462,
+    "peak": 0.527,
+    "rms_tail": 0.004185
+   }
+  },
+  {
+   "file": "051036",
+   "n": 7,
+   "expected": 7,
+   "transcript": [
+    [
+     " فما",
+     0.0,
+     0.96
+    ],
+    [
+     " وجدنا",
+     0.96,
+     2.06
+    ],
+    [
+     " فيها",
+     2.06,
+     2.84
+    ],
+    [
+     " غير",
+     2.84,
+     3.54
+    ],
+    [
+     " بيت",
+     3.54,
+     4.3
+    ],
+    [
+     " من",
+     4.3,
+     5.36
+    ],
+    [
+     " المسلمين",
+     5.36,
+     7.06
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.988,
+   "cc_128k": 0.9982,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.93,
+   "first_heard": "فما",
+   "last_heard": "المسلمين",
+   "first_expected": "فَمَا",
+   "last_expected": "ٱلْمُسْلِمِينَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.988,
+    "last_voiced_s": 7.38,
+    "tail_silence_s": 0.608,
+    "peak": 0.5272,
+    "rms_tail": 0.004569
+   }
+  },
+  {
+   "file": "051037",
+   "n": 7,
+   "expected": 7,
+   "transcript": [
+    [
+     " وتركنا",
+     0.0,
+     1.68
+    ],
+    [
+     " فيها",
+     1.68,
+     2.64
+    ],
+    [
+     " آية",
+     2.64,
+     3.5
+    ],
+    [
+     " للذين",
+     3.5,
+     5.0
+    ],
+    [
+     " يخافون",
+     5.0,
+     6.38
+    ],
+    [
+     " العذاب",
+     6.38,
+     7.52
+    ],
+    [
+     " الأليم",
+     7.52,
+     8.92
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 9.442,
+   "cc_128k": 0.9993,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.52,
+   "first_heard": "وتركنا",
+   "last_heard": "الأليم",
+   "first_expected": "وَتَرَكْنَا",
+   "last_expected": "ٱلْأَلِيمَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 9.442,
+    "last_voiced_s": 8.94,
+    "tail_silence_s": 0.502,
+    "peak": 0.5176,
+    "rms_tail": 0.00404
+   }
+  },
+  {
+   "file": "051038",
+   "n": 8,
+   "expected": 8,
+   "transcript": [
+    [
+     " وفي",
+     0.0,
+     0.96
+    ],
+    [
+     " موسى",
+     0.96,
+     2.06
+    ],
+    [
+     " إذ",
+     2.06,
+     2.44
+    ],
+    [
+     " أرسلناه",
+     2.44,
+     3.84
+    ],
+    [
+     " إلى",
+     3.84,
+     4.28
+    ],
+    [
+     " فرعون",
+     4.28,
+     5.52
+    ],
+    [
+     " بسلطان",
+     5.52,
+     6.96
+    ],
+    [
+     " مبين",
+     6.96,
+     8.88
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 9.468,
+   "cc_128k": 0.9985,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.59,
+   "first_heard": "وفي",
+   "last_heard": "مبين",
+   "first_expected": "وَفِى",
+   "last_expected": "مُّبِينٍ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 9.468,
+    "last_voiced_s": 8.98,
+    "tail_silence_s": 0.488,
+    "peak": 0.5151,
+    "rms_tail": 0.003391
+   }
+  },
+  {
+   "file": "051039",
+   "n": 6,
+   "expected": 6,
+   "transcript": [
+    [
+     " فتولى",
+     0.0,
+     1.64
+    ],
+    [
+     " بركنه",
+     1.64,
+     2.72
+    ],
+    [
+     " وقال",
+     2.72,
+     3.8
+    ],
+    [
+     " ساحر",
+     3.8,
+     4.92
+    ],
+    [
+     " أو",
+     4.92,
+     5.44
+    ],
+    [
+     " مجنون",
+     5.44,
+     6.74
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.587,
+   "cc_128k": 0.9994,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.85,
+   "first_heard": "فتولى",
+   "last_heard": "مجنون",
+   "first_expected": "فَتَوَلَّىٰ",
+   "last_expected": "مَجْنُونٌ",
+   "diff": 0,
+   "first_cls": "imla'i ending (111)",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.587,
+    "last_voiced_s": 6.86,
+    "tail_silence_s": 0.727,
+    "peak": 0.4974,
+    "rms_tail": 0.00349
+   }
+  },
+  {
+   "file": "051040",
+   "n": 7,
+   "expected": 7,
+   "transcript": [
+    [
+     " فأخذناه",
+     0.0,
+     2.1
+    ],
+    [
+     " وجنوده",
+     2.1,
+     3.32
+    ],
+    [
+     " فنبذناهم",
+     3.32,
+     5.24
+    ],
+    [
+     " في",
+     5.24,
+     5.64
+    ],
+    [
+     " اليم",
+     5.64,
+     6.56
+    ],
+    [
+     " وهو",
+     6.56,
+     7.5
+    ],
+    [
+     " مليم",
+     7.5,
+     8.58
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 9.133,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.55,
+   "first_heard": "فأخذناه",
+   "last_heard": "مليم",
+   "first_expected": "فَأَخَذْنَٰهُ",
+   "last_expected": "مُلِيمٌ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 9.133,
+    "last_voiced_s": 8.58,
+    "tail_silence_s": 0.553,
+    "peak": 0.5579,
+    "rms_tail": 0.003654
+   }
+  },
+  {
+   "file": "051041",
+   "n": 7,
+   "expected": 7,
+   "transcript": [
+    [
+     " وفي",
+     0.0,
+     1.0
+    ],
+    [
+     " عاد",
+     1.0,
+     1.74
+    ],
+    [
+     " إلأ",
+     1.74,
+     2.54
+    ],
+    [
+     " رسلنا",
+     2.54,
+     3.52
+    ],
+    [
+     " عليهم",
+     3.52,
+     4.64
+    ],
+    [
+     " ريح",
+     4.64,
+     5.5
+    ],
+    [
+     " العقيم",
+     5.5,
+     6.78
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.397,
+   "cc_128k": 0.9992,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.62,
+   "first_heard": "وفي",
+   "last_heard": "العقيم",
+   "first_expected": "وَفِى",
+   "last_expected": "ٱلْعَقِيمَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.397,
+    "last_voiced_s": 6.84,
+    "tail_silence_s": 0.557,
+    "peak": 0.544,
+    "rms_tail": 0.004093
+   }
+  },
+  {
+   "file": "051042",
+   "n": 9,
+   "expected": 9,
+   "transcript": [
+    [
+     " ما",
+     0.0,
+     0.78
+    ],
+    [
+     " تذر",
+     0.78,
+     1.5
+    ],
+    [
+     " من",
+     1.5,
+     1.88
+    ],
+    [
+     " شيء",
+     1.88,
+     3.3
+    ],
+    [
+     " اتت",
+     3.3,
+     3.92
+    ],
+    [
+     " عليه",
+     3.92,
+     4.6
+    ],
+    [
+     " إلا",
+     4.6,
+     5.56
+    ],
+    [
+     " جعلته",
+     5.56,
+     6.72
+    ],
+    [
+     " كرميم",
+     6.72,
+     8.22
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 8.813,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.59,
+   "first_heard": "ما",
+   "last_heard": "كرميم",
+   "first_expected": "مَا",
+   "last_expected": "كَٱلرَّمِيمِ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, two letters",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 8.813,
+    "last_voiced_s": 8.22,
+    "tail_silence_s": 0.593,
+    "peak": 0.541,
+    "rms_tail": 0.004569
+   }
+  },
+  {
+   "file": "051043",
+   "n": 7,
+   "expected": 8,
+   "transcript": [
+    [
+     " وفي",
+     0.0,
+     1.0
+    ],
+    [
+     " ثمود",
+     1.0,
+     1.9
+    ],
+    [
+     " إذقيل",
+     1.9,
+     2.98
+    ],
+    [
+     " لهم",
+     2.98,
+     3.58
+    ],
+    [
+     " تمتعوا",
+     3.58,
+     5.1
+    ],
+    [
+     " حتى",
+     5.1,
+     5.8
+    ],
+    [
+     " حين",
+     5.8,
+     6.9
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.532,
+   "cc_128k": 0.9994,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.63,
+   "first_heard": "وفي",
+   "last_heard": "حين",
+   "first_expected": "وَفِى",
+   "last_expected": "حِينٍ",
+   "diff": -1,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.532,
+    "last_voiced_s": 6.98,
+    "tail_silence_s": 0.552,
+    "peak": 0.5193,
+    "rms_tail": 0.003472
+   }
+  },
+  {
+   "file": "051044",
+   "n": 8,
+   "expected": 8,
+   "transcript": [
+    [
+     " فاعتوا",
+     0.0,
+     1.3
+    ],
+    [
+     " عن",
+     1.3,
+     1.66
+    ],
+    [
+     " أمر",
+     1.66,
+     2.28
+    ],
+    [
+     " ربهم",
+     2.28,
+     3.3
+    ],
+    [
+     " فأخذتهم",
+     3.3,
+     4.96
+    ],
+    [
+     " الصائقة",
+     4.96,
+     6.32
+    ],
+    [
+     " وهم",
+     6.32,
+     7.12
+    ],
+    [
+     " ينظرون",
+     7.12,
+     9.3
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 10.018,
+   "cc_128k": 0.9986,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.72,
+   "first_heard": "فاعتوا",
+   "last_heard": "ينظرون",
+   "first_expected": "فَعَتَوْا۟",
+   "last_expected": "يَنظُرُونَ",
+   "diff": 0,
+   "first_cls": "recogniser spelling, one letter",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 10.018,
+    "last_voiced_s": 9.38,
+    "tail_silence_s": 0.638,
+    "peak": 0.5464,
+    "rms_tail": 0.003131
+   }
+  },
+  {
+   "file": "051045",
+   "n": 7,
+   "expected": 7,
+   "transcript": [
+    [
+     " فمستطع",
+     0.0,
+     2.02
+    ],
+    [
+     " من",
+     2.02,
+     2.64
+    ],
+    [
+     " قيام",
+     2.64,
+     4.1
+    ],
+    [
+     " وما",
+     4.1,
+     5.34
+    ],
+    [
+     " كانوا",
+     5.34,
+     6.38
+    ],
+    [
+     " من",
+     6.38,
+     7.1
+    ],
+    [
+     " تصرين",
+     7.1,
+     8.66
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 9.515,
+   "cc_128k": 0.9994,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.86,
+   "first_heard": "فمستطع",
+   "last_heard": "تصرين",
+   "first_expected": "فَمَا",
+   "last_expected": "مُنتَصِرِينَ",
+   "diff": 0,
+   "first_cls": "UNEXPLAINED",
+   "last_cls": "recogniser spelling, two letters",
+   "verdict": "UNEXPLAINED",
+   "envelope": {
+    "file_s": 9.515,
+    "last_voiced_s": 8.68,
+    "tail_silence_s": 0.835,
+    "peak": 0.538,
+    "rms_tail": 0.003675
+   }
+  },
+  {
+   "file": "051046",
+   "n": 8,
+   "expected": 8,
+   "transcript": [
+    [
+     " وقوم",
+     0.0,
+     1.5
+    ],
+    [
+     " نوع",
+     1.5,
+     2.16
+    ],
+    [
+     " من",
+     2.16,
+     3.28
+    ],
+    [
+     " قبل",
+     3.28,
+     4.64
+    ],
+    [
+     " إنهم",
+     4.64,
+     7.02
+    ],
+    [
+     " كانوا",
+     7.02,
+     7.98
+    ],
+    [
+     " قوم",
+     7.98,
+     8.62
+    ],
+    [
+     " فاسقين",
+     8.62,
+     11.1
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 11.799,
+   "cc_128k": 0.9997,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.7,
+   "first_heard": "وقوم",
+   "last_heard": "فاسقين",
+   "first_expected": "وَقَوْمَ",
+   "last_expected": "فَٰسِقِينَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 11.799,
+    "last_voiced_s": 11.18,
+    "tail_silence_s": 0.619,
+    "peak": 0.5384,
+    "rms_tail": 0.003705
+   }
+  },
+  {
+   "file": "051047",
+   "n": 5,
+   "expected": 5,
+   "transcript": [
+    [
+     " والسماأ",
+     0.0,
+     2.72
+    ],
+    [
+     " بنينها",
+     2.72,
+     4.0
+    ],
+    [
+     " بأيد",
+     4.0,
+     5.12
+    ],
+    [
+     " وإنا",
+     5.12,
+     7.2
+    ],
+    [
+     " لموسعون",
+     7.2,
+     9.22
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 9.803,
+   "cc_128k": 0.9993,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.58,
+   "first_heard": "والسماأ",
+   "last_heard": "لموسعون",
+   "first_expected": "وَٱلسَّمَآءَ",
+   "last_expected": "لَمُوسِعُونَ",
+   "diff": 0,
+   "first_cls": "imla'i ending (111)",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 9.803,
+    "last_voiced_s": 9.3,
+    "tail_silence_s": 0.503,
+    "peak": 0.5386,
+    "rms_tail": 0.005202
+   }
+  },
+  {
+   "file": "051048",
+   "n": 5,
+   "expected": 4,
+   "transcript": [
+    [
+     " والأرض",
+     0.0,
+     1.34
+    ],
+    [
+     " فرشناها",
+     1.34,
+     3.04
+    ],
+    [
+     " فنعمل",
+     3.04,
+     4.22
+    ],
+    [
+     " ما",
+     4.22,
+     4.52
+    ],
+    [
+     " هدون",
+     4.52,
+     5.66
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 6.345,
+   "cc_128k": 0.9999,
+   "surplus_count": null,
+   "surplus_tokens": null,
+   "reached_last_word": false,
+   "silence_after_speech_s": 0.68,
+   "first_heard": "والأرض",
+   "last_heard": "هدون",
+   "first_expected": "وَٱلْأَرْضَ",
+   "last_expected": "ٱلْمَٰهِدُونَ",
+   "diff": 1,
+   "first_cls": "exact",
+   "last_cls": "fragment of the word",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 6.345,
+    "last_voiced_s": 5.74,
+    "tail_silence_s": 0.605,
+    "peak": 0.5459,
+    "rms_tail": 0.004964
+   }
+  },
+  {
+   "file": "051049",
+   "n": 8,
+   "expected": 7,
+   "transcript": [
+    [
+     " ومن",
+     0.0,
+     1.18
+    ],
+    [
+     " كل",
+     1.18,
+     1.9
+    ],
+    [
+     " شيء",
+     1.9,
+     2.88
+    ],
+    [
+     " خلقنا",
+     2.88,
+     4.04
+    ],
+    [
+     " زوجين",
+     4.04,
+     5.06
+    ],
+    [
+     " لعن",
+     5.06,
+     5.86
+    ],
+    [
+     " لكم",
+     5.86,
+     6.28
+    ],
+    [
+     " تذكرون",
+     6.28,
+     7.96
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 8.813,
+   "cc_128k": 0.9985,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.85,
+   "first_heard": "ومن",
+   "last_heard": "تذكرون",
+   "first_expected": "وَمِن",
+   "last_expected": "تَذَكَّرُونَ",
+   "diff": 1,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 8.813,
+    "last_voiced_s": 8.3,
+    "tail_silence_s": 0.513,
+    "peak": 0.5203,
+    "rms_tail": 0.003711
+   }
+  },
+  {
+   "file": "051050",
+   "n": 8,
+   "expected": 8,
+   "transcript": [
+    [
+     " ففروا",
+     0.0,
+     1.5
+    ],
+    [
+     " إلى",
+     1.5,
+     1.84
+    ],
+    [
+     " الله",
+     1.84,
+     2.88
+    ],
+    [
+     " إني",
+     2.88,
+     5.24
+    ],
+    [
+     " لكم",
+     5.24,
+     5.78
+    ],
+    [
+     " منه",
+     5.78,
+     7.12
+    ],
+    [
+     " نذير",
+     7.12,
+     8.0
+    ],
+    [
+     " مبين",
+     8.0,
+     9.94
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 10.792,
+   "cc_128k": 0.9998,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.85,
+   "first_heard": "ففروا",
+   "last_heard": "مبين",
+   "first_expected": "فَفِرُّوٓا۟",
+   "last_expected": "مُّبِينٌ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 10.792,
+    "last_voiced_s": 10.04,
+    "tail_silence_s": 0.752,
+    "peak": 0.4941,
+    "rms_tail": 0.002501
+   }
+  },
+  {
+   "file": "051051",
+   "n": 11,
+   "expected": 11,
+   "transcript": [
+    [
+     " ولا",
+     0.0,
+     1.08
+    ],
+    [
+     " تجعلوا",
+     1.08,
+     2.4
+    ],
+    [
+     " مع",
+     2.4,
+     2.76
+    ],
+    [
+     " الله",
+     2.76,
+     3.6
+    ],
+    [
+     " إله",
+     3.6,
+     4.54
+    ],
+    [
+     " آخر",
+     4.54,
+     5.8
+    ],
+    [
+     " إنني",
+     5.8,
+     8.16
+    ],
+    [
+     " لكم",
+     8.16,
+     8.7
+    ],
+    [
+     " منه",
+     8.7,
+     9.82
+    ],
+    [
+     " نذير",
+     9.82,
+     10.68
+    ],
+    [
+     " مبين",
+     10.68,
+     12.38
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 13.12,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.74,
+   "first_heard": "ولا",
+   "last_heard": "مبين",
+   "first_expected": "وَلَا",
+   "last_expected": "مُّبِينٌ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 13.12,
+    "last_voiced_s": 12.44,
+    "tail_silence_s": 0.68,
+    "peak": 0.5385,
+    "rms_tail": 0.004511
+   }
+  },
+  {
+   "file": "051052",
+   "n": 12,
+   "expected": 13,
+   "transcript": [
+    [
+     " كذلك",
+     0.0,
+     1.54
+    ],
+    [
+     " ما",
+     1.54,
+     2.04
+    ],
+    [
+     " أتلذين",
+     2.04,
+     3.58
+    ],
+    [
+     " من",
+     3.58,
+     3.98
+    ],
+    [
+     " قبلهم",
+     3.98,
+     5.62
+    ],
+    [
+     " من",
+     5.62,
+     6.32
+    ],
+    [
+     " رسول",
+     6.32,
+     7.24
+    ],
+    [
+     " إلا",
+     7.24,
+     8.32
+    ],
+    [
+     " قالوا",
+     8.32,
+     9.32
+    ],
+    [
+     " ساحر",
+     9.32,
+     10.34
+    ],
+    [
+     " أو",
+     10.34,
+     10.84
+    ],
+    [
+     " مجنون",
+     10.84,
+     12.12
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 12.975,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.86,
+   "first_heard": "كذلك",
+   "last_heard": "مجنون",
+   "first_expected": "كَذَٰلِكَ",
+   "last_expected": "مَجْنُونٌ",
+   "diff": -1,
+   "first_cls": "recogniser spelling, one letter",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 12.975,
+    "last_voiced_s": 12.16,
+    "tail_silence_s": 0.815,
+    "peak": 0.5143,
+    "rms_tail": 0.004286
+   }
+  },
+  {
+   "file": "051053",
+   "n": 5,
+   "expected": 6,
+   "transcript": [
+    [
+     " أتوا",
+     0.0,
+     1.38
+    ],
+    [
+     " يصوبه",
+     1.38,
+     3.02
+    ],
+    [
+     " بلهم",
+     3.02,
+     4.42
+    ],
+    [
+     " قوموا",
+     4.42,
+     5.36
+    ],
+    [
+     " طاغون",
+     5.36,
+     7.3
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.935,
+   "cc_128k": 0.9988,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.63,
+   "first_heard": "أتوا",
+   "last_heard": "طاغون",
+   "first_expected": "أَتَوَاصَوْا۟",
+   "last_expected": "طَاغُونَ",
+   "diff": -1,
+   "first_cls": "fragment of the word",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.935,
+    "last_voiced_s": 7.38,
+    "tail_silence_s": 0.555,
+    "peak": 0.5151,
+    "rms_tail": 0.003436
+   }
+  },
+  {
+   "file": "051054",
+   "n": 5,
+   "expected": 5,
+   "transcript": [
+    [
+     " فتول",
+     0.0,
+     1.16
+    ],
+    [
+     " عنهم",
+     1.16,
+     2.16
+    ],
+    [
+     " فما",
+     2.16,
+     3.08
+    ],
+    [
+     " أنت",
+     3.08,
+     4.24
+    ],
+    [
+     " بملوم",
+     4.24,
+     5.58
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 6.506,
+   "cc_128k": 0.9999,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.93,
+   "first_heard": "فتول",
+   "last_heard": "بملوم",
+   "first_expected": "فَتَوَلَّ",
+   "last_expected": "بِمَلُومٍ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 6.506,
+    "last_voiced_s": 5.64,
+    "tail_silence_s": 0.866,
+    "peak": 0.4924,
+    "rms_tail": 0.00303
+   }
+  },
+  {
+   "file": "051055",
+   "n": 5,
+   "expected": 5,
+   "transcript": [
+    [
+     " وذكر",
+     0.0,
+     1.66
+    ],
+    [
+     " فإن",
+     1.66,
+     3.02
+    ],
+    [
+     " ذكرة",
+     3.02,
+     4.3
+    ],
+    [
+     " فع",
+     4.3,
+     5.4
+    ],
+    [
+     " المؤمنين",
+     5.4,
+     6.96
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.582,
+   "cc_128k": 0.9986,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.62,
+   "first_heard": "وذكر",
+   "last_heard": "المؤمنين",
+   "first_expected": "وَذَكِّرْ",
+   "last_expected": "ٱلْمُؤْمِنِينَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.582,
+    "last_voiced_s": 7.06,
+    "tail_silence_s": 0.522,
+    "peak": 0.4948,
+    "rms_tail": 0.003598
+   }
+  },
+  {
+   "file": "051056",
+   "n": 6,
+   "expected": 6,
+   "transcript": [
+    [
+     " وما",
+     0.0,
+     0.96
+    ],
+    [
+     " خلقت",
+     0.96,
+     1.78
+    ],
+    [
+     " الجن",
+     1.78,
+     3.18
+    ],
+    [
+     " والإنس",
+     3.18,
+     4.98
+    ],
+    [
+     " إلا",
+     4.98,
+     5.86
+    ],
+    [
+     " ليعبدون",
+     5.86,
+     7.62
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 8.223,
+   "cc_128k": 0.9993,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.6,
+   "first_heard": "وما",
+   "last_heard": "ليعبدون",
+   "first_expected": "وَمَا",
+   "last_expected": "لِيَعْبُدُونِ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 8.223,
+    "last_voiced_s": 7.76,
+    "tail_silence_s": 0.463,
+    "peak": 0.4983,
+    "rms_tail": 0.004415
+   }
+  },
+  {
+   "file": "051057",
+   "n": 9,
+   "expected": 9,
+   "transcript": [
+    [
+     " ما",
+     0.0,
+     0.82
+    ],
+    [
+     " أريد",
+     0.82,
+     1.6
+    ],
+    [
+     " منهم",
+     1.6,
+     2.42
+    ],
+    [
+     " من",
+     2.42,
+     3.2
+    ],
+    [
+     " الرزق",
+     3.2,
+     4.0
+    ],
+    [
+     " وما",
+     4.0,
+     5.26
+    ],
+    [
+     " أريد",
+     5.26,
+     6.32
+    ],
+    [
+     " أن",
+     6.32,
+     6.62
+    ],
+    [
+     " يطعمون",
+     6.62,
+     8.8
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 9.475,
+   "cc_128k": 1.0,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.67,
+   "first_heard": "ما",
+   "last_heard": "يطعمون",
+   "first_expected": "مَآ",
+   "last_expected": "يُطْعِمُونِ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 9.475,
+    "last_voiced_s": 8.92,
+    "tail_silence_s": 0.555,
+    "peak": 0.4994,
+    "rms_tail": 0.004393
+   }
+  },
+  {
+   "file": "051058",
+   "n": 7,
+   "expected": 7,
+   "transcript": [
+    [
+     " إن",
+     0.0,
+     1.06
+    ],
+    [
+     " الله",
+     1.06,
+     2.12
+    ],
+    [
+     " هو",
+     2.12,
+     2.8
+    ],
+    [
+     " الرزاق",
+     2.8,
+     4.04
+    ],
+    [
+     " ذل",
+     4.04,
+     4.56
+    ],
+    [
+     " قوة",
+     4.56,
+     5.44
+    ],
+    [
+     " المتين",
+     5.44,
+     6.82
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 7.49,
+   "cc_128k": 0.9989,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.67,
+   "first_heard": "إن",
+   "last_heard": "المتين",
+   "first_expected": "إِنَّ",
+   "last_expected": "ٱلْمَتِينُ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "exact",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 7.49,
+    "last_voiced_s": 6.92,
+    "tail_silence_s": 0.57,
+    "peak": 0.5358,
+    "rms_tail": 0.0037
+   }
+  },
+  {
+   "file": "051059",
+   "n": 9,
+   "expected": 9,
+   "transcript": [
+    [
+     " فإن",
+     0.0,
+     1.54
+    ],
+    [
+     " للذين",
+     1.54,
+     2.8
+    ],
+    [
+     " ظلموا",
+     2.8,
+     3.74
+    ],
+    [
+     " ذنوبا",
+     3.74,
+     4.78
+    ],
+    [
+     " مثل",
+     4.78,
+     5.96
+    ],
+    [
+     " ذنوب",
+     5.96,
+     6.78
+    ],
+    [
+     " أصحابهم",
+     6.78,
+     8.26
+    ],
+    [
+     " فلا",
+     8.26,
+     9.06
+    ],
+    [
+     " يستاجلون",
+     9.06,
+     10.94
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 11.605,
+   "cc_128k": 0.9985,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.67,
+   "first_heard": "فإن",
+   "last_heard": "يستاجلون",
+   "first_expected": "فَإِنَّ",
+   "last_expected": "يَسْتَعْجِلُونِ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, one letter",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 11.605,
+    "last_voiced_s": 11.08,
+    "tail_silence_s": 0.525,
+    "peak": 0.5149,
+    "rms_tail": 0.003891
+   }
+  },
+  {
+   "file": "051060",
+   "n": 7,
+   "expected": 7,
+   "transcript": [
+    [
+     " فويل",
+     0.0,
+     1.16
+    ],
+    [
+     " للذين",
+     1.16,
+     2.64
+    ],
+    [
+     " كفروا",
+     2.64,
+     3.56
+    ],
+    [
+     " من",
+     3.56,
+     4.0
+    ],
+    [
+     " يومهم",
+     4.0,
+     5.32
+    ],
+    [
+     " الذي",
+     5.32,
+     5.94
+    ],
+    [
+     " يعدون",
+     5.94,
+     7.8
+    ]
+   ],
+   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+   "dur_s": 8.79,
+   "cc_128k": 1.0,
+   "surplus_count": 0,
+   "surplus_tokens": [],
+   "reached_last_word": true,
+   "silence_after_speech_s": 0.99,
+   "first_heard": "فويل",
+   "last_heard": "يعدون",
+   "first_expected": "فَوَيْلٌ",
+   "last_expected": "يُوعَدُونَ",
+   "diff": 0,
+   "first_cls": "exact",
+   "last_cls": "recogniser spelling, one letter",
+   "verdict": "pass",
+   "envelope": {
+    "file_s": 8.79,
+    "last_voiced_s": 8.06,
+    "tail_silence_s": 0.73,
+    "peak": 0.5485,
+    "rms_tail": 0.003536
+   }
+  }
+ ],
+ "reference_sha256": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8"
+}

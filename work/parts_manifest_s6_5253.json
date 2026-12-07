@@ -1,0 +1,69 @@
+{
+ "reciter": "الشيخ محمود حسين منصور",
+ "edition_note": "murattal only; mujawwad dropped by the owner",
+ "part_count": 59,
+ "total_duration_s": 102822,
+ "note": "S6 subset: parts 52-53 only, for the re-gate before surahs 048-055 are cut.",
+ "parts": [
+  {
+   "part": 52,
+   "refno": "11356953",
+   "duration_s": 1740,
+   "first_ayah": "051:24",
+   "last_ayah": "054:55",
+   "reciter": "الشيخ محمود حسين منصور",
+   "recitation": "المصحف المرتل",
+   "source": "misrquran.gov.eg catalogue: pioneer 15dcfc6d-469a-4805-a882-b1b708e3867a, mediaService.audioRef; ayah range from the file's own title; order from the catalogue order field"
+  },
+  {
+   "part": 53,
+   "refno": "11356943",
+   "duration_s": 1758,
+   "first_ayah": "055:1",
+   "last_ayah": "057:24",
+   "reciter": "الشيخ محمود حسين منصور",
+   "recitation": "المصحف المرتل",
+   "source": "misrquran.gov.eg catalogue: pioneer 15dcfc6d-469a-4805-a882-b1b708e3867a, mediaService.audioRef; ayah range from the file's own title; order from the catalogue order field"
+  }
+ ],
+ "complete": true,
+ "row_count": 2,
+ "verification": {
+  "openings_transcribed_and_matched": 16,
+  "of": 59,
+  "parts": [
+   1,
+   3,
+   6,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15,
+   18,
+   19,
+   21,
+   22,
+   27,
+   45
+  ],
+  "method": "first 25 s of each refno transcribed (whisper small, beam 5) and the opening ayah read against first_ayah; matched by reading, one by one",
+  "masters_checked_by_span_table_and_duration": {
+   "count": 8,
+   "parts": [
+    29,
+    30,
+    31,
+    32,
+    49,
+    50,
+    51,
+    52
+   ],
+   "duration_tolerance_s": 0.5
+  },
+  "api_probe": "refnos 11356850-11357050 swept: 79 return 200; all 59 catalogue refnos return 200; 20 non-catalogue refnos return 200 (11357028-11357039, 11357043-11357050), not identified as of this edit"
+ }
+}

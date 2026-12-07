@@ -1,0 +1,62 @@
+[
+ {
+  "part": 50,
+  "refno": "11356950",
+  "file": "11356950.mp3",
+  "bytes": 7184685,
+  "sha1_12": "113870879d9d",
+  "decoded_s": 449.005,
+  "catalogue_s": 1793,
+  "why": "short: decoded 449.005 s against catalogue 1793 s (already on disk)",
+  "mode": "on-disk",
+  "at": "2026-12-07T06:35:00"
+ },
+ {
+  "part": 51,
+  "refno": "11356929",
+  "file": "11356929.mp3",
+  "bytes": 2864685,
+  "sha1_12": "670f877214d2",
+  "decoded_s": 179.005,
+  "catalogue_s": 1624,
+  "why": "short: decoded 179.005 s against catalogue 1624 s (already on disk)",
+  "mode": "on-disk",
+  "at": "2026-12-07T06:36:58"
+ },
+ {
+  "part": 52,
+  "refno": "11356953",
+  "file": "11356953.mp3",
+  "bytes": 2544429,
+  "sha1_12": "db7dff7e0ba8",
+  "decoded_s": 158.989,
+  "catalogue_s": 1740,
+  "why": "short: decoded 158.989 s against catalogue 1740 s (already on disk)",
+  "mode": "on-disk",
+  "at": "2026-12-07T06:38:55"
+ },
+ {
+  "part": 52,
+  "refno": "11356953",
+  "file": "11356953.mp3",
+  "bytes": 24384429,
+  "sha1_12": "2dd418b42703",
+  "decoded_s": 1523.989,
+  "catalogue_s": 1740,
+  "why": "short: decoded 1523.989 s against catalogue 1740 s (already on disk)",
+  "mode": "on-disk",
+  "at": "2026-12-07T06:58:36"
+ },
+ {
+  "part": 53,
+  "refno": "11356943",
+  "file": "11356943.mp3",
+  "bytes": 19024557,
+  "sha1_12": "4fa32f8b8c58",
+  "decoded_s": 1188.997,
+  "catalogue_s": 1758,
+  "why": "short: decoded 1188.997 s against catalogue 1758 s (already on disk)",
+  "mode": "on-disk",
+  "at": "2026-12-07T07:00:34"
+ }
+]

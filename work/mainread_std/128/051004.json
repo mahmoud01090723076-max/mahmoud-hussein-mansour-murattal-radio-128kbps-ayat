@@ -1,0 +1,1 @@
+{"file": "051004", "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file", "words": [{"w": " فالمقسمات", "s": 0.0, "e": 2.24}, {"w": " أمر", "s": 2.24, "e": 2.9}]}

@@ -605,3 +605,15 @@ flagged - the same three the 0.5 s instrument flagged, none new and none cleared
 
 044034|044035 was measured on the **pre-re-cut** pair. The replacement (044034 ending at 1079.950,
 044035 opening on the second ليقولون) is unmeasured until the new files are in hand.
+
+## Masters: truncation is a property of the source, not an incident
+
+Three slices in a row (S1, S4, S6) report the same thing: masters arrive truncated, and the ONLY check that
+sees it is the duration gate. Byte size does not, and neither does the sha - the 429-byte truncation
+signature decodes cleanly and passes every cheap test. S1: five of eight masters truncated, all eight
+within 0.51 s of catalogue once refetched. S6: four of seven refused and refetched, all within 0.6 s
+after. S4: the same pattern, rejections recorded in its archive.
+
+So: a retry must take a different path, "retry once" is not a rule (part 18 needed four attempts), and
+the duration gate is the one that must run first on every fetch. This is recorded once here and is not to
+be re-reported per slice.
