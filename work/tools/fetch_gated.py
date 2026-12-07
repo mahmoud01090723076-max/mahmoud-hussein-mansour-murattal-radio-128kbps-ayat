@@ -37,6 +37,7 @@ A part that fails every attempt hard-fails rather than being used short.
 
 Stream format of every master: mp3, 48000 Hz, 2 channels, 128 kbps.
 """
+import os
 import argparse, hashlib, json, os, subprocess, sys, time
 
 API = 'https://api.misrquran.gov.eg/api/MediaService/GetVideoHlsUrl?videoRefno='
@@ -99,6 +100,15 @@ def gate(p, dur_cat, tol):
     A decode failure is a FAILED ATTEMPT, not a crash: a partially written part file makes ffmpeg
     fail, and a traceback reads to a worker as 'the master is gone'. S2 hit this twice on part 24
     and the part completed on the third path."""
+    # a truncated MP3 decodes cleanly and exits 0, so the duration gate is the only thing that catches
+    # it - and it has to decode the whole file to do it. The byte signature costs one stat() call and
+    # four for four on S6's slice the refused masters ended in 429: 25,444,429 bytes decoding 1523.989 s
+    # of 1740, and 24,384,429 decoding 1188.997 of 1758. A screen in front of the gate, never instead of it.
+    try:
+        if os.path.getsize(p) % 1000 == 429:
+            return False, 'byte count ends in 429, the truncation signature (refused before decoding)'
+    except OSError:
+        pass
     try:
         d = decoded_s(p)
     except Exception as e:
