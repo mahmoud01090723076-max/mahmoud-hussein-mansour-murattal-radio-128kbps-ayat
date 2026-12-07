@@ -1590,7 +1590,16 @@
    "peak_ratio_128k": 15.841,
    "search_128k": "sequential",
    "overlap_samples": 0,
-   "overlap_ms": 0.0
+   "overlap_ms": 0.0,
+   "clearance": {
+    "cleared_by": "owner",
+    "message_reference": "main's relay of the owner's reply on the two open rows (this morning's session)",
+    "clip": "6 s: the last 3 s of 011109 joined to the first 3 s of 011110",
+    "verdict": "the owner heard it and replied that the files are all sound",
+    "corroboration": "the lane envelope measurement stays beside this as the technical record of what the clip contains: 51 of 57 frames voiced across the boundary at 652.217 s in master 11356936, minimum frame 0.0182, no quiet frame within 0.6 s of the cut",
+    "action": "nothing re-cut, nothing re-read",
+    "category": "owner-cleared (distinct from cleared-on-window, cleared-on-ladder and cleared-on-count)"
+   }
   },
   {
    "file": "011110",
