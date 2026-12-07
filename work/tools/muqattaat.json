@@ -35,5 +35,37 @@
   "046001",
   "050001",
   "068001"
- ]
+ ],
+ "forms": [
+  "الم",
+  "الم",
+  "المص",
+  "الر",
+  "الر",
+  "الر",
+  "المر",
+  "الر",
+  "الر",
+  "كهيعص",
+  "طه",
+  "طسم",
+  "طس",
+  "طسم",
+  "الم",
+  "الم",
+  "الم",
+  "الم",
+  "يس",
+  "ص",
+  "حم",
+  "حم",
+  "حم",
+  "حم",
+  "حم",
+  "حم",
+  "حم",
+  "ق",
+  "ن"
+ ],
+ "forms_note": "the muqatta'at word of each of the 29 openings, folded with edgeclass.norm (madda, sukun and the dagger alef dropped, marks stripped). In this reference the basmala is tokens 1-4 of ayah 1 of every surah but 001, so the word is token 5 where the basmala is present. Rule 152 needs the FORM, not the letter set: أَلَّا folds to الا and every letter in it is a muqatta'at letter, so a letter-set test clears 011002 too."
 }

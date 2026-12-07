@@ -11,7 +11,7 @@ The union of the two class sets that existed before this module:
 Rule 122's last-word distortion is NOT an edge class and is not here: it is a guarded decision that
 needs the tail envelope and the surplus screen, and it stays where those numbers are.
 """
-import re
+import json, os, re
 
 DIAC = re.compile(r'[\u0610-\u061A\u064B-\u065F\u0653-\u0655\u0670\u06D6-\u06ED\u0640]')
 FINAL = set('اهيءو')
@@ -91,6 +91,39 @@ def _rank(c):
     return ORDER.index(c.split(' [')[0]) if c.split(' [')[0] in ORDER else len(ORDER)
 
 
+# Rule 152, the muqatta'at opening. The FIRST version of this rule tested only that the head word's
+# letters fall inside the muqatta'at letter set, and it over-cleared: أَلَّا strips to الا, every letter
+# of which is a muqatta'at letter, so 011002 was cleared as a muqatta'at opening. It surfaced the way a
+# wrong clearance does - 011 moved 119 to 120 of 124 with no audio change, and a pass count that moves
+# while the audio does not is the tell. Kept here so the failing form is not retyped by the next lane.
+#
+# Two conditions, both required:
+#   1. the head word must be one of the 29 muqatta'at FORMS after folding (work/tools/muqattaat.json
+#      carries the 29 openings and their 13 distinct folded forms), not merely made of their letters;
+#   2. it must carry no fatha, damma, kasra, shadda or tanwin, because a muqatta'at is written with
+#      madda, sukun or a dagger alef and never a vowel.
+# The near-miss that must stay open: أَلَّا (011002) fails both conditions. الٓمٓرٓ (013001) passes both.
+VOWEL = set('\u064e\u064f\u0650\u0651\u064b\u064c\u064d')
+_MUQ = None
+
+
+def muq_forms():
+    global _MUQ
+    if _MUQ is None:
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'muqattaat.json')
+        _MUQ = set(json.load(open(p, encoding='utf-8')).get('forms') or [])
+    return _MUQ
+
+
+def muqattaat_form(w):
+    """Rule 152, both conditions. See the comment above for the version this replaces."""
+    if not w:
+        return False
+    if any(ch in VOWEL for ch in w):
+        return False
+    return norm(w) in muq_forms()
+
+
 def edge_class(heard, exp, first=False):
     """Tried under both folds and the better result wins, exactly as rule 151 takes the best rung on a
     joined run. norm() turns the dagger alef U+0670 into a plain alef, right when it stands for a long a
@@ -100,6 +133,8 @@ def edge_class(heard, exp, first=False):
     the alef is long or silent, which is a judgement it cannot make."""
     if not heard:
         return 'no token'
+    if first and muqattaat_form(heard):
+        return "muqatta'at opening (152)"
     best, best_fold = None, None
     for fold in (norm, norm_nodag):
         c = _one(fold(heard), fold(exp), first)
