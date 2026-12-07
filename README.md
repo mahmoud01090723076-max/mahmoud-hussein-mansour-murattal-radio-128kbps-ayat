@@ -552,3 +552,56 @@ spans_003 لا يحمل حقل صنف ولا حقل وصل أصلًا: الأص�
 **الحصيلة على المصحف كله:** 6,122 وصلة داخلية، و**3 معلَّمة**: `011109|011110` (ذيل مصوّت 0.50 ثانية بجذر 0.0435، ورأس مصوّت 0.50 بجذر 0.0276)، و`040073|040074` (0.0298 / 0.0364)، و`044034|044035` (0.0568 / 0.0435). والعدد صغير، فالقائمة تُعرض على المالك ليقرّر كل واحدة بأذنه.
 
 **والنصف الأهم من الدليل هو الهدوء:** 340 وصلة في 018-020 نظيفة بالأداة نفسها التي علّمت الوصل الذي نعرفه، و6,119 من 6,122 على المصحف كله كذلك. شاشة تُطلق على كل شيء لا تُثبت شيئًا؛ وهذه تُطلق حيث الجواب معروف وتصمت حيث لا شيء معروف ضدها، وهذا الفرق بين بوابة وزينة.
+
+## The agreement test, and what "0 mismatches" was allowed to mean
+
+`work/tools/agree.py` compares the two graders' edge classes on stored edges, and it reads
+`first_heard`/`last_heard` from `work/spans_<surah>.json`. The spans rows in this tree are alignment
+records - start, dur, cc, search - and carry neither field, so on this tree agree.py compared zero
+rows and printed "0 mismatches". A zero-row run reading as agreement holding is the same failure as
+every other measurement today: a number nobody could check.
+
+  * agree.py now exits **2** with "nothing compared - NOT a pass" when it compares nothing.
+  * `work/tools/agree_reads.py` makes the same comparison against the rows this tree does store: the
+    whole-file reads under `work/<READSRC>/<ED>/`, expected words from the reference. Exit 0 = compared,
+    no mismatch; 1 = mismatch, named by file and edge; 2 = nothing compared.
+  * It has been shown to fail: `--inject` makes rule122 return UNEXPLAINED for the first edge, and the
+    run then reports `MISMATCH 018001 first grade_wf='exact' rule122='UNEXPLAINED'` and exits 1.
+    Perturbing the heard word instead would prove nothing - both graders read the same input and move
+    together.
+  * Reachable population today: 9 read files, 18 edge comparisons, 0 mismatches (`READSRC=mainread_sample
+    ED=128`). That is the sample reads, not the fleet.
+
+## surplus.py: the fix, and the population it could not be checked over
+
+The screen located the ayah's last word by taking the best-scoring token among the read's final six.
+A short word inside the ayah outscores the real last word whenever the last word carries the article:
+012053 is read exactly right, fifteen tokens for fifteen, ending الرحيم, and رحم from إلا ما رحم ربي
+scores 0.857 against the reference رحيم while الرحيم scores 0.800. The tool matched at position 9 and
+reported the ayah's own tail as an unclassified late-cut candidate. The row was clean all along.
+
+The fix is one line: scan backwards and take the last token that clears the threshold (0.75). The
+docstring carries the worked example beside the rule.
+
+What the fix was checked over, stated so it cannot travel as more than it is: **9 rows, 0 verdicts
+moved.** The rows it was meant for are 018029, 018110, 019023 and 020116 (each recorded twice, over
+two read sources), and their reads are not in this tree - `work/mainread/` is absent, so only the
+sample reads resolve. A fix that changes nothing over nine rows is not evidence it was needed, and not
+evidence it is harmless. The full re-run needs those reads restored or the lanes re-run locally.
+
+## The seam instrument: -40 dBFS, uncapped, ratio 3.0
+
+`work/tools/seamcont.py` states its threshold in the file (-40 dBFS, 0.01 linear) and walks back
+through consecutive voiced frames until it meets a quiet frame, with no cap, and says where it stopped
+(`quiet` or `window`). A run that saturates at the window edge cannot tell a 60 ms overlap from a 2.6 s
+madd, which is the one thing the field exists for.
+
+Measured over parts 001-059, uncapped, at -40 dBFS with a level-ratio allowance of 3, three seams
+flagged - the same three the 0.5 s instrument flagged, none new and none cleared:
+
+  011109|011110   tail 3.0 s (stopped quiet), head 1.8 s, ratio 1.58   - owner: the ayah is not complete
+  040073|040074   tail 0.6 s, head 2.9 s, ratio 1.22                   - owner: cleared as a repetition
+  044034|044035   tail 1.4 s, head 3.0 s, ratio 1.31                   - owner: confirmed defect, being re-cut
+
+044034|044035 was measured on the **pre-re-cut** pair. The replacement (044034 ending at 1079.950,
+044035 opening on the second ليقولون) is unmeasured until the new files are in hand.

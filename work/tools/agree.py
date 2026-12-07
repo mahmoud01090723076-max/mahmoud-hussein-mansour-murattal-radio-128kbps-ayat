@@ -20,4 +20,9 @@ for s3 in sys.argv[1].split(','):
                 bad += 1
                 print('MISMATCH %s %s grade_wf=%r rule122=%r' % (r['file'], edge, a, b))
 print('agree.py: %d rows, %d edge comparisons, %d mismatches' % (rows, rows * 2, bad))
+if rows == 0:
+    # this tree's spans rows are alignment records and carry no first_heard/last_heard, so a run here
+    # compares nothing. Zero comparisons must not read as agreement holding: see agree_reads.py.
+    print('agree.py: nothing compared - NOT a pass; use agree_reads.py over the reads')
+    sys.exit(2)
 sys.exit(1 if bad else 0)
